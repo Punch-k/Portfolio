@@ -200,9 +200,9 @@
 .wk-panel::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: .7; }
 
 /* header: title left, tabs top-right (like the reference), close button */
-.wk-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.6rem 2.25rem 0; }
+.wk-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.25rem; padding: 1.6rem 2.25rem 0; }
 .wk-kicker { font-family: var(--sans); font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 0 0 .35rem; }
-.wk-title { font-family: var(--display); font-weight: 500; font-size: 2.2rem; line-height: 1.1; color: var(--fg); margin: 0; }
+.wk-title { white-space: nowrap; font-family: var(--display); font-weight: 500; font-size: 2.05rem; line-height: 1.1; color: var(--fg); margin: 0; }
 .wk-title em { color: var(--gold); font-style: italic; font-weight: 400; }
 /* credentials line, styled like a 'partnered with' strip: small caps with hairline dividers */
 .wk-creds { display: flex; flex-wrap: wrap; align-items: center; list-style: none; margin: .7rem 0 0; padding: .75rem 0 0; border-top: 1px solid var(--line); }
@@ -212,7 +212,7 @@
 .wk-head { padding-bottom: 2rem; }
 .wk-right { display: flex; align-items: center; gap: .75rem; align-self: flex-start; }
 .wk-tabs { display: flex; gap: .25rem; padding: .3rem; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.02); }
-.wk-tab { font-family: var(--sans); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); background: none; border: 0; padding: .6rem 1.1rem; border-radius: 999px; cursor: pointer; transition: color .25s, background .25s; }
+.wk-tab { font-family: var(--sans); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); background: none; border: 0; padding: .6rem .9rem; border-radius: 999px; cursor: pointer; transition: color .25s, background .25s; }
 .wk-tab:hover { color: var(--fg); }
 .wk-tab[aria-selected="true"] { color: var(--bg); background: var(--gold); }
 .wk-li { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; color: var(--gold); border-left: 1px solid var(--line); border-radius: 0 999px 999px 0; margin-left: .15rem; }
@@ -275,7 +275,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   .wk { padding: 0; align-items: flex-end; }
   .wk-panel { width: 100%; height: 100dvh; border-radius: 0; border: 0; transform: translateY(40px); }
   .wk-head { padding: 1.25rem 1.25rem 0; }
-  .wk-title { font-size: 1.65rem; padding-right: 3.2rem; }
+  .wk-title { font-size: 1.65rem; padding-right: 3.2rem; white-space: normal; }
   .wk-close { position: absolute; top: 1.1rem; right: 1.1rem; z-index: 3; background: var(--bg2); }
   .wk-tabs { position: absolute; left: 50%; bottom: calc(1rem + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 2; background: rgba(15,16,18,.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 10px 30px rgba(0,0,0,.5); }
   .wk-tab { padding: .75rem 1rem; font-size: .64rem; letter-spacing: .1em; white-space: nowrap; }
@@ -293,6 +293,40 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   .wk-panel::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 7rem; background: linear-gradient(to bottom, rgba(15,16,18,0), var(--bg2) 70%); pointer-events: none; z-index: 1; }
 }
 @media (prefers-reduced-motion: reduce) { .wk-scrim, .wk-panel, .wk-pane, .wk-cert, .wk-close { transition: none; animation: none; } }
+
+/* header: tabs row under the name, close pinned top-right */
+.wk-head { padding-right: 5rem; }
+.wk-right { flex-basis: 100%; }
+.wk-close { position: absolute; top: 1.4rem; right: 1.6rem; z-index: 3; background: var(--bg2); }
+@media (max-width: 700px) { .wk-head { padding-right: 1.25rem; } .wk-close { top: 1.1rem; right: 1.1rem; } }
+
+/* Education: polaroid photo strip (fanned, spreads out on hover) + photo lightbox */
+.wk-short { display: none; }
+.wk-snaps { display: flex; align-items: flex-start; margin: 1.4rem 0 .4rem; padding: .6rem 0 1rem .2rem; }
+.wk-snap { position: relative; flex: none; width: 138px; margin-right: -30px; padding: 7px 7px 30px; background: #f3efe6; border: 0; border-radius: 3px; box-shadow: 0 12px 26px rgba(0,0,0,.5); transform: rotate(var(--r)); transition: transform .45s var(--ease), margin .45s var(--ease), box-shadow .3s; cursor: zoom-in; }
+.wk-snap::before { content: ''; position: absolute; top: -9px; left: 50%; width: 46px; height: 17px; background: rgba(201,168,76,.6); transform: translateX(-50%) rotate(-4deg); box-shadow: 0 1px 2px rgba(0,0,0,.2); }
+.wk-snap img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+.wk-snap span { position: absolute; left: 8px; right: 8px; bottom: 7px; font-family: var(--display); font-style: italic; font-size: .8rem; line-height: 1.1; color: #2b2a27; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; }
+.wk-snaps:hover .wk-snap, .wk-snaps:focus-within .wk-snap { margin-right: 16px; transform: rotate(0); }
+.wk-snaps .wk-snap:hover, .wk-snaps .wk-snap:focus-visible { transform: translateY(-8px) rotate(calc(var(--r) * -.4)) scale(1.05); box-shadow: 0 18px 34px rgba(0,0,0,.6), 0 0 0 2px var(--gold); z-index: 2; outline: none; }
+.wk-lb { position: absolute; inset: 0; z-index: 5; display: grid; place-items: center; padding: 2rem; background: rgba(5,6,8,.9); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: wkIn .35s var(--ease); cursor: zoom-out; }
+.wk-lb[hidden] { display: none; }
+.wk-lb figure { margin: 0; max-width: 100%; display: flex; flex-direction: column; align-items: center; background: #f3efe6; padding: 12px 12px 0; border-radius: 4px; box-shadow: 0 30px 70px rgba(0,0,0,.6); }
+.wk-lb img { max-width: min(820px, 100%); max-height: calc(min(88vh, 800px) - 9rem); object-fit: contain; display: block; }
+.wk-lb figcaption { font-family: var(--display); font-style: italic; font-size: 1.05rem; color: #2b2a27; padding: .7rem 0 .8rem; }
+.wk-lb-x { position: absolute; top: 1.1rem; right: 1.1rem; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; border: 1px solid rgba(237,233,224,.3); background: none; color: var(--fg); cursor: pointer; }
+.wk-lb-x svg { width: 16px; height: 16px; }
+@media (max-width: 700px) {
+  .wk-full { display: none; }
+  .wk-short { display: inline; }
+  .wk-snaps { overflow-x: auto; scroll-snap-type: x mandatory; margin-right: -1.25rem; padding: .9rem 1.25rem 1.1rem .3rem; scrollbar-width: none; }
+  .wk-snaps::-webkit-scrollbar { display: none; }
+  .wk-snap { width: 128px; margin-right: 14px; scroll-snap-align: start; }
+  .wk-snaps:hover .wk-snap { margin-right: 14px; transform: rotate(var(--r)); }
+  .wk-lb { padding: 1rem; }
+  .wk-lb img { max-height: 70vh; }
+}
+@media (prefers-reduced-motion: reduce) { .wk-snap, .wk-lb { transition: none; animation: none; } }
 </style>
 </head>
 <body>
@@ -1349,13 +1383,18 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       <div class="wk-right">
         <div class="wk-tabs" role="tablist" aria-label="Work sections">
           <button class="wk-tab" role="tab" id="wk-t-exp" aria-controls="wk-exp" aria-selected="true">Experience</button>
-          <button class="wk-tab" role="tab" id="wk-t-cert" aria-controls="wk-cert" aria-selected="false" tabindex="-1">Certifications</button>
+          <button class="wk-tab" role="tab" id="wk-t-edu" aria-controls="wk-edu" aria-selected="false" tabindex="-1">Education</button>
+          <button class="wk-tab" role="tab" id="wk-t-cert" aria-controls="wk-cert" aria-selected="false" tabindex="-1"><span class="wk-full">Certifications</span><span class="wk-short">Certs</span></button>
           <a class="wk-tab wk-li" href="https://linkedin.com/in/prapanchkokkalemada/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg><span>LinkedIn</span></a>
         </div>
         <button class="wk-close" type="button" data-wk-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
     </header>
 
+    <div class="wk-lb" hidden>
+      <button class="wk-lb-x" type="button" aria-label="Close photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <figure><img alt=""><figcaption></figcaption></figure>
+    </div>
     <div class="wk-body">
       <!-- EXPERIENCE -->
       <section class="wk-pane" id="wk-exp" role="tabpanel" aria-labelledby="wk-t-exp">
@@ -1406,6 +1445,51 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         </ol>
       </section>
 
+      <!-- EDUCATION: same timeline as Experience. Photos are .wk-snap buttons (thumb assets/img/edu/NAME.webp, full NAME-full.webp). -->
+      <section class="wk-pane" id="wk-edu" role="tabpanel" aria-labelledby="wk-t-edu" hidden>
+        <ol class="wk-tl">
+          <li class="wk-item"><span class="wk-logo"><img src="assets/img/badges/msu-broad.png" alt="Michigan State University Broad College of Business logo" width="64" height="64" loading="lazy"></span>
+            <h4 class="wk-role">MBA, Supply Chain Management &amp; Marketing</h4>
+            <span class="wk-org">Michigan State University · Eli Broad College of Business</span>
+            <span class="wk-meta">May 2026 · East Lansing, MI</span>
+            <span class="wk-sub">Beyond the classroom</span>
+            <ul class="wk-pts">
+              <li><b>Secretary</b>, Graduate Supply Chain Management Association (GSCMA)</li>
+              <li><b>First Year Representative</b>, MBA Association</li>
+              <li><b>Member</b>, Broad Consulting Club (BCC)</li>
+              <li><b>Global Student Ambassador</b>: promoted and ran online events featuring MSU alumni across EMEA and APAC</li>
+            </ul>
+            <div class="wk-snaps" aria-label="Photos">
+              <button type="button" class="wk-snap" style="--r:-5deg" data-full="assets/img/edu/msu-ambassador-full.webp" data-cap="Day 1, Global Student Ambassador"><img src="assets/img/edu/msu-ambassador.webp" alt="Day 1, Global Student Ambassador" loading="lazy" width="160" height="160"><span>Student Ambassador</span></button>
+              <button type="button" class="wk-snap" style="--r:3deg" data-full="assets/img/edu/msu-consulting-talk-full.webp" data-cap="Tech consulting talk on M&amp;A timelines"><img src="assets/img/edu/msu-consulting-talk.webp" alt="Tech consulting talk on M&amp;A timelines" loading="lazy" width="160" height="160"><span>Consulting talk</span></button>
+              <button type="button" class="wk-snap" style="--r:-2deg" data-full="assets/img/edu/msu-consulting-workshop-full.webp" data-cap="3-day consulting workshop"><img src="assets/img/edu/msu-consulting-workshop.webp" alt="3-day consulting workshop" loading="lazy" width="160" height="160"><span>Consulting workshop</span></button>
+              <button type="button" class="wk-snap" style="--r:4deg" data-full="assets/img/edu/msu-cohort-full.webp" data-cap="The MBA cohort"><img src="assets/img/edu/msu-cohort.webp" alt="The MBA cohort" loading="lazy" width="160" height="160"><span>The MBA cohort</span></button>
+              <button type="button" class="wk-snap" style="--r:-3deg" data-full="assets/img/edu/msu-graduation-full.webp" data-cap="Graduation day. Go Green!"><img src="assets/img/edu/msu-graduation.webp" alt="Graduation day. Go Green!" loading="lazy" width="160" height="160"><span>Graduation day</span></button>
+            </div>
+          </li>
+          <li class="wk-item"><span class="wk-logo"><img src="assets/img/badges/mitx.png" alt="MIT logo" width="64" height="64" loading="lazy"></span>
+            <h4 class="wk-role">MicroMasters Program in Supply Chain Management</h4>
+            <span class="wk-org">MITx · MIT Center for Transportation &amp; Logistics (CTL)</span>
+            <span class="wk-meta">Completed Jun 2024 · Online</span>
+          </li>
+          <li class="wk-item"><span class="wk-logo"><img src="assets/img/badges/scdl.png" alt="Symbiosis logo" width="64" height="64" loading="lazy"></span>
+            <h4 class="wk-role">Graduate Certificate, Sales, Distribution &amp; Marketing Operations</h4>
+            <span class="wk-org">Symbiosis Centre for Distance Learning</span>
+            <span class="wk-meta">May 2020 – Jan 2021 · Distance learning</span>
+          </li>
+          <li class="wk-item"><span class="wk-logo"><img src="assets/img/badges/nie.png" alt="The National Institute of Engineering logo" width="64" height="64" loading="lazy"></span>
+            <h4 class="wk-role">Bachelor of Engineering, Civil Engineering</h4>
+            <span class="wk-org">The National Institute of Engineering (NIE)</span>
+            <span class="wk-meta">May 2020 · Mysuru, India</span>
+            <span class="wk-sub">Beyond the classroom</span>
+            <ul class="wk-pts">
+              <li><b>Led fundraising and outreach</b> for the college cultural festivals</li>
+              <li><b>Represented NIE in varsity soccer</b></li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
       <!-- CERTIFICATIONS: image in assets/img/certs/ (wrapped in a.wk-img), Verify link on a.wk-verify. A card without either just shows the text. -->
       <section class="wk-pane" id="wk-cert" role="tabpanel" aria-labelledby="wk-t-cert" hidden>
         <ul class="wk-certs">
@@ -1413,7 +1497,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/ibm-data-analyst.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IBM Data Analyst Professional Certificate certificate image"><img src="assets/img/certs/ibm-data-analyst.webp" alt="IBM Data Analyst Professional Certificate certificate" loading="lazy"></a><div class="wk-cert-body"><h4>IBM Data Analyst Professional Certificate</h4><p>IBM · Coursera · Jun 2026</p><a class="wk-verify" href="https://coursera.org/verify/professional-cert/OYGI8BF79CHZ" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/ibm-generative-ai-data-analytics.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IBM Generative AI for Data Analytics certificate image"><img src="assets/img/certs/ibm-generative-ai-data-analytics.webp" alt="IBM Generative AI for Data Analytics certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Generative AI: Enhance your Data Analytics Career</h4><p>IBM · Coursera · Jun 2026</p><a class="wk-verify" href="https://coursera.org/verify/AFPLS4QTC9FP" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
           <li class="wk-cert"><div class="wk-cert-body"><h4>Agile Project Management</h4><p>Certificate</p></div></li>
-          <li class="wk-cert"><div class="wk-cert-body"><h4>Sales &amp; Distribution Management</h4><p>Symbiosis Centre for Distance Learning · Jan 2021</p></div></li>
           <li class="wk-cert"><div class="wk-cert-body"><h4>Project Management Professional <span class="wk-tag">In progress</span></h4><p>PMI</p></div></li>
         </ul>
       </section>
@@ -1451,16 +1534,21 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; select(n); n.focus(); }
     });
   });
+  var lb = wk.querySelector('.wk-lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('figcaption'), lastSnap = null;
+  function lbOpen(b) { lastSnap = b; lbImg.src = b.getAttribute('data-full'); lbImg.alt = b.getAttribute('data-cap'); lbCap.textContent = b.getAttribute('data-cap'); lb.hidden = false; lb.querySelector('.wk-lb-x').focus(); }
+  function lbClose() { lb.hidden = true; lbImg.removeAttribute('src'); if (lastSnap) lastSnap.focus(); }
+  wk.querySelectorAll('.wk-snap').forEach(function (b) { b.addEventListener('click', function () { lbOpen(b); }); });
+  lb.addEventListener('click', function (e) { if (e.target !== lbImg) lbClose(); });
   document.addEventListener('keydown', function (e) {
     if (!wk.classList.contains('open')) return;
-    if (e.key === 'Escape') close();
+    if (e.key === 'Escape') { if (!lb.hidden) lbClose(); else close(); return; }
     if (e.key === 'Tab') {                       // keep focus inside the dialog
-      var f = wk.querySelectorAll('button:not([tabindex="-1"]), a[href]:not(.off)'), a = f[0], z = f[f.length - 1];
+      var f = (lb.hidden ? wk : lb).querySelectorAll('button:not([tabindex="-1"]), a[href]:not(.off)'), a = f[0], z = f[f.length - 1];
       if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
       else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
     }
   });
-  if (/[?&]work=(exp|cert)/.test(location.search)) { open(); if (/work=cert/.test(location.search)) select(tabs[1]); }   // preview hook
+  var m = /[?&]work=(exp|edu|cert)/.exec(location.search); if (m) { open(); select(tabs[{exp: 0, edu: 1, cert: 2}[m[1]]]); }   // preview hook
 })();
 </script>
 </body>
