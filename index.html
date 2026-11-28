@@ -253,7 +253,10 @@
 .wk-cert { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.015); overflow: hidden; transition: border-color .3s, transform .35s var(--ease); }
 .wk-cert:hover { border-color: rgba(201,168,76,.45); transform: translateY(-3px); }
 .wk-img { position: relative; aspect-ratio: 4 / 3; margin: 0; background: #131417; display: grid; place-items: center; overflow: hidden; }
-.wk-img img { width: 100%; height: 100%; object-fit: cover; }
+.wk-img img { width: 100%; height: 100%; object-fit: contain; padding: .85rem; transition: transform .45s var(--ease); }
+a.wk-img { cursor: zoom-in; border-bottom: 1px solid var(--line); }
+a.wk-img:hover img { transform: scale(1.03); }
+.wk-cert p.wk-certno { font-size: .72rem; letter-spacing: .04em; color: rgba(237,233,224,.6); margin: -.6rem 0 1rem; }
 .wk-img.ph { background: repeating-linear-gradient(135deg, rgba(201,168,76,.05) 0 10px, transparent 10px 20px), #121316; }
 .wk-img.ph span { font-family: var(--sans); font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); border: 1px dashed rgba(201,168,76,.35); padding: .5rem .8rem; border-radius: 6px; }
 .wk-cert { border-top: 2px solid rgba(201,168,76,.55); }
@@ -1403,14 +1406,15 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         </ol>
       </section>
 
-      <!-- CERTIFICATIONS: replace each .wk-img.ph with <figure class="wk-img"><img src="assets/img/certs/NAME.webp" alt="..."></figure> and set the Verify href -->
+      <!-- CERTIFICATIONS: image in assets/img/certs/ (wrapped in a.wk-img), Verify link on a.wk-verify. A card without either just shows the text. -->
       <section class="wk-pane" id="wk-cert" role="tabpanel" aria-labelledby="wk-t-cert" hidden>
         <ul class="wk-certs">
-          <li class="wk-cert"><div class="wk-cert-body"><h4>Lean Six Sigma</h4><p>IASSC · May 2026</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
-          <li class="wk-cert"><div class="wk-cert-body"><h4>IBM Data Analyst Professional Certificate</h4><p>IBM · Coursera · Aug 2024</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
-          <li class="wk-cert"><div class="wk-cert-body"><h4>Agile Project Management</h4><p>Certificate</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
-          <li class="wk-cert"><div class="wk-cert-body"><h4>Sales &amp; Distribution Management</h4><p>Symbiosis Centre for Distance Learning · Jan 2021</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
-          <li class="wk-cert"><div class="wk-cert-body"><h4>Project Management Professional <span class="wk-tag">In progress</span></h4><p>PMI</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+          <li class="wk-cert"><a class="wk-img" href="assets/img/certs/lean-six-sigma-yellow-belt.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IASSC Lean Six Sigma Yellow Belt certificate image"><img src="assets/img/certs/lean-six-sigma-yellow-belt.webp" alt="IASSC Lean Six Sigma Yellow Belt certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Lean Six Sigma Yellow Belt</h4><p>IASSC · PeopleCert · Jun 2026</p><p class="wk-certno">Certificate no. GR812000838PK</p><a class="wk-verify" href="https://www.peoplecert.org/for-corporations/certificate-verification-service" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+          <li class="wk-cert"><a class="wk-img" href="assets/img/certs/ibm-data-analyst.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IBM Data Analyst Professional Certificate certificate image"><img src="assets/img/certs/ibm-data-analyst.webp" alt="IBM Data Analyst Professional Certificate certificate" loading="lazy"></a><div class="wk-cert-body"><h4>IBM Data Analyst Professional Certificate</h4><p>IBM · Coursera · Jun 2026</p><a class="wk-verify" href="https://coursera.org/verify/professional-cert/OYGI8BF79CHZ" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+          <li class="wk-cert"><a class="wk-img" href="assets/img/certs/ibm-generative-ai-data-analytics.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IBM Generative AI for Data Analytics certificate image"><img src="assets/img/certs/ibm-generative-ai-data-analytics.webp" alt="IBM Generative AI for Data Analytics certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Generative AI: Enhance your Data Analytics Career</h4><p>IBM · Coursera · Jun 2026</p><a class="wk-verify" href="https://coursera.org/verify/AFPLS4QTC9FP" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+          <li class="wk-cert"><div class="wk-cert-body"><h4>Agile Project Management</h4><p>Certificate</p></div></li>
+          <li class="wk-cert"><div class="wk-cert-body"><h4>Sales &amp; Distribution Management</h4><p>Symbiosis Centre for Distance Learning · Jan 2021</p></div></li>
+          <li class="wk-cert"><div class="wk-cert-body"><h4>Project Management Professional <span class="wk-tag">In progress</span></h4><p>PMI</p></div></li>
         </ul>
       </section>
     </div>
