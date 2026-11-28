@@ -189,6 +189,108 @@
     /* Dashboards and Code: short industry phrase under each project title (same look as the case-card subtitles) */
     .dash-table .dash-sub { display: block; margin-top: .2rem; font-family: var(--display); font-style: italic; font-size: .98rem; line-height: 1.3; color: var(--gold); }
   </style>
+<style>
+/* ===== "View My Work" overlay (Experience + Certifications) ===== */
+.wk { position: fixed; inset: 0; z-index: 8500; display: flex; align-items: center; justify-content: center; padding: 4vh 1.5rem; visibility: hidden; pointer-events: none; }
+.wk.open { visibility: visible; pointer-events: auto; }
+.wk-scrim { position: absolute; inset: 0; background: rgba(5,6,8,.74); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); opacity: 0; transition: opacity .45s var(--ease); }
+.wk.open .wk-scrim { opacity: 1; }
+.wk-panel { position: relative; width: min(980px, 100%); height: min(88vh, 800px); display: flex; flex-direction: column; background: var(--bg2); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 30px 80px rgba(0,0,0,.6); overflow: hidden; opacity: 0; transform: translateY(24px) scale(.985); transition: opacity .45s var(--ease), transform .55s var(--ease); }
+.wk.open .wk-panel { opacity: 1; transform: none; }
+.wk-panel::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: .7; }
+
+/* header: title left, tabs top-right (like the reference), close button */
+.wk-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.6rem 2.25rem 0; }
+.wk-kicker { font-family: var(--sans); font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 0 0 .35rem; }
+.wk-title { font-family: var(--display); font-weight: 500; font-size: 2.2rem; line-height: 1.1; color: var(--fg); margin: 0; }
+.wk-title em { color: var(--gold); font-style: italic; font-weight: 400; }
+/* credentials line, styled like a 'partnered with' strip: small caps with hairline dividers */
+.wk-creds { display: flex; flex-wrap: wrap; align-items: center; list-style: none; margin: .7rem 0 0; padding: .75rem 0 0; border-top: 1px solid var(--line); }
+.wk-creds li { font-family: var(--sans); font-size: .66rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); padding: 0 1rem; line-height: 1; }
+.wk-creds li:first-child { padding-left: 0; }
+.wk-creds li + li { border-left: 1px solid rgba(201,168,76,.45); }
+.wk-head { padding-bottom: 2rem; }
+.wk-right { display: flex; align-items: center; gap: .75rem; align-self: flex-start; }
+.wk-tabs { display: flex; gap: .25rem; padding: .3rem; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.02); }
+.wk-tab { font-family: var(--sans); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); background: none; border: 0; padding: .6rem 1.1rem; border-radius: 999px; cursor: pointer; transition: color .25s, background .25s; }
+.wk-tab:hover { color: var(--fg); }
+.wk-tab[aria-selected="true"] { color: var(--bg); background: var(--gold); }
+.wk-li { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; color: var(--gold); border-left: 1px solid var(--line); border-radius: 0 999px 999px 0; margin-left: .15rem; }
+.wk-li svg { width: 13px; height: 13px; }
+.wk-li:hover { color: var(--bg); background: var(--gold); border-radius: 999px; }
+.wk-close { width: 42px; height: 42px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--fg); cursor: pointer; transition: border-color .25s, color .25s, transform .3s var(--ease); }
+.wk-close:hover { border-color: var(--gold); color: var(--gold); transform: rotate(90deg); }
+.wk-close svg { width: 16px; height: 16px; }
+
+.wk-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 1.75rem 2.25rem 2.5rem; scrollbar-width: thin; scrollbar-color: rgba(201,168,76,.35) transparent; }
+.wk-pane[hidden] { display: none; }
+.wk-pane { animation: wkIn .45s var(--ease); }
+@keyframes wkIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+/* section label with icon box (reference "Career" row) */
+.wk-sec { display: flex; align-items: center; gap: .9rem; margin: 0 0 1.4rem; }
+.wk-ico { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 10px; border: 1px solid rgba(201,168,76,.35); background: rgba(201,168,76,.06); color: var(--gold); }
+.wk-ico svg { width: 18px; height: 18px; }
+.wk-sec h3 { font-family: var(--display); font-weight: 500; font-size: 1.45rem; color: var(--fg); margin: 0; }
+
+/* timeline */
+.wk-tl { list-style: none; margin: 0 0 0 22px; padding: 0; border-left: 1px solid var(--line); }
+.wk-item { position: relative; padding: 0 0 2.2rem 2.6rem; }
+.wk-item:last-child { padding-bottom: .25rem; }
+.wk-logo { position: absolute; left: -23px; top: -.15rem; width: 46px; height: 46px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 0 0 4px var(--bg2), 0 0 0 5px rgba(201,168,76,.45); overflow: hidden; }
+.wk-logo img { width: 72%; height: 72%; object-fit: contain; }
+.wk-role { font-family: var(--display); font-weight: 500; font-size: 1.3rem; line-height: 1.25; color: var(--fg); margin: 0 0 .3rem; }
+.wk-org { display: block; font-family: var(--sans); font-size: .82rem; color: var(--gold); margin-bottom: .15rem; }
+.wk-meta { display: block; font-family: var(--sans); font-size: .72rem; letter-spacing: .06em; color: var(--muted); margin-bottom: .75rem; }
+.wk-pts { margin: 0; padding: 0; list-style: none; }
+.wk-pts li { position: relative; font-family: var(--sans); font-weight: 300; font-size: .9rem; line-height: 1.65; color: rgba(237,233,224,.78); padding-left: 1.1rem; margin-bottom: .4rem; }
+.wk-pts li::before { content: ''; position: absolute; left: 0; top: .72em; width: 5px; height: 1px; background: var(--gold); }
+.wk-pts b { color: var(--fg); font-weight: 500; }
+.wk-sub { display: block; font-family: var(--sans); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 1.1rem 0 .5rem; }
+
+/* certifications grid */
+.wk-certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+.wk-cert { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.015); overflow: hidden; transition: border-color .3s, transform .35s var(--ease); }
+.wk-cert:hover { border-color: rgba(201,168,76,.45); transform: translateY(-3px); }
+.wk-img { position: relative; aspect-ratio: 4 / 3; margin: 0; background: #131417; display: grid; place-items: center; overflow: hidden; }
+.wk-img img { width: 100%; height: 100%; object-fit: cover; }
+.wk-img.ph { background: repeating-linear-gradient(135deg, rgba(201,168,76,.05) 0 10px, transparent 10px 20px), #121316; }
+.wk-img.ph span { font-family: var(--sans); font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); border: 1px dashed rgba(201,168,76,.35); padding: .5rem .8rem; border-radius: 6px; }
+.wk-cert { border-top: 2px solid rgba(201,168,76,.55); }
+.wk-cert-body { padding: 1.2rem 1.25rem 1.3rem; display: flex; flex-direction: column; flex: 1; }
+.wk-cert h4 { font-family: var(--display); font-weight: 500; font-size: 1.15rem; line-height: 1.3; color: var(--fg); margin: 0 0 .25rem; }
+.wk-cert p { font-family: var(--sans); font-size: .78rem; color: var(--muted); margin: 0 0 1rem; }
+.wk-verify { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: .4rem; font-family: var(--sans); font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; color: var(--gold); border: 1px solid rgba(201,168,76,.45); padding: .55rem .9rem; border-radius: 999px; transition: background .25s, color .25s; }
+.wk-verify:hover { background: var(--gold); color: var(--bg); }
+.wk-verify.off { display: none; }
+.wk-tag { display: inline-block; font-family: var(--sans); font-size: .58rem; letter-spacing: .14em; text-transform: uppercase; color: var(--bg); background: var(--gold); padding: .2rem .5rem; border-radius: 4px; margin-left: .4rem; vertical-align: middle; }
+
+html.wk-lock, html.wk-lock body { overflow: hidden !important; }
+
+/* phones: full-screen sheet, tabs become a bottom bar (like the reference on mobile) */
+@media (max-width: 700px) {
+  .wk { padding: 0; align-items: flex-end; }
+  .wk-panel { width: 100%; height: 100dvh; border-radius: 0; border: 0; transform: translateY(40px); }
+  .wk-head { padding: 1.25rem 1.25rem 0; }
+  .wk-title { font-size: 1.65rem; padding-right: 3.2rem; }
+  .wk-close { position: absolute; top: 1.1rem; right: 1.1rem; z-index: 3; background: var(--bg2); }
+  .wk-tabs { position: absolute; left: 50%; bottom: calc(1rem + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 2; background: rgba(15,16,18,.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 10px 30px rgba(0,0,0,.5); }
+  .wk-tab { padding: .75rem 1rem; font-size: .64rem; letter-spacing: .1em; white-space: nowrap; }
+  .wk-li span { display: none; }
+  .wk-li { padding: .75rem .9rem; }
+  .wk-head { padding-bottom: 1.5rem; }
+  .wk-body { padding: 1.25rem 1.25rem 6.5rem; }
+  .wk-tl { margin-left: 19px; }
+  .wk-item { padding-left: 2.1rem; }
+  .wk-logo { left: -19px; width: 38px; height: 38px; }
+  .wk-creds li { padding: 0 .7rem; font-size: .6rem; letter-spacing: .18em; }
+  .wk-role { font-size: 1.15rem; }
+  .wk-pts li { font-size: .88rem; }
+  .wk-certs { grid-template-columns: 1fr; }
+  .wk-panel::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 7rem; background: linear-gradient(to bottom, rgba(15,16,18,0), var(--bg2) 70%); pointer-events: none; z-index: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .wk-scrim, .wk-panel, .wk-pane, .wk-cert, .wk-close { transition: none; animation: none; } }
+</style>
 </head>
 <body>
 
@@ -266,7 +368,7 @@
       I specialize in capacity planning, fulfillment operations, process standardization, and performance management across high-volume categories.
       </p>
     <div class="hero-actions" id="h-act">
-      <a class="btn-pri mag" href="scopsim.html"><span>View My Work ↗</span></a>
+      <a class="btn-pri mag" href="#work" data-wk-open><span>View My Work ↗</span></a>
       <a class="icon-link" href="https://linkedin.com/in/prapanchkokkalemada/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg></a>
       <button type="button" class="icon-link" data-req="email" aria-label="Get my email address" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></button>
     </div>
@@ -1231,6 +1333,131 @@
   });
 })();
 
+</script>
+<!-- "View My Work" overlay: Experience + Certifications. Opened by any element with [data-wk-open]. -->
+<div class="wk" id="wk" role="dialog" aria-modal="true" aria-labelledby="wk-title" aria-hidden="true">
+  <div class="wk-scrim" data-wk-close></div>
+  <div class="wk-panel">
+    <header class="wk-head">
+      <div>
+        <h2 class="wk-title" id="wk-title">Prapanch <em>(Punch)</em> Kokkalemada</h2>
+        <ul class="wk-creds" aria-label="Credentials"><li>MBA</li><li>Engineer</li><li>SCMP</li><li>PMP</li></ul>
+      </div>
+      <div class="wk-right">
+        <div class="wk-tabs" role="tablist" aria-label="Work sections">
+          <button class="wk-tab" role="tab" id="wk-t-exp" aria-controls="wk-exp" aria-selected="true">Experience</button>
+          <button class="wk-tab" role="tab" id="wk-t-cert" aria-controls="wk-cert" aria-selected="false" tabindex="-1">Certifications</button>
+          <a class="wk-tab wk-li" href="https://linkedin.com/in/prapanchkokkalemada/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg><span>LinkedIn</span></a>
+        </div>
+        <button class="wk-close" type="button" data-wk-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+    </header>
+
+    <div class="wk-body">
+      <!-- EXPERIENCE -->
+      <section class="wk-pane" id="wk-exp" role="tabpanel" aria-labelledby="wk-t-exp">
+        <ol class="wk-tl">
+          <li class="wk-item"><span class="wk-logo"><img src="assets/img/companies/six-flags.png" alt="Six Flags logo" width="64" height="64" loading="lazy"></span>
+            <h4 class="wk-role">MBA Associate, Supply Chain &amp; Operational Improvement</h4>
+            <span class="wk-org">Six Flags Entertainment Corp.</span>
+            <span class="wk-meta">May 2025 – Nov 2025 · Sandusky, OH</span>
+            <ul class="wk-pts">
+              <li>Managed vendor relationships across <b>42 operations</b> and recommended standard operating procedures for the post-merger transition roadmap.</li>
+              <li>Recovered <b>~$90K</b> in at-risk revenue from RFP to PO execution with Park Operations, Finance and Order Management.</li>
+              <li>Cut corporate reporting lag by <b>60%</b> (121 manual audit hours a year) with SQL-to-Power BI dashboards for forecasts, vendor performance and capacity.</li>
+              <li>Lifted CSAT from <b>80% to 86%</b> by tuning queue thresholds, merchandising and staff scheduling from in-app feedback.</li>
+            </ul>
+          </li>
+          <li class="wk-item"><span class="wk-logo"><img src="assets/img/companies/msu-burgess.png" alt="Michigan State University logo" width="64" height="64" loading="lazy"></span>
+            <h4 class="wk-role">Research Lead, Funnel &amp; Drop-off Analysis</h4>
+            <span class="wk-org">Burgess Institute for Entrepreneurship and Innovation</span>
+            <span class="wk-meta">Aug 2024 – May 2025 · Lansing, MI</span>
+            <ul class="wk-pts">
+              <li>Helped secure <b>$300K</b> in funding with investor-ready diligence findings and P&amp;L-aligned action items.</li>
+              <li>Saved <b>150+ manual hours</b> with an AI-powered n8n workflow that scores ventures on 5 viability frameworks, now used in incubator workshops.</li>
+            </ul>
+          </li>
+          <li class="wk-item"><span class="wk-logo"><img src="assets/img/companies/ward-tires.png" alt="Ward Tires logo" width="64" height="64" loading="lazy"></span>
+            <h4 class="wk-role">Strategic Account Manager, Go-to-Market</h4>
+            <span class="wk-org">Ward Tires Group</span>
+            <span class="wk-meta">Feb 2023 – Jul 2024 · Calgary, AB</span>
+            <ul class="wk-pts">
+              <li>Captured <b>6%</b> incremental margin through competitor benchmarking, segmentation and tiered SLA pricing.</li>
+              <li>Held <b>98%+ OTIF</b> while lowering cost-to-serve through volume consolidation and network optimization.</li>
+            </ul>
+            <span class="wk-sub">Earlier at Ward Tires · Sales and Operations · Jul 2021 – Jan 2023</span>
+            <ul class="wk-pts">
+              <li>Generated <b>$2.5M</b> in annual sales leading a 35-person team across 300+ accounts.</li>
+              <li>Reached a <b>95%</b> renewal rate through demand forecasting and in-stock monitoring.</li>
+            </ul>
+          </li>
+          <li class="wk-item"><span class="wk-logo"><img src="assets/img/companies/fiverr.png" alt="Fiverr logo" width="64" height="64" loading="lazy"></span>
+            <h4 class="wk-role">Marketing Consultant, E-commerce Growth</h4>
+            <span class="wk-org">Fiverr</span>
+            <span class="wk-meta">Aug 2020 – Jun 2021 · Toronto, ON</span>
+            <ul class="wk-pts">
+              <li>Improved CTR by <b>137%</b> by mapping customer journeys in Google Analytics and running 25+ A/B tests.</li>
+              <li>Managed catalog listings and ad content across Shopify and Amazon FBA.</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <!-- CERTIFICATIONS: replace each .wk-img.ph with <figure class="wk-img"><img src="assets/img/certs/NAME.webp" alt="..."></figure> and set the Verify href -->
+      <section class="wk-pane" id="wk-cert" role="tabpanel" aria-labelledby="wk-t-cert" hidden>
+        <ul class="wk-certs">
+          <li class="wk-cert"><div class="wk-cert-body"><h4>Lean Six Sigma</h4><p>IASSC · May 2026</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+          <li class="wk-cert"><div class="wk-cert-body"><h4>IBM Data Analyst Professional Certificate</h4><p>IBM · Coursera · Aug 2024</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+          <li class="wk-cert"><div class="wk-cert-body"><h4>Agile Project Management</h4><p>Certificate</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+          <li class="wk-cert"><div class="wk-cert-body"><h4>Sales &amp; Distribution Management</h4><p>Symbiosis Centre for Distance Learning · Jan 2021</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+          <li class="wk-cert"><div class="wk-cert-body"><h4>Project Management Professional <span class="wk-tag">In progress</span></h4><p>PMI</p><a class="wk-verify off" href="#" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var wk = document.getElementById('wk'); if (!wk) return;
+  var tabs = wk.querySelectorAll('.wk-tab[role="tab"]'), body = wk.querySelector('.wk-body'), last = null;
+  function select(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    body.scrollTop = 0;
+  }
+  function open(e) {
+    if (e) e.preventDefault();
+    last = document.activeElement;
+    wk.classList.add('open'); wk.setAttribute('aria-hidden', 'false');
+    document.documentElement.classList.add('wk-lock');
+    setTimeout(function () { wk.querySelector('.wk-tab[aria-selected="true"]').focus(); }, 60);
+  }
+  function close() {
+    wk.classList.remove('open'); wk.setAttribute('aria-hidden', 'true');
+    document.documentElement.classList.remove('wk-lock');
+    if (last && last.focus) last.focus();
+  }
+  document.querySelectorAll('[data-wk-open]').forEach(function (b) { b.addEventListener('click', open); });
+  wk.querySelectorAll('[data-wk-close]').forEach(function (b) { b.addEventListener('click', close); });
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { select(t); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; select(n); n.focus(); }
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!wk.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'Tab') {                       // keep focus inside the dialog
+      var f = wk.querySelectorAll('button:not([tabindex="-1"]), a[href]:not(.off)'), a = f[0], z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+      else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+    }
+  });
+  if (/[?&]work=(exp|cert)/.test(location.search)) { open(); if (/work=cert/.test(location.search)) select(tabs[1]); }   // preview hook
+})();
 </script>
 </body>
 </html>
