@@ -932,3 +932,10 @@ a.word-link:hover, a.word-link:focus-visible { color: var(--fg); text-decoration
     padding: .5rem .75rem .35rem; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold);
   }
 }
+
+/* ─── ROUNDED CORNERS: buttons and boxes match the About focus cards (8px; small tags 6px) ─── */
+.btn-pri, .nav-cta, #mobile-menu .mob-cta, .ft-top-btn, .print-btn, .sc-btn, .case-back,
+.sim-run-btn, .sim-reset-btn, .sim-carry-btn, .sim-guide-step, .sim-input-group, .sim-field-row input[type="number"], .sim-scenario-card,
+.sim-placeholder, .sim-cost-breakdown, .sim-chart-block, .qsim-chart-block, .sim-commentary,
+.edu-card, #vmodal button, #vmodvid, .req-dialog, .req-dialog input, .req-dialog button, .portrait-location-badge, .ct-availability, .table-wrap { border-radius: 8px; }
+.exp-tag, .edu-card-badge, .case-badge, .pill, .sig-tag, .util-bar-wrap { border-radius: 6px; }
