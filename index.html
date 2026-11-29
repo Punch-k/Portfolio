@@ -88,6 +88,67 @@
     .icon-link-lg { width: 58px; height: 58px; }
     .icon-link-lg svg { width: 24px; height: 24px; }
     .hero-actions .icon-link { margin-left: -.5rem; }
+    /* "Scroll to Explore" now sits in the hero block, right under the View My Work row (was pinned to the bottom edge) */
+    .hero-content .scroll-hint { position: static; display: flex; margin-top: 1.9rem; opacity: 0; animation: hintIn .7s 1.4s var(--ease) forwards; }
+    .hero-content .scroll-hint .scroll-line { height: 0; animation: sline 1.8s 1.6s var(--ease) forwards; }
+    @keyframes hintIn { to { opacity: 1; } }
+    /* ── Supply Chain Pulse: frosted cards stacked beside the portrait, wire along the hero's bottom edge ── */
+    .hero-pulse { position: absolute; z-index: 2; right: clamp(1.5rem, 5vw, 3rem); top: 50%; transform: translateY(-46%); width: clamp(230px, 21vw, 280px);
+      opacity: 0; transition: opacity .9s 1.3s, transform .9s 1.3s var(--ease); }
+    .hero-pulse.show { opacity: 1; transform: translateY(-50%); }
+    .pulse-upd { display: block; margin-top: .55rem; font-size: .55rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(237,233,224,.45); line-height: 1.5; }
+    .pulse-grid { display: flex; flex-direction: column; gap: .55rem; }
+    .pulse-tile { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "lab lab" "val spark" "meta meta"; gap: .25rem .7rem; align-items: end;
+      padding: .75rem .95rem .8rem; border-radius: 12px; text-decoration: none; color: inherit;
+      background: rgba(10,11,13,.42); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2);
+      border: 0; box-shadow: 0 12px 30px rgba(0,0,0,.25); transition: background .3s, transform .3s var(--ease); }
+    .pulse-tile:hover { background: rgba(10,11,13,.62); transform: translateX(-3px); }
+    .pulse-lab { grid-area: lab; font-size: .55rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(237,233,224,.6); }
+    .pulse-val { grid-area: val; font-family: var(--display); font-size: clamp(1.45rem, 2vw, 1.85rem); line-height: 1; color: var(--fg); letter-spacing: .02em; white-space: nowrap; }
+    .pulse-val small { font-family: var(--sans); font-size: .52rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(237,233,224,.5); margin-left: .3rem; }
+    .pulse-spark { grid-area: spark; width: 70px; height: 26px; overflow: visible; }
+    .pulse-spark path { fill: none; stroke: var(--gold); stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 400; stroke-dashoffset: 400; transition: stroke-dashoffset 1.6s var(--ease) 1.6s; }
+    .pulse-spark .area { stroke: none; fill: url(#pulseFade); stroke-dasharray: none; }
+    .pulse-spark circle { fill: var(--gold); }
+    .hero-pulse.in .pulse-spark path { stroke-dashoffset: 0; }
+    .pulse-meta { grid-area: meta; display: flex; gap: .55rem; align-items: center; font-size: .6rem; color: rgba(237,233,224,.5); }
+    .pulse-chg { font-variant-numeric: tabular-nums; color: rgba(237,233,224,.85); }
+    .pulse-chg.up::before { content: '▲ '; color: var(--gold); font-size: .52rem; }
+    .pulse-chg.dn::before { content: '▼ '; color: rgba(237,233,224,.55); font-size: .52rem; }
+    .pulse-tile.skel { min-height: 82px; }
+    .pulse-tile.skel .pulse-val { color: transparent; background: rgba(255,255,255,.06); border-radius: 4px; width: 60%; }
+    /* Wire: full-bleed strip in the empty space under "Scroll to Explore" */
+    section#section-intro { padding-bottom: 4.4rem; } /* room for the wire pinned to the hero's bottom edge */
+    .pulse-wire { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: flex; align-items: center;
+      background: rgba(10,11,13,.6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      opacity: 0; transition: opacity .9s 1.6s; }
+    .pulse-wire.show { opacity: 1; }
+    .pulse-wire-tag { flex: none; padding: .8rem 1rem .8rem clamp(1.5rem, 5vw, 3rem); font-size: .58rem; letter-spacing: .22em; text-transform: uppercase; color: var(--bg); background: var(--gold); font-weight: 500; }
+    .pulse-wire-view { position: relative; flex: 1; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); }
+    .pulse-track { display: flex; width: max-content; animation: wire var(--dur, 90s) linear infinite; }
+    .pulse-wire:hover .pulse-track, .pulse-wire:focus-within .pulse-track { animation-play-state: paused; }
+    @keyframes wire { to { transform: translateX(-50%); } }
+    .pulse-item { display: inline-flex; align-items: baseline; gap: .6rem; padding: .8rem 1.6rem; white-space: nowrap; text-decoration: none; color: rgba(237,233,224,.8); font-size: .82rem; border-right: 1px solid var(--line); transition: color .2s; }
+    .pulse-item:hover, .pulse-item:focus-visible { color: var(--gold); }
+    .pulse-item span { font-size: .56rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); opacity: .85; }
+    .pulse-item time { font-size: .62rem; color: var(--muted); }
+    @media (prefers-reduced-motion: reduce) { .pulse-track { animation: none; } .pulse-wire-view { overflow-x: auto; } }
+    /* Tablets and phones: hide the indicator cards, keep the wire */
+    @media (max-width: 900px) {
+      .hero-pulse { display: none; } /* indicator cards are desktop-only; the wire stays */
+      .pulse-item { font-size: .78rem; padding: .75rem 1.1rem; }
+    }
+    @media (max-width: 600px) {
+      .pulse-wire-tag { padding-left: 1.4rem; }
+    }
+    /* ── About: achievement numbers (moved from the old stat strip) ── */
+    .proof-row { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 1.6rem 0 1.2rem; padding: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .proof-row li { display: flex; flex-direction: column; gap: .2rem; padding: .9rem .9rem .9rem 0; font-size: .58rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); line-height: 1.35; }
+    .proof-row li + li { padding-left: .9rem; border-left: 1px solid var(--line); }
+    .proof-row b { font-family: var(--display); font-weight: 400; font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: .02em; color: var(--gold); line-height: 1; }
+    .proof-row em { font-family: 'EB Garamond', serif; font-size: .82rem; letter-spacing: 0; text-transform: none; color: rgba(237,233,224,.55); }
+    @media (max-width: 600px) { .proof-row { grid-template-columns: 1fr 1fr; } .proof-row li:nth-child(3) { padding-left: 0; border-left: 0; } .proof-row li:nth-child(-n+2) { border-bottom: 1px solid var(--line); } }
+
     .contact-display-heading { margin-bottom: 1.4rem; }
     .contact-icons { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
     /* Email / resume request dialog */
@@ -448,12 +509,24 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       <a class="btn-pri mag" href="#work" data-wk-open><span>View My Work ↗</span></a>
       <a class="icon-link" href="https://linkedin.com/in/prapanchkokkalemada/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg></a>
       <button type="button" class="icon-link" data-req="email" aria-label="Get my email address" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></button>
+      <a class="icon-link" href="https://github.com/Punch-k" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
     </div>
+    <div class="scroll-hint" aria-hidden="true"><div class="scroll-line"></div> Scroll to Explore 🔻</div>
   </div>
-  <div class="scroll-hint" aria-hidden="true"><div class="scroll-line"></div> Scroll to Explore 🔻</div>
+  <!-- SUPPLY CHAIN PULSE: live global indicators (frosted cards beside the portrait) + headline wire.
+       Data: data/pulse.json, refreshed every 6h by .github/workflows/pulse.yml (scripts/fetch_pulse.py). -->
+  <aside class="hero-pulse" id="pulse" aria-label="Supply chain indicators">
+    <div class="pulse-grid" id="pulse-grid" role="list"></div>
+    <span class="pulse-upd" id="pulse-upd">Refreshed every 6h</span>
+  </aside>
+  <div class="pulse-wire" id="pulse-wire" aria-label="Latest supply chain headlines">
+    <span class="pulse-wire-tag">Wire</span>
+    <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
+  </div>
 </section>
 
-<!-- ── STAT STRIP ─────────────────────────────────────── -->
+<!-- Old achievement strip (numbers now live in About as .proof-row); restore by removing the comment markers.
+ ── STAT STRIP ─────────────────────────────────────── 
 <div class="stat-strip" role="list" aria-label="Key achievements">
   <div class="stat-strip-item" role="listitem">
     <div class="stat-strip-n"><span data-count="3" data-sfx="MM">0%</span></div>
@@ -472,6 +545,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     <div class="stat-strip-l">Time-to-Market<br><em style="font-family: 'EB Garamond', serif;">New Product Strategy</em></div>
   </div>
 </div>
+-->
 
 <!-- ── SCRUB INTRO ────────────────────────────────────── -->
 <div class="intro-copy" id="scrub-section">
@@ -492,8 +566,12 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
      <p class="body-xl scrub-text" id="scrub-text" data-a="up" data-delay="100">
        I bring capacity planning, fulfillment operations, process standardization and performance management together, so growing companies in high-volume categories scale on time and on budget, without the chaos.
      </p>
-      <br>
-     <br>
+     <ul class="proof-row" aria-label="Key achievements" data-a="up" data-delay="150">
+       <li><b><span data-count="3" data-sfx="MM">0</span></b>Overhead reduced<em>Enterprise Performance</em></li>
+       <li><b><span data-count="60" data-sfx="%">0</span></b>Faster reporting<em>Risk Assessment</em></li>
+       <li><b><span data-count="15" data-sfx="+">0</span></b>Dashboards built<em>Analytics Assets</em></li>
+       <li><b><span data-count="90" data-sfx=" Days">0</span></b>Time-to-market<em>New Product Strategy</em></li>
+     </ul>
    </div>
  
     <!-- Truck game deactivated at the user's request; restore by removing the comment markers.
@@ -1198,6 +1276,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       <div class="contact-icons" role="group" aria-label="Connect">
         <a class="icon-link icon-link-lg" href="https://linkedin.com/in/prapanchkokkalemada/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg></a>
         <button type="button" class="icon-link icon-link-lg" data-req="email" aria-label="Get my email address" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></button>
+        <a class="icon-link icon-link-lg" href="https://github.com/Punch-k" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
         <button type="button" class="icon-link icon-link-lg" data-req="resume" aria-label="Download my resume" title="Resume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></button>
       </div>
    
@@ -1299,6 +1378,59 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="assets/js/script.js"></script>
+<script>
+/* Supply Chain Pulse: renders data/pulse.json (refreshed every 6h by a GitHub Action). Hides itself if the data is missing. */
+(function () {
+  var sec = document.getElementById('pulse'), wire = document.getElementById('pulse-wire'); if (!sec) return;
+  var grid = document.getElementById('pulse-grid'), track = document.getElementById('pulse-track'), upd = document.getElementById('pulse-upd');
+  for (var k = 0; k < 4; k++) grid.insertAdjacentHTML('beforeend', '<div class="pulse-tile skel" role="listitem"><span class="pulse-lab">&nbsp;</span><span class="pulse-val">00.0</span></div>');
+  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+  function day(d) { return new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); }
+  function month(d) { return new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' }); }
+  function ago(iso) { if (!iso) return ''; var h = Math.round((Date.now() - Date.parse(iso)) / 36e5); return h < 1 ? 'just now' : h < 24 ? h + 'h ago' : Math.round(h / 24) + 'd ago'; }
+  function spark(vals) {
+    var NS = 'http://www.w3.org/2000/svg', w = 84, h = 30, mn = Math.min.apply(0, vals), mx = Math.max.apply(0, vals), r = (mx - mn) || 1;
+    var pts = vals.map(function (v, i) { return [i / (vals.length - 1) * w, h - 3 - (v - mn) / r * (h - 6)]; });
+    var d = pts.map(function (p, i) { return (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join('');
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('class', 'pulse-spark'); svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h); svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('aria-hidden', 'true');
+    svg.innerHTML = '<defs><linearGradient id="pulseFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(201,168,76,.25)"/><stop offset="1" stop-color="rgba(201,168,76,0)"/></linearGradient></defs>';
+    var area = document.createElementNS(NS, 'path'); area.setAttribute('class', 'area'); area.setAttribute('d', d + 'L' + w + ' ' + h + 'L0 ' + h + 'Z'); svg.appendChild(area);
+    var line = document.createElementNS(NS, 'path'); line.setAttribute('d', d); svg.appendChild(line);
+    var last = pts[pts.length - 1], c = document.createElementNS(NS, 'circle');
+    c.setAttribute('cx', last[0]); c.setAttribute('cy', last[1]); c.setAttribute('r', 2.2); svg.appendChild(c);
+    return svg;
+  }
+  fetch('data/pulse.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+    grid.innerHTML = '';
+    d.indicators.forEach(function (i) {
+      var t = el('a', 'pulse-tile'); t.href = i.source; t.target = '_blank'; t.rel = 'noopener noreferrer';
+      t.setAttribute('role', 'listitem'); t.title = i.note;
+      t.appendChild(el('span', 'pulse-lab', i.label));
+      var dollar = i.unit.indexOf('$') === 0;
+      var v = el('span', 'pulse-val', (dollar ? '$' : '') + Number(i.value).toFixed(i.dec != null ? i.dec : 2)); v.appendChild(el('small', null, i.unit.replace(/^\$ \/ /, '/ ')));
+      t.appendChild(v); t.appendChild(spark(i.spark));
+      var m = el('span', 'pulse-meta');
+      if (i.yoy_pct != null) m.appendChild(el('span', 'pulse-chg ' + (i.yoy_pct >= 0 ? 'up' : 'dn'), Math.abs(i.yoy_pct) + '% YoY'));
+      m.appendChild(el('span', null, 'as of ' + (i.freq === 'monthly' ? month(i.date) : day(i.date))));
+      t.appendChild(m); grid.appendChild(t);
+    });
+    var items = d.news.map(function (n) {
+      var a = el('a', 'pulse-item'); a.href = n.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      a.appendChild(el('span', null, n.source)); a.appendChild(document.createTextNode(n.title));
+      if (n.date) a.appendChild(el('time', null, ago(n.date)));
+      return a;
+    });
+    items.forEach(function (a) { track.appendChild(a); });
+    items.forEach(function (a) { var c = a.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.tabIndex = -1; track.appendChild(c); }); /* 2nd copy = seamless loop */
+    track.style.setProperty('--dur', Math.max(60, items.length * 7) + 's');
+    upd.textContent = 'Refreshed every 6h · IMF PortWatch, FRED';
+    sec.classList.add('show'); wire.classList.add('show');
+    requestAnimationFrame(function () { sec.classList.add('in'); });
+  }).catch(function () { sec.hidden = true; wire.hidden = true; });
+})();
+
+</script>
 <script>
 /* Education badges: tap toggles the tooltip on touch screens; badges without an href are placeholders */
 (function () {
