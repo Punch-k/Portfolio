@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:14+00:00",
+ "updated": "2026-11-29T20:29+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,22 +156,70 @@
  ],
  "news": [
   {
-   "title": "Messina Line adds Sohar call to Jolly Line service",
-   "link": "https://container-news.com/messina-line-adds-sohar-call-to-jolly-line-service/",
+   "title": "MSC to apply peak season surcharge on European short-sea trades",
+   "link": "https://container-news.com/msc-to-apply-peak-season-surcharge-on-european-short-sea-trades/",
    "source": "Container News",
-   "date": "2026-11-29T07:00:47+00:00"
+   "date": "2026-11-29T19:00:16+00:00"
   },
   {
-   "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-   "link": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
+   "title": "Hengli pours billions more into Chinese shipbuilding capacity",
+   "link": "https://splash247.com/hengli-pours-billions-more-into-chinese-shipbuilding-capacity/",
+   "source": "Splash247",
+   "date": "2026-11-29T19:00:00+00:00"
+  },
+  {
+   "title": "News in Brief Podcast | Week 47 | Pre-CNY contracting and DAWB woes",
+   "link": "https://theloadstar.com/news-in-brief-podcast-week-47-pre-cny-contracting-and-dawb-woes/",
+   "source": "The Loadstar",
+   "date": "2026-11-29T17:00:54+00:00"
+  },
+  {
+   "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
+   "link": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
    "source": "gCaptain",
-   "date": "2026-11-29T01:16:14+00:00"
+   "date": "2026-11-29T15:08:11+00:00"
+  },
+  {
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+   "source": "FreightWaves",
+   "date": "2026-11-29T12:00:00+00:00"
   },
   {
    "title": "US forces disable bulker day after it turned back from blockade",
    "link": "https://www.seatrade-maritime.com/security/us-forces-disable-bulker-day-after-it-turned-back-from-blockade",
    "source": "Seatrade Maritime",
    "date": "2026-11-28T06:31:07+00:00"
+  },
+  {
+   "title": "Why 97 NY Towns Halted Data Centers on Top of State Pause",
+   "link": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16543008/why-97-ny-towns-halted-data-centers-on-top-of-state-pause",
+   "source": "SupplyChainBrain",
+   "date": "2026-11-27T14:13:00+00:00"
+  },
+  {
+   "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
+   "link": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
+   "source": "Supply Chain Dive",
+   "date": "2026-11-25T18:41:00+00:00"
+  },
+  {
+   "title": "Nirint Shipping launches direct Sagunto–Mariel service",
+   "link": "https://container-news.com/nirint-shipping-launches-direct-sagunto-mariel-service/",
+   "source": "Container News",
+   "date": "2026-11-29T17:00:50+00:00"
+  },
+  {
+   "title": "Greece Faces ‘Most Difficult’ Migrant Influx As 1,700 Rescued Or Arrive Near Crete",
+   "link": "https://gcaptain.com/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete/",
+   "source": "gCaptain",
+   "date": "2026-11-29T14:36:57+00:00"
+  },
+  {
+   "title": "Container fleet correction set for 2028",
+   "link": "https://www.seatrade-maritime.com/containers/container-fleet-correction-set-for-2028",
+   "source": "Seatrade Maritime",
+   "date": "2026-11-27T23:45:34+00:00"
   },
   {
    "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
@@ -186,40 +234,34 @@
    "date": "2026-11-27T17:50:09+00:00"
   },
   {
-   "title": "Why 97 NY Towns Halted Data Centers on Top of State Pause",
-   "link": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16543008/why-97-ny-towns-halted-data-centers-on-top-of-state-pause",
-   "source": "SupplyChainBrain",
-   "date": "2026-11-27T14:13:00+00:00"
-  },
-  {
    "title": "Container spot rates set to rise as carriers launch peak season surcharges",
    "link": "https://theloadstar.com/container-spot-rates-set-to-rise-as-carriers-launch-peak-season-surcharges/",
    "source": "The Loadstar",
    "date": "2026-11-27T13:33:53+00:00"
   },
   {
-   "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
-   "link": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
+   "title": "EU Decision on Biocide Anti-Foulings Prompts Objection from Manufacturer",
+   "link": "https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16543062/eu-decision-on-biocide-antifoulings-prompts-objection-from-manufacturer",
+   "source": "SupplyChainBrain",
+   "date": "2026-11-25T18:11:54+00:00"
+  },
+  {
+   "title": "US readies tariffs over manufacturing capacity, production concerns",
+   "link": "https://www.supplychaindive.com/news/us-readies-tariffs-over-manufacturing-capacity-production-concerns/875639/",
    "source": "Supply Chain Dive",
-   "date": "2026-11-25T18:41:00+00:00"
+   "date": "2026-11-25T16:34:26+00:00"
   },
   {
-   "title": "HHLA ends stock exchange listing after minority shareholder squeeze-out",
-   "link": "https://container-news.com/hhla-ends-stock-exchange-listing-after-minority-shareholder-squeeze-out/",
+   "title": "Maersk keeps Mexico inland fuel surcharge unchanged",
+   "link": "https://container-news.com/maersk-keeps-mexico-inland-fuel-surcharge-unchanged/",
    "source": "Container News",
-   "date": "2026-11-29T05:00:35+00:00"
+   "date": "2026-11-29T15:30:36+00:00"
   },
   {
-   "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
-   "link": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
+   "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+   "link": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
    "source": "gCaptain",
-   "date": "2026-11-29T00:58:27+00:00"
-  },
-  {
-   "title": "Container fleet correction set for 2028",
-   "link": "https://www.seatrade-maritime.com/containers/container-fleet-correction-set-for-2028",
-   "source": "Seatrade Maritime",
-   "date": "2026-11-27T23:45:34+00:00"
+   "date": "2026-11-29T01:16:14+00:00"
   },
   {
    "title": "Weekly US rail freight climbs 4.7% as intermodal surges 8.3%",
@@ -238,48 +280,6 @@
    "link": "https://theloadstar.com/hyundai-glovis-eyes-more-third-party-airfreight-with-new-incheon-hub/",
    "source": "The Loadstar",
    "date": "2026-11-27T13:16:07+00:00"
-  },
-  {
-   "title": "EU Decision on Biocide Anti-Foulings Prompts Objection from Manufacturer",
-   "link": "https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16543062/eu-decision-on-biocide-antifoulings-prompts-objection-from-manufacturer",
-   "source": "SupplyChainBrain",
-   "date": "2026-11-25T18:11:54+00:00"
-  },
-  {
-   "title": "US readies tariffs over manufacturing capacity, production concerns",
-   "link": "https://www.supplychaindive.com/news/us-readies-tariffs-over-manufacturing-capacity-production-concerns/875639/",
-   "source": "Supply Chain Dive",
-   "date": "2026-11-25T16:34:26+00:00"
-  },
-  {
-   "title": "ONE cuts inland fuel charges in Thailand again",
-   "link": "https://container-news.com/one-cuts-inland-fuel-charges-in-thailand-again/",
-   "source": "Container News",
-   "date": "2026-11-29T03:30:56+00:00"
-  },
-  {
-   "title": "Ukraine’s Attack On Russian Ship Was Not Coordinated With Partners",
-   "link": "https://gcaptain.com/ukraines-attack-on-russian-ship-was-not-coordinated-with-partners/",
-   "source": "gCaptain",
-   "date": "2026-11-28T18:58:11+00:00"
-  },
-  {
-   "title": "WiseTech targets big forwarders for CargoWise price switch ahead of AI fee",
-   "link": "https://theloadstar.com/wisetech-targets-big-forwarders-for-cargowise-price-switch-ahead-of-ai-fee/",
-   "source": "The Loadstar",
-   "date": "2026-11-27T13:06:41+00:00"
-  },
-  {
-   "title": "Seamec lands fresh DSV charter offshore India",
-   "link": "https://splash247.com/seamec-lands-fresh-dsv-charter-offshore-india/",
-   "source": "Splash247",
-   "date": "2026-11-27T13:00:00+00:00"
-  },
-  {
-   "title": "OFAC Iran-sanctioned tanker crosses US blockade",
-   "link": "https://www.seatrade-maritime.com/tankers/ofac-iran-sanctioned-tanker-crosses-us-blockade",
-   "source": "Seatrade Maritime",
-   "date": "2026-11-27T09:41:27+00:00"
   }
  ]
 }
