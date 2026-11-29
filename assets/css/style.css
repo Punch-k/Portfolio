@@ -737,10 +737,19 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 #nav-toggle.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); width: 24px; }
 #mobile-menu { display: none; position: fixed; inset: 0; background: rgba(10,11,13,.97); backdrop-filter: blur(24px); z-index: 490; flex-direction: column; justify-content: center; align-items: center; gap: 0; padding: 6rem 2rem 3rem; }
 #mobile-menu.open { display: flex; }
-#mobile-menu a { font-family: var(--display); font-size: clamp(2.2rem,9vw,3.2rem); letter-spacing: .04em; color: rgba(237,233,224,.35); text-decoration: none; padding: .55rem 0; transition: color .22s, letter-spacing .22s; width: 100%; text-align: center; border-bottom: 1px solid rgba(237,233,224,.06); }
-#mobile-menu a:first-child { border-top: 1px solid rgba(237,233,224,.06); }
-#mobile-menu a:hover, #mobile-menu a:active { color: var(--gold); letter-spacing: .06em; }
-#mobile-menu .mob-cta { margin-top: 2rem; font-family: var(--sans); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--fg); border: 1px solid rgba(237,233,224,.25); padding: .9rem 2.4rem; background: transparent; transition: background .3s, color .3s; border-bottom: 1px solid rgba(237,233,224,.25); }
+/* Phone menu: italic EB Garamond (same face as "Value Creation"), gold roman numerals, line that draws on tap. px units so the Gallery page (custom root size) matches. */
+#mobile-menu { counter-reset: mm; align-items: stretch; padding: 96px 40px 48px; }
+#mobile-menu a { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-weight: 600; font-size: 26px; line-height: 1.1; letter-spacing: .005em; color: rgba(237,233,224,.62); text-decoration: none; padding: 15px 4px; width: 100%; text-align: left; display: flex; align-items: baseline; gap: 16px; border-bottom: 1px solid rgba(237,233,224,.07); transition: color .25s, padding-left .35s var(--ease); }
+#mobile-menu a:first-child { border-top: 1px solid rgba(237,233,224,.07); }
+#mobile-menu a:not(.mob-cta)::before { counter-increment: mm; content: counter(mm, upper-roman) "."; font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 500; font-size: 10px; letter-spacing: .22em; color: var(--gold); min-width: 30px; transform: translateY(-4px); }
+#mobile-menu a:not(.mob-cta)::after { content: ""; flex: 1; height: 1px; align-self: center; margin-left: 6px; background: linear-gradient(90deg, rgba(201,168,76,.45), rgba(201,168,76,0)); transform: scaleX(.2); transform-origin: left; transition: transform .45s var(--ease); }
+#mobile-menu a:hover, #mobile-menu a:active, #mobile-menu a:focus-visible { color: var(--gold); padding-left: 12px; outline: none; }
+#mobile-menu a:hover::after, #mobile-menu a:active::after, #mobile-menu a:focus-visible::after { transform: scaleX(1); }
+#mobile-menu.open a { animation: mmIn .6s var(--ease) both; }
+#mobile-menu.open a:nth-child(2) { animation-delay: .05s; } #mobile-menu.open a:nth-child(3) { animation-delay: .1s; } #mobile-menu.open a:nth-child(4) { animation-delay: .15s; } #mobile-menu.open a:nth-child(5) { animation-delay: .2s; } #mobile-menu.open a:nth-child(6) { animation-delay: .27s; }
+@keyframes mmIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { #mobile-menu.open a { animation: none; } }
+#mobile-menu .mob-cta { margin-top: 32px; justify-content: center; font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 500; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg); border: 1px solid rgba(201,168,76,.5); padding: 14px 38px; background: transparent; transition: background .3s, color .3s; }
 #mobile-menu .mob-cta:hover { background: var(--gold); color: var(--bg); border-color: var(--gold); }
 
 /* ─── STAGGERED ITEMS ─────────────────────────────────────── */
@@ -825,7 +834,7 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 
 @media (max-width: 380px) {
   .btn-pri { font-size: .68rem; padding: .8rem 1.2rem; }
-  #mobile-menu a { font-size: 1.8rem; }
+  #mobile-menu a { font-size: 24px; }
 }
 
 /* Kills custom cursors and 3D hover effects on touch screens */
