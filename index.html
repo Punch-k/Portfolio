@@ -220,7 +220,7 @@
 .wk-creds li { font-family: var(--sans); font-size: .66rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); padding: 0 1rem; line-height: 1; }
 .wk-creds li:first-child { padding-left: 0; }
 .wk-creds li + li { border-left: 1px solid rgba(201,168,76,.45); }
-.wk-head { padding-bottom: 2rem; }
+.wk-head { padding-bottom: 1rem; }
 .wk-right { display: flex; align-items: center; gap: .75rem; align-self: flex-start; }
 .wk-tabs { display: flex; gap: .25rem; padding: .3rem; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.02); }
 .wk-tab { font-family: var(--sans); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); background: none; border: 0; padding: .6rem .9rem; border-radius: 999px; cursor: pointer; transition: color .25s, background .25s; }
@@ -292,7 +292,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   .wk-tab { padding: .75rem 1rem; font-size: .64rem; letter-spacing: .1em; white-space: nowrap; }
   .wk-li span { display: none; }
   .wk-li { padding: .75rem .9rem; }
-  .wk-head { padding-bottom: 1.5rem; }
+  .wk-head { padding-bottom: .75rem; }
   .wk-body { padding: 1.25rem 1.25rem 6.5rem; }
   .wk-tl { margin-left: 19px; }
   .wk-item { padding-left: 2.1rem; }
@@ -307,6 +307,9 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 
 /* header: tabs row under the name, close pinned top-right */
 .wk-head { padding-right: 5rem; }
+.wk, .wk *, [data-wk-open] { -webkit-tap-highlight-color: transparent; }
+.wk :focus:not(:focus-visible), [data-wk-open]:focus:not(:focus-visible) { outline: none; }
+.wk :focus-visible, [data-wk-open]:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .wk-right { flex-basis: 100%; }
 .wk-close { position: absolute; top: 1.4rem; right: 1.6rem; z-index: 3; background: var(--bg2); }
 @media (max-width: 700px) { .wk-head { padding-right: 1.25rem; } .wk-close { top: 1.1rem; right: 1.1rem; } }
@@ -421,7 +424,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <section id="section-intro" aria-label="Hero">
   <div id="hero-bg" role="img" aria-label="MSU Spartan Stadium"></div>
   <div class="hero-content">
-    <p class="hero-eyebrow" id="h-eyebrow">Supply Chain MBA · Operations &amp; Strategy · Category Performance</p>
+    <p class="hero-eyebrow" id="h-eyebrow">Operations &amp; Strategy · Category Performance</p>
     <h1 class="hero-hl" id="h-hl">
       <span class="line-mask">
         <span class="word" style="transition-delay:.2s">Process</span>&nbsp;<span class="word" style="transition-delay:.4s">Design</span>
@@ -1582,7 +1585,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   function close() {
     wk.classList.remove('open'); wk.setAttribute('aria-hidden', 'true');
     document.documentElement.classList.remove('wk-lock');
-    if (last && last.focus) last.focus();
+    if (last && last.focus) last.focus({ preventScroll: true });
   }
   document.querySelectorAll('[data-wk-open]').forEach(function (b) { b.addEventListener('click', open); });
   wk.querySelectorAll('[data-wk-close]').forEach(function (b) { b.addEventListener('click', close); });
