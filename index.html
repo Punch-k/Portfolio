@@ -48,7 +48,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
    <!-- ── Stylesheet ────────────────────────────────────── -->
-  <link rel="stylesheet" href="assets/css/style.css?v=12">
+  <link rel="stylesheet" href="assets/css/style.css?v=13">
 
   <!-- ── Google Analytics ──────────────────────────────── -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KE4GVETS40"></script>
@@ -59,6 +59,8 @@
     gtag('config', 'G-KE4GVETS40');
   </script>
   <style>
+    .hero-sub { font-size: clamp(0.775rem, 2vw, 0.875rem); }
+    @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
     /* Skills staircase: five rows slide left to right with scroll and settle as a staircase */
     .skills-stair { display: flex; flex-direction: column; gap: clamp(.4rem, 1vw, .9rem); margin-top: clamp(1.5rem, 4vw, 3rem); }
     .ss-row { overflow: hidden; }
@@ -118,6 +120,14 @@
     @media (max-width: 600px) { .cc-tab { font-size: .9rem; } .cc-panel { font-size: .9rem; } }
     /* Quick-focus buttons above the accordion: 3 equal columns, same total width as the tabs */
     .cc-quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; width: 100%; margin: 0; }
+    /* Focus cards act as tabs: the selected one is gold and lifted */
+    .cc-q { opacity: .8; }
+    .cc-q.is-on { opacity: 1; transform: translateY(-4px); background: linear-gradient(160deg, #E4C873 0%, #C9A84C 100%); border-color: var(--gold); box-shadow: 0 10px 26px rgba(201,168,76,.38), 0 0 0 1px rgba(201,168,76,.7); color: #14130F; }
+    .cc-q.is-on .cc-q-num, .cc-q.is-on .cc-q-ico { color: #3A2D0C; }
+    .cc-q:hover { opacity: 1; }
+    .cc-acc { animation: ccIn .35s ease; }
+    @keyframes ccIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .cc-acc { animation: none; } .cc-q.is-on { transform: none; } }
     .cc-q { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; gap: .6rem; min-height: 7.25rem; padding: .85rem .9rem .95rem; font-family: var(--sans); font-size: .95rem; font-weight: 500; letter-spacing: .01em; line-height: 1.25; text-align: left; border: 1px solid rgba(255,255,255,.55); border-radius: 8px; background: linear-gradient(160deg, #ECEAE5 0%, #D9D6CF 100%); color: #1B1A18; cursor: pointer; transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; }
     .cc-q-num { font-family: var(--display); font-style: italic; font-size: .95rem; line-height: 1; color: #9A7A2E; letter-spacing: .04em; }
     .cc-q-label { display: block; }
@@ -163,6 +173,7 @@
     @media (prefers-reduced-motion: reduce) { .tw-swipe-arrow { animation: none; } }
     @media (max-width: 420px) { .cc-q { font-size: .72rem; letter-spacing: 0; padding-left: .5rem; padding-right: .5rem; } .cc-q-label { hyphens: auto; overflow-wrap: break-word; } }
     @media (prefers-reduced-motion: reduce) { .cc-q, .cc-q:hover, .cc-q:focus-visible { transition: none; transform: none; } }
+    .cc-q.is-on { background: linear-gradient(160deg, #E4C873 0%, #C9A84C 100%); border-color: var(--gold); color: #14130F; transform: translateY(-4px); box-shadow: 0 10px 26px rgba(201,168,76,.38), 0 0 0 1px rgba(201,168,76,.7); opacity: 1; }
     /* About: education and certification badges beside the "I. About" label */
     .about-head-row { position: relative; z-index: 5; display: flex; align-items: center; flex-wrap: wrap; gap: .9rem 1.4rem; margin-bottom: 2.8rem; }
     .about-head-row .sec-num { margin-bottom: 0; }
@@ -421,7 +432,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     </h1>
     <p class="hero-sub" id="h-sub">
       Driving sustainable cost reduction and optimizing supply strategy through advanced demand modeling and predictive analytics. 
-      I specialize in capacity planning, fulfillment operations, process standardization, and performance management across high-volume categories.
+      Engineer and Supply Chain MBA with experience in automotive supplier/ vendor relations and account management, to align technical logistical operations with strategic business goals.
       </p>
     <div class="hero-actions" id="h-act">
       <a class="btn-pri mag" href="#work" data-wk-open><span>View My Work ↗</span></a>
@@ -461,6 +472,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       <!-- Education and certification badges. Edit the title, school and date in each .edu-tip. To link a badge, add href="https://..." target="_blank" rel="noopener noreferrer" to its <a>. Images live in assets/img/logos/ (128px squares). -->
       <ul class="edu-badges" aria-label="Education and certifications" data-a="up">
         <li><a class="edu-badge" tabindex="0" aria-label="MBA, Supply Chain Management, Michigan State University Broad College of Business, May 2026"><img src="assets/img/logos/msu-broad.png?v=2" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>MBA, Supply Chain Management</strong><em>MSU Broad College of Business</em><span class="edu-date">May 2026</span></span></a></li>
+        <li><a class="edu-badge" tabindex="0" aria-label="MicroMasters in Supply Chain Management, MITx, MIT Center for Transportation and Logistics, November 2024"><img src="assets/img/logos/mitx.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>MicroMasters, Supply Chain Management</strong><em>MITx · MIT CTL</em><span class="edu-date">Nov 2024</span></span></a></li>
         <li><a class="edu-badge" tabindex="0" aria-label="B.Eng. Civil Engineering, The National Institute of Engineering, May 2020"><img src="assets/img/logos/nie.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>B.Eng., Civil Engineering</strong><em>The National Institute of Engineering (NIE)</em><span class="edu-date">May 2020</span></span></a></li>
         <li><a class="edu-badge" tabindex="0" aria-label="Sales and Distribution Management, Symbiosis Centre for Distance Learning, January 2021"><img src="assets/img/logos/scdl.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Sales &amp; Distribution Management</strong><em>Symbiosis Centre for Distance Learning (SCDL)</em><span class="edu-date">Jan 2021</span></span></a></li>
         <li><a class="edu-badge" tabindex="0" aria-label="IBM Data Analyst Professional Certificate, Coursera, August 2024"><img src="assets/img/logos/ibm.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>IBM Data Analyst</strong><em>Professional Certificate, Coursera</em><span class="edu-date">Aug 2024</span></span></a></li>
@@ -468,8 +480,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       </ul>
       </div>
      <p class="body-xl scrub-text" id="scrub-text" data-a="up" data-delay="100">
-       Engineer and Supply Chain MBA with experience in automotive supplier/ vendor relations and account management, 
-       to align technical logistical operations with strategic business goals.
+       I specialize in capacity planning, fulfillment operations, process standardization, and performance management across high-volume categories.
      </p>
       <br>
      <br>
@@ -501,16 +512,33 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     -->
     <!-- CORE COMPETENCIES (dropdown accordion, replaces the game) -->
     <div class="core-comp" data-a="up" data-delay="200">
-      <div class="cc-quick" role="group" aria-label="Focus areas">
-        <button type="button" class="cc-q"><span class="cc-q-top"><span class="cc-q-num" aria-hidden="true">01</span><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg></span><span class="cc-q-label">Supply Planning</span></button>
-        <button type="button" class="cc-q"><span class="cc-q-top"><span class="cc-q-num" aria-hidden="true">02</span><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.2 6h9.6"/><path d="M6.2 7.9l4.6 8.2"/><path d="M17.8 7.9l-4.6 8.2"/></svg></span><span class="cc-q-label">Process Design</span></button>
-        <button type="button" class="cc-q"><span class="cc-q-top"><span class="cc-q-num" aria-hidden="true">03</span><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg></span><span class="cc-q-label">Product Development</span></button>
+      <div class="cc-quick" role="tablist" aria-label="Focus areas">
+        <button type="button" class="cc-q is-on" role="tab" id="cc-q-supply" aria-selected="true" aria-controls="cc-acc-supply" data-set="supply"><span class="cc-q-top"><span class="cc-q-num" aria-hidden="true">01</span><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg></span><span class="cc-q-label">Supply Planning</span></button>
+        <button type="button" class="cc-q" role="tab" id="cc-q-vendor" aria-selected="false" aria-controls="cc-acc-vendor" data-set="vendor"><span class="cc-q-top"><span class="cc-q-num" aria-hidden="true">02</span><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.2 6h9.6"/><path d="M6.2 7.9l4.6 8.2"/><path d="M17.8 7.9l-4.6 8.2"/></svg></span><span class="cc-q-label">Vendor Management</span></button>
+        <button type="button" class="cc-q" role="tab" id="cc-q-product" aria-selected="false" aria-controls="cc-acc-product" data-set="product"><span class="cc-q-top"><span class="cc-q-num" aria-hidden="true">03</span><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg></span><span class="cc-q-label">Product Development</span></button>
       </div>
-      <div class="cc-acc" id="cc-acc">
+      <div class="cc-acc" id="cc-acc-supply" role="tabpanel" aria-labelledby="cc-q-supply" data-set="supply">
+        
         <button type="button" class="cc-tab" id="cc-t0" aria-controls="cc-p0" aria-expanded="false">Operations Excellence</button><ul class="cc-panel" id="cc-p0" role="region" aria-labelledby="cc-t0" hidden><li>Process Excellence &amp; Continuous Improvement</li><li>Root-Cause Analysis &amp; Corrective Action</li><li>Productivity, Serviceability &amp; SLA Improvement</li></ul>
+        
         <button type="button" class="cc-tab" id="cc-t1" aria-controls="cc-p1" aria-expanded="false">Supply &amp; Capacity</button><ul class="cc-panel" id="cc-p1" role="region" aria-labelledby="cc-t1" hidden><li>Capacity Planning &amp; Route Network Strategy</li><li>Fulfillment Operations &amp; SLA Management</li><li>SOP Design &amp; Process Standardization</li></ul>
+        
         <button type="button" class="cc-tab" id="cc-t2" aria-controls="cc-p2" aria-expanded="false">Analytics &amp; Performance</button><ul class="cc-panel" id="cc-p2" role="region" aria-labelledby="cc-t2" hidden><li>Funnel Metrics, RCA &amp; Performance Reviews</li><li>Advanced Excel, Power BI &amp; SQL for Operational Decisions</li></ul>
-        <button type="button" class="cc-tab" id="cc-t3" aria-controls="cc-p3" aria-expanded="false">Program Leadership</button><ul class="cc-panel" id="cc-p3" role="region" aria-labelledby="cc-t3" hidden><li>Cross-Functional Program Execution &amp; Stakeholder Management</li></ul></div>
+        
+        <button type="button" class="cc-tab" id="cc-t3" aria-controls="cc-p3" aria-expanded="false">Program Leadership</button><ul class="cc-panel" id="cc-p3" role="region" aria-labelledby="cc-t3" hidden><li>Cross-Functional Program Execution &amp; Stakeholder Management</li></ul>
+      </div>
+      <div class="cc-acc" id="cc-acc-vendor" role="tabpanel" aria-labelledby="cc-q-vendor" data-set="vendor" hidden>
+        <button type="button" class="cc-tab" id="cc-t4" aria-controls="cc-p4" aria-expanded="false">Vendor Performance</button><ul class="cc-panel" id="cc-p4" role="region" aria-labelledby="cc-t4" hidden><li>Vendor Scorecards: OTIF, In-Stock Rate &amp; SLA Compliance</li><li>SQL-to-Power BI Vendor Performance Dashboards</li><li>Root-Cause Analysis &amp; Corrective Action with Suppliers</li></ul>
+        <button type="button" class="cc-tab" id="cc-t5" aria-controls="cc-p5" aria-expanded="false">Sourcing &amp; Procurement</button><ul class="cc-panel" id="cc-p5" role="region" aria-labelledby="cc-t5" hidden><li>RFP to PO Execution &amp; Purchasing Process Design</li><li>Category Sourcing Strategy &amp; Supplier Selection</li><li>Supply Risk Assessment &amp; Mitigation</li></ul>
+        <button type="button" class="cc-tab" id="cc-t6" aria-controls="cc-p6" aria-expanded="false">Commercial &amp; Cost</button><ul class="cc-panel" id="cc-p6" role="region" aria-labelledby="cc-t6" hidden><li>Tiered Pricing &amp; Service-Level Agreements</li><li>Cost-to-Serve Analysis &amp; Volume Consolidation</li><li>Competitor Benchmarking &amp; Deal Planning</li></ul>
+        <button type="button" class="cc-tab" id="cc-t7" aria-controls="cc-p7" aria-expanded="false">Supplier Relationships</button><ul class="cc-panel" id="cc-p7" role="region" aria-labelledby="cc-t7" hidden><li>Vendor Relationship Management across 42 Operations</li><li>Post-Merger Vendor Alignment &amp; Standard Operating Procedures</li><li>Partnering with Finance, Park Operations &amp; Order Management</li></ul>
+      </div>
+      <div class="cc-acc" id="cc-acc-product" role="tabpanel" aria-labelledby="cc-q-product" data-set="product" hidden>
+        <button type="button" class="cc-tab" id="cc-t8" aria-controls="cc-p8" aria-expanded="false">Product Discovery</button><ul class="cc-panel" id="cc-p8" role="region" aria-labelledby="cc-t8" hidden><li>Customer Journey Mapping &amp; Funnel Drop-off Analysis</li><li>A/B Testing &amp; Conversion Optimization</li><li>Voice of Customer from In-App Feedback &amp; CSAT</li></ul>
+        <button type="button" class="cc-tab" id="cc-t9" aria-controls="cc-p9" aria-expanded="false">Go-to-Market</button><ul class="cc-panel" id="cc-p9" role="region" aria-labelledby="cc-t9" hidden><li>Market Segmentation &amp; Competitor Benchmarking</li><li>New Product Strategy &amp; Time-to-Market</li><li>E-commerce Launches on Shopify &amp; Amazon FBA</li></ul>
+        <button type="button" class="cc-tab" id="cc-t10" aria-controls="cc-p10" aria-expanded="false">AI Product Builds</button><ul class="cc-panel" id="cc-p10" role="region" aria-labelledby="cc-t10" hidden><li>AI Workflow Automation (n8n) for Venture Screening</li><li>Portfolio Builds: SCOPSim, FinSTR &amp; PALink</li><li>Generative AI for Data Analytics</li></ul>
+        <button type="button" class="cc-tab" id="cc-t11" aria-controls="cc-p11" aria-expanded="false">Agile Delivery</button><ul class="cc-panel" id="cc-p11" role="region" aria-labelledby="cc-t11" hidden><li>Agile Methodologies &amp; Jira (Atlassian Certified)</li><li>Project Management (PMP in Progress)</li><li>Cross-Functional Launch &amp; Stakeholder Management</li></ul>
+      </div>
       </div><!-- /.scrub-layout -->
 </div><!-- /#scrub-section -->
 
@@ -1277,13 +1305,23 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 })();
 /* Core competencies tabs */
 (function () {
-  var main = document.getElementById('cc-main');
-  if (main) main.addEventListener('click', function () {
-    var open = main.getAttribute('aria-expanded') !== 'true';
-    main.setAttribute('aria-expanded', open ? 'true' : 'false');
-    document.getElementById('cc-acc').hidden = !open;
-  });
+  var cards = document.querySelectorAll('.core-comp .cc-q[data-set]');
   var tabs = document.querySelectorAll('.core-comp .cc-tab');
+  function closeAll() {
+    tabs.forEach(function (o) { o.classList.remove('is-active'); o.setAttribute('aria-expanded', 'false'); document.getElementById(o.getAttribute('aria-controls')).hidden = true; });
+  }
+  cards.forEach(function (c) {
+    c.addEventListener('click', function () {
+      if (c.classList.contains('is-on')) return;
+      closeAll();
+      cards.forEach(function (o) {
+        var on = o === c;
+        o.classList.toggle('is-on', on);
+        o.setAttribute('aria-selected', on ? 'true' : 'false');
+        document.getElementById(o.getAttribute('aria-controls')).hidden = !on;
+      });
+    });
+  });
   tabs.forEach(function (t) {
     t.addEventListener('click', function () {
       var opening = !t.classList.contains('is-active');
