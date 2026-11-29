@@ -170,7 +170,7 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 
 /* ─── HERO ────────────────────────────────────────────────── */
 #section-intro { min-height: 100vh; display: flex; flex-direction: column; justify-content: flex-end; padding: clamp(6rem, 15vw, 10rem) clamp(1.5rem, 5vw, 3rem) 5rem; position: relative; overflow: hidden; }
-#hero-bg { position: absolute; inset: 0; z-index: 0; background: url('../img/msu stadium.jpg') center/cover no-repeat; filter: brightness(.2) saturate(.7); transform: scale(1.1); will-change: transform; }
+#hero-bg { position: absolute; inset: 0; z-index: 0; background: url('../img/site/msu-stadium.jpg') center/cover no-repeat; filter: brightness(.2) saturate(.7); transform: scale(1.1); will-change: transform; }
 .hero-content { position: relative; z-index: 2; max-width: 980px; }
 .line-mask { overflow: hidden; display: block; padding-bottom: .12em; margin-bottom: -.12em; }
 .word { display: inline-block; transform: translateY(110%); transition: transform .9s var(--ease); will-change: transform; }
