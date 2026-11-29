@@ -302,6 +302,9 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 
 /* Education: polaroid photo strip (fanned, spreads out on hover) + photo lightbox */
 .wk-short { display: none; }
+.wk-press { font-family: var(--sans); font-size: .74rem; color: var(--muted); margin: .2rem 0 0; }
+.wk-press a { color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(201,168,76,.35); }
+.wk-press a:hover { border-bottom-color: var(--gold); }
 .wk-snaps { display: flex; align-items: flex-start; margin: 1.4rem 0 .4rem; padding: .6rem 0 1rem .2rem; }
 .wk-snap { position: relative; flex: none; width: 138px; margin-right: -30px; padding: 7px 7px 30px; background: #f3efe6; border: 0; border-radius: 3px; box-shadow: 0 12px 26px rgba(0,0,0,.5); transform: rotate(var(--r)); transition: transform .45s var(--ease), margin .45s var(--ease), box-shadow .3s; cursor: zoom-in; }
 .wk-snap::before { content: ''; position: absolute; top: -9px; left: 50%; width: 46px; height: 17px; background: rgba(201,168,76,.6); transform: translateX(-50%) rotate(-4deg); box-shadow: 0 1px 2px rgba(0,0,0,.2); }
@@ -1378,7 +1381,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     <header class="wk-head">
       <div>
         <h2 class="wk-title" id="wk-title">Prapanch <em>(Punch)</em> Kokkalemada</h2>
-        <ul class="wk-creds" aria-label="Credentials"><li>MBA</li><li>Engineer</li><li>SCMP</li><li>PMP</li></ul>
+        <ul class="wk-creds" aria-label="Credentials"><li>MBA - SCMP</li><li>Engineer</li><li>PMP</li></ul>
       </div>
       <div class="wk-right">
         <div class="wk-tabs" role="tablist" aria-label="Work sections">
@@ -1483,9 +1486,15 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
             <span class="wk-meta">May 2020 · Mysuru, India</span>
             <span class="wk-sub">Beyond the classroom</span>
             <ul class="wk-pts">
-              <li><b>Led fundraising and outreach</b> for the college cultural festivals</li>
-              <li><b>Represented NIE in varsity soccer</b></li>
+              <li><b>Led fundraising and outreach</b> for techNIEks, NIE's annual techno-cultural fest (2018–2020)</li>
+              <li><b>Varsity football</b>: VTU Mysuru Zone champions (2018) and runners-up at the Bettaiah Memorial inter-collegiate championship (2017)</li>
             </ul>
+            <div class="wk-snaps" aria-label="Photos">
+              <button type="button" class="wk-snap" style="--r:-3deg" data-full="assets/img/education/nie-technieks-run-2018-full.webp" data-cap="techNIEks Run for vision 2018, NIE's annual fest (photo: Star of Mysore)"><img src="assets/img/education/nie-technieks-run-2018.webp" alt="Runners at the techNIEks Run for vision, 2018" loading="lazy" width="160" height="160"><span>techNIEks Run</span></button>
+              <button type="button" class="wk-snap" style="--r:4deg" data-full="assets/img/education/nie-vtu-football-2018-full.webp" data-cap="NIE, VTU Mysuru Zone football champions 2018 (photo: Star of Mysore)"><img src="assets/img/education/nie-vtu-football-2018.webp" alt="NIE football team, VTU Mysuru Zone champions 2018" loading="lazy" width="160" height="160"><span>VTU zone champions</span></button>
+              <button type="button" class="wk-snap" style="--r:-2deg" data-full="assets/img/education/nie-bettaiah-football-2017-full.webp" data-cap="NIE, Bettaiah Memorial football runners-up 2017 (photo: Star of Mysore)"><img src="assets/img/education/nie-bettaiah-football-2017.webp" alt="NIE football team, Bettaiah Memorial runners-up 2017" loading="lazy" width="160" height="160"><span>Bettaiah Memorial</span></button>
+            </div>
+            <p class="wk-press">As featured in Star of Mysore: <a href="https://starofmysore.com/1000-take-part-technieks-run-vision/" target="_blank" rel="noopener noreferrer">techNIEks Run, 2018 ↗</a> · <a href="https://starofmysore.com/winners-of-vtu-mysuru-zone-football/" target="_blank" rel="noopener noreferrer">VTU zone win, 2018 ↗</a> · <a href="https://starofmysore.com/runners-bettaiah-memorial-football-championship/" target="_blank" rel="noopener noreferrer">Bettaiah Memorial, 2017 ↗</a></p>
           </li>
         </ol>
       </section>
@@ -1493,11 +1502,12 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       <!-- CERTIFICATIONS: image in assets/img/certs/ (wrapped in a.wk-img), Verify link on a.wk-verify. A card without either just shows the text. -->
       <section class="wk-pane" id="wk-cert" role="tabpanel" aria-labelledby="wk-t-cert" hidden>
         <ul class="wk-certs">
+          <li class="wk-cert"><a class="wk-img" href="assets/img/certs/mitx-micromasters-scm.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the MITx MicroMasters in Supply Chain Management certificate image"><img src="assets/img/certs/mitx-micromasters-scm.webp" alt="MITx MicroMasters Program Certificate in Supply Chain Management" loading="lazy"></a><div class="wk-cert-body"><h4>MicroMasters in Supply Chain Management</h4><p>MITx · MIT CTL · edX · Nov 2024</p><p class="wk-certno">Certificate ID ea955394b81d487189e2afcbc5a8c916</p></div></li>
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/lean-six-sigma-yellow-belt.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IASSC Lean Six Sigma Yellow Belt certificate image"><img src="assets/img/certs/lean-six-sigma-yellow-belt.webp" alt="IASSC Lean Six Sigma Yellow Belt certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Lean Six Sigma Yellow Belt</h4><p>IASSC · PeopleCert · Jun 2026</p><p class="wk-certno">Certificate no. GR812000838PK</p><a class="wk-verify" href="https://www.peoplecert.org/for-corporations/certificate-verification-service" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/ibm-data-analyst.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IBM Data Analyst Professional Certificate certificate image"><img src="assets/img/certs/ibm-data-analyst.webp" alt="IBM Data Analyst Professional Certificate certificate" loading="lazy"></a><div class="wk-cert-body"><h4>IBM Data Analyst Professional Certificate</h4><p>IBM · Coursera · Jun 2026</p><a class="wk-verify" href="https://coursera.org/verify/professional-cert/OYGI8BF79CHZ" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/ibm-generative-ai-data-analytics.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IBM Generative AI for Data Analytics certificate image"><img src="assets/img/certs/ibm-generative-ai-data-analytics.webp" alt="IBM Generative AI for Data Analytics certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Generative AI: Enhance your Data Analytics Career</h4><p>IBM · Coursera · Jun 2026</p><a class="wk-verify" href="https://coursera.org/verify/AFPLS4QTC9FP" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/scdl-sales-distribution-management.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Symbiosis Sales and Distribution Management certificate image"><img src="assets/img/certs/scdl-sales-distribution-management.webp" alt="Symbiosis Sales and Distribution Management certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Sales &amp; Distribution Management</h4><p>Symbiosis Centre for Distance Learning · Jan 2021 · Grade A+</p></div></li>
-          <li class="wk-cert"><div class="wk-cert-body"><h4>Agile Project Management</h4><p>Certificate</p></div></li>
+          <li class="wk-cert"><a class="wk-img" href="assets/img/certs/atlassian-agile-project-management.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Atlassian Agile Project Management certificate image"><img src="assets/img/certs/atlassian-agile-project-management.webp" alt="Atlassian Agile Project Management Professional Certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Agile Project Management Professional Certificate</h4><p>Atlassian · LinkedIn Learning · Jun 2025</p><a class="wk-verify" href="https://www.linkedin.com/learning/certificates/f101f9352c6e5e7b582c9c017822831655eef306d30556adcc8df7b858ecc1a5/" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
           <li class="wk-cert"><div class="wk-cert-body"><h4>Project Management Professional <span class="wk-tag">In progress</span></h4><p>PMI</p></div></li>
         </ul>
       </section>
