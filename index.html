@@ -89,7 +89,8 @@
     .icon-link-lg svg { width: 24px; height: 24px; }
     .hero-actions .icon-link { margin-left: -.5rem; }
     /* "Scroll to Explore" now sits in the hero block, right under the View My Work row (was pinned to the bottom edge) */
-    .hero-content .scroll-hint { position: static; display: flex; margin-top: 1.9rem; opacity: 0; animation: hintIn .7s 1.4s var(--ease) forwards; }
+    .hero-actions { padding-top: 1.4rem; } /* buttons sit lower, right on top of the scroll line (padding: a margin would collapse into .hero-sub's) */
+    .hero-content .scroll-hint { position: static; display: flex; margin-top: .5rem; opacity: 0; animation: hintIn .7s 1.4s var(--ease) forwards; }
     .hero-content .scroll-hint .scroll-line { height: 0; animation: sline 1.8s 1.6s var(--ease) forwards; }
     @keyframes hintIn { to { opacity: 1; } }
     /* ── Supply Chain Pulse: frosted cards stacked beside the portrait, wire along the hero's bottom edge ── */
