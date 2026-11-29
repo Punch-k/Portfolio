@@ -8,8 +8,6 @@
   --success: #4ade80; --warning: #e05a00; --danger: #ef4444;
   /* Categorical chart colors (order-status segments, not semantic) */
   --chart-hold: var(--gold); --chart-order: #4a90e2; --chart-skip: var(--warning);
-  /* Retro arcade sub-theme (Share Tech Mono widget) — deliberately cooler/pixel-based, kept separate from the warm main palette */
-  --arcade-fg: #888; --arcade-bg: #111;
   --ease: cubic-bezier(.16,1,.3,1);
   --ease-io: cubic-bezier(.76,0,.24,1);
   --sans: 'DM Sans', sans-serif;
@@ -256,53 +254,6 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 .sec-num { font-size: .58rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-bottom: 2.8rem; display: flex; align-items: center; gap: 1rem; }
 .sec-num::after { content: ''; flex: 1; height: 1px; background: var(--line); max-width: 70px; }
 
-/* ─── TRUCK GAME ──────────────────────────────────────────── */
-.game-wrap { flex: 1 1 400px; max-width: 100%; position: relative; }
-.game-header { display: flex; justify-content: space-between; align-items: center; padding: 0 4px 10px; border-bottom: 1px solid var(--line); margin-bottom: 8px; font-family: 'Share Tech Mono', monospace; font-size: 13px; color: var(--arcade-fg); }
-.game-brand { font-family: var(--display); font-size: clamp(18px, 4vw, 22px); letter-spacing: 3px; color: var(--gold); }
-.game-scoreboard { display: flex; gap: clamp(10px, 3vw, 24px); flex-wrap: wrap; }
-.game-score-val { color: var(--gold); font-size: 15px; }
-.game-bonus-val { color: var(--success); font-size: 15px; }
-.game-canvas { width: 100%; height: auto; background: var(--arcade-bg); border: 1px solid rgba(237,233,224,.1); border-bottom: none; border-radius: 8px 8px 0 0; cursor: pointer; display: block; }
-.game-footer { background: rgba(17,17,17,.8); border: 1px solid rgba(237,233,224,.1); border-radius: 0 0 8px 8px; padding: 1.2rem; display: flex; flex-direction: column; align-items: center; gap: 12px; box-shadow: inset 0 15px 15px -15px rgba(0,0,0,.5); text-align: center; }
-.game-hint { font-size: 11px; color: var(--arcade-fg); letter-spacing: 1px; font-family: 'Share Tech Mono', monospace; transition: opacity .5s; }
-.game-caption { font-size: 11px; color: rgba(136,136,136,.75); letter-spacing: .4px; font-family: 'Share Tech Mono', monospace; margin-top: .4rem; }
-.hint-key { color: var(--gold); }
-.game-subtitle { color: var(--gold); font-family: var(--sans); font-size: clamp(0.85rem, 2vw, 1rem); margin: 0; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 10px; }
-.game-arrow { height: 2.6em; }
-
-/* Loop Wrapper (truck scenery) */
-.loop-wrapper { flex: 1 1 400px; min-height: 350px; position: relative; overflow: hidden; border-radius: 16px; background: rgba(201,168,76,.02); border: 1px solid rgba(237,233,224,.05); }
-.scenery-line { position: absolute; bottom: 35%; left: 0; width: 100%; height: 1px; background: var(--line); }
-.mountain { position: absolute; bottom: 35%; right: -150px; width: 0; height: 0; border-left: 80px solid transparent; border-right: 80px solid transparent; border-bottom: 120px solid rgba(201,168,76,.03); animation: passBy 12s linear infinite; z-index: 1; }
-.tree { position: absolute; bottom: 35%; right: -50px; width: 0; height: 0; border-left: 15px solid transparent; border-right: 15px solid transparent; border-bottom: 40px solid rgba(237,233,224,.08); animation: passBy 4s linear infinite; z-index: 2; }
-.tree.t2 { border-bottom-width: 55px; border-bottom-color: rgba(237,233,224,.05); animation-duration: 5.5s; animation-delay: 1.5s; z-index: 1; }
-.tree.t3 { border-bottom-width: 30px; animation-duration: 3.2s; animation-delay: 2.5s; }
-.wind { position: absolute; height: 1px; background: var(--gold); opacity: .6; right: -100px; animation: windPass 1.2s linear infinite; z-index: 20; }
-.wind.w1 { top: 45%; width: 80px; animation-duration: 1.5s; }
-.wind.w2 { top: 60%; width: 50px; animation-duration: 1.1s; animation-delay: .4s; opacity: .3; }
-.truck { position: absolute; bottom: 35%; left: 50%; transform: translateX(-50%); width: 140px; height: 60px; animation: truckBounce .4s ease-in-out infinite alternate; z-index: 10; transition: transform .1s; cursor: pointer; }
-.truck-cab { position: absolute; right: 0; bottom: 6px; width: 40px; height: 40px; background: var(--gold); border-radius: 6px 16px 4px 4px; }
-.truck-window { position: absolute; top: 6px; right: 6px; width: 14px; height: 16px; background: var(--bg); border-radius: 2px 8px 2px 2px; }
-.truck-trailer { position: absolute; left: 0; bottom: 6px; width: 95px; height: 54px; background: rgba(237,233,224,.9); border-radius: 4px; display: flex; align-items: center; justify-content: center; }
-.truck-trailer span { font-family: var(--display); color: var(--bg); font-size: 1.3rem; letter-spacing: .15em; opacity: .9; }
-.wheel { position: absolute; bottom: -2px; width: 20px; height: 20px; background: var(--bg); border: 4px solid rgba(237,233,224,.95); border-radius: 50%; animation: wheelSpin .5s linear infinite; }
-.wheel.w-front { right: 8px; border-color: var(--gold); }
-.wheel.w-mid { left: 35px; }
-.wheel.w-back { left: 8px; }
-.road-bump { position: absolute; bottom: 35%; right: -50px; width: 45px; height: 15px; background: var(--warning); border-top-left-radius: 20px; border-top-right-radius: 20px; box-shadow: 0 0 15px rgba(224,90,0,.6); animation: passBy 4s linear infinite; z-index: 15; }
-.penalty-text { position: absolute; bottom: 45%; left: 15%; font-family: var(--display); font-size: 2rem; color: var(--danger); opacity: 0; pointer-events: none; z-index: 20; font-weight: bold; }
-.show-penalty { animation: floatUpFade 1s ease-out forwards; }
-.truck-jump { animation: jumpBump .6s cubic-bezier(.25,1,.5,1) forwards; }
-.truck-shake { animation: hitBump .5s ease-in-out forwards; }
-.impact-pause .mountain, .impact-pause .tree, .impact-pause .road-bump, .impact-pause .wind { animation-play-state: paused !important; }
-@keyframes truckBounce { 100% { transform: translate(-50%,2px); } }
-@keyframes wheelSpin { 100% { transform: rotate(360deg); } }
-@keyframes passBy { 100% { right: 120%; } }
-@keyframes windPass { 100% { right: 120%; } }
-@keyframes floatUpFade { 0% { opacity: 1; transform: translateY(0) scale(1); } 100% { opacity: 0; transform: translateY(-60px) scale(1.3); } }
-@keyframes jumpBump { 0% { transform: translateY(0); } 50% { transform: translateY(-80px) rotate(5deg); } 100% { transform: translateY(0); } }
-@keyframes hitBump { 0% { transform: translateY(0) rotate(0deg); } 25% { transform: translateY(-15px) rotate(-8deg); } 50% { transform: translateY(0) rotate(5deg); } 75% { transform: translateY(-8px) rotate(-3deg); } 100% { transform: translateY(0) rotate(0deg); } }
 
 /* ============================================================
    AGENCY QUOTE — "THE CINEMATIC FOCUS PULL"
