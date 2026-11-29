@@ -65,17 +65,6 @@
     @media (max-width: 600px) { #mainnav { padding: 15px 18px; } }
     @media (max-width: 480px) { #mainnav .nav-logo { font-size: 16px; } }
 
-    /* This page is a fixed, non-scrolling drag canvas (html has overflow:hidden below),
-       so the footer needs to be pinned like the nav rather than sitting in normal flow —
-       otherwise it's laid out below the 100vh hero and never reachable. */
-    /* Same rem-vs-.069vw-root conflict as the nav above: assets/css/style.css's .site-footer rules
-       are rem-based, so they need a px override here too. */
-    .site-footer { position: fixed; bottom: 0; left: 0; width: 100%; z-index: 100; padding: 24px 32px !important; }
-    .site-footer .ft-logo { font-size: 16px !important; }
-    .site-footer .ft-link { font-size: 10px !important; }
-    .site-footer .ft-top-btn { font-size: 9px !important; padding: 6px 14px !important; margin-left: 16px !important; }
-    .site-footer .footer-links { gap: 24px !important; }
-
     #hero {
       width: 100%;
       height: 100vh;
@@ -84,6 +73,25 @@
       /* Heroicons: cursor-arrow-rays */
       cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke-width='1.5' stroke='black'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M15.042 21.672 13.684 16.6m0 0-2.51 2.225.569-9.47 5.227 7.917-3.286-.672ZM12 2.25V4.5m5.834.166-1.591 1.591M20.25 10.5H18M16.243 16.243l-1.591-1.591M6 10.5H3.75m4.007-4.243-1.591-1.591M12 18.75V21' /%3E%3C/svg%3E") 12 12, auto;
     }
+    /* Ambient backdrop: gold corner glows + faint dot grid (px units: root font-size is .069vw here) */
+    #hero {
+      position: relative;
+      background: radial-gradient(ellipse 80% 70% at 50% 50%, #121316, var(--bg) 75%);
+    }
+    /* Two slow-drifting gold glows (transform-only animation, compositor-cheap) */
+    #hero::before, #hero::after { content: ''; position: absolute; width: 70vmax; height: 70vmax; border-radius: 50%; pointer-events: none; will-change: transform; }
+    #hero::before { left: -25vmax; top: -30vmax; background: radial-gradient(circle, rgba(201,168,76,.16), transparent 62%); animation: galDriftA 26s ease-in-out infinite alternate; }
+    #hero::after  { right: -25vmax; bottom: -32vmax; background: radial-gradient(circle, rgba(201,168,76,.12), transparent 62%); animation: galDriftB 32s ease-in-out infinite alternate; }
+    @keyframes galDriftA { to { transform: translate(28vw, 22vh) scale(1.15); } }
+    @keyframes galDriftB { to { transform: translate(-30vw, -18vh) scale(1.1); } }
+    /* Smoke canvas: rising, drifting smoke puffs (script at end of page) */
+    #gal-net { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+    #hero #images { z-index: 1; }
+    @media (prefers-reduced-motion: reduce) { #hero::before, #hero::after { animation: none; } }
+    /* Homepage-style aura that trails the cursor (desktop only, moved by the script at the end of the page) */
+    #gal-aura { position: fixed; top: 0; left: 0; width: 640px; height: 640px; border-radius: 50%; pointer-events: none; z-index: 0;
+      background: radial-gradient(circle, rgba(201,168,76,.15) 0%, transparent 60%); transform: translate(-50%,-50%); mix-blend-mode: screen; will-change: transform; }
+    @media (hover: none), (max-width: 1024px) { #gal-aura { display: none; } }
     #hero #images {
       width: 100%;
       height: 100%;
@@ -99,8 +107,9 @@
       white-space: normal;
     }
     #hero #images .item .item-wrapper { will-change: transform; }
-    #hero #images .item .item-image { overflow: hidden; 
-        transition: transform 0.4s ease, filter 0.4s ease; 
+    #hero #images .item .item-image { overflow: hidden;
+        border-radius: 16px; /* px, not rem: this page's root font-size is .069vw. Matches homepage tiles (.tw-card 1rem, .news-img-wrap 16px) */
+        transition: transform 0.4s ease, filter 0.4s ease;
         will-change: transform, filter; 
       }
     #hero #images .item .item-image img {
@@ -109,6 +118,50 @@
       object-fit: cover;
       will-change: transform;
     }
+    @media (max-width: 600px) { #hero #images .item .item-image { border-radius: 10px; } } /* smaller photos on phones */
+    /* ── Photo captions: borderless white words that fade up out of a bokeh bloom
+          (px units: root font-size is .069vw here) ── */
+    #hero #images .item .item-image { position: relative; }
+    /* Bottom shade for legibility: grows upward with the words */
+    #hero #images .item .item-image::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 62%; pointer-events: none;
+      background: linear-gradient(180deg, transparent 0%, rgba(5,6,8,.35) 45%, rgba(5,6,8,.78) 100%);
+      transform: scaleY(.25); transform-origin: bottom; opacity: 0; transition: transform 1.2s cubic-bezier(.16,1,.3,1), opacity .9s; }
+    #hero #images .item .item-image.visible::after { transform: scaleY(1); opacity: 1; }
+    .cap { position: absolute; left: 14px; right: 14px; bottom: 12px; z-index: 2; pointer-events: none; color: #fff; }
+    /* Bokeh: soft out-of-focus light discs behind the words; they swell and drift up as the words rise */
+    .cap::before { content: ''; position: absolute; left: -10%; right: -10%; top: -60%; bottom: -30%; z-index: -1; filter: blur(7px);
+      background:
+        radial-gradient(circle at 12% 70%, rgba(255,255,255,.22) 0 9px, transparent 10px),
+        radial-gradient(circle at 34% 30%, rgba(255,244,220,.16) 0 14px, transparent 15px),
+        radial-gradient(circle at 58% 80%, rgba(255,255,255,.14) 0 7px, transparent 8px),
+        radial-gradient(circle at 78% 40%, rgba(232,200,110,.18) 0 12px, transparent 13px),
+        radial-gradient(circle at 92% 75%, rgba(255,255,255,.12) 0 6px, transparent 7px),
+        radial-gradient(ellipse 70% 60% at 40% 70%, rgba(5,6,8,.45), transparent 75%);
+      opacity: 0; transform: translateY(28px) scale(.55); transform-origin: 40% 100%;
+      transition: transform 1.6s cubic-bezier(.16,1,.3,1) .1s, opacity 1.1s ease .1s; }
+    .cap.visible::before { opacity: 1; transform: translateY(0) scale(1.15); }
+    .cap-eye { display: block; margin-bottom: 5px; font: 500 9px/1.2 var(--sans); letter-spacing: .24em; text-transform: uppercase;
+      color: rgba(255,255,255,.72); text-shadow: 0 1px 8px rgba(0,0,0,.7);
+      opacity: 0; transform: translateY(12px); filter: blur(6px); transition: opacity .8s .15s, transform 1s cubic-bezier(.16,1,.3,1) .15s, filter .8s .15s; }
+    .cap.visible .cap-eye { opacity: 1; transform: none; filter: blur(0); }
+    .cap-txt { font: 400 14px/1.4 var(--sans); letter-spacing: .01em; max-height: 40px; overflow: hidden;
+      transition: max-height .7s cubic-bezier(.16,1,.3,1); }
+    /* Each word: starts low, out of focus with a wide white glow, then rises into sharp white */
+    .cap .w { display: inline-block; opacity: 0; transform: translateY(120%); filter: blur(9px);
+      text-shadow: 0 0 18px rgba(255,255,255,.9);
+      transition: opacity .9s, transform 1.1s cubic-bezier(.16,1,.3,1), filter 1s, text-shadow 1.4s;
+      transition-delay: calc(var(--i) * 55ms + .35s); }
+    .cap.visible .w { opacity: 1; transform: none; filter: blur(0); text-shadow: 0 1px 10px rgba(0,0,0,.75); }
+    /* Hover: full caption opens, bokeh brightens */
+    #hero #images .item:hover .cap-txt, #hero #images .item.open .cap-txt { max-height: 140px; }
+    #hero { touch-action: none; } /* the canvas handles touch drags itself */
+    #hero #images .item:hover .cap::before { transform: translateY(-6px) scale(1.3); }
+    @media (max-width: 600px) {
+      .cap { left: 7px; right: 7px; bottom: 6px; }
+      .cap-eye { font-size: 8.5px; margin-bottom: 3px; }
+      .cap-txt { font-size: 12px; max-height: 17px; } /* phones: heading + one line; tap the photo for the rest */
+    }
+    @media (prefers-reduced-motion: reduce) { .cap::before, .cap .w, .cap-eye, #hero #images .item .item-image::after { transition: none; } }
     #hero #images .item small {
       width: 100%;
       display: block;
@@ -154,21 +207,13 @@
 </nav>
 
 
+    <div id="gal-aura" aria-hidden="true"></div>
     <section id="hero">
+      <canvas id="gal-net" aria-hidden="true"></canvas>
       <div id="images"></div>
     </section>
 
-    <footer class="site-footer" role="contentinfo">
-  <div class="footer-left">
-    <span class="ft-logo">ENGINEER 2020 | MBA 2026 </span>
-  </div>
-  <nav class="footer-links" aria-label="Footer links">
-    <a href="mailto:p.kokkalemada@gmail.com" class="ft-link">E-MAIL</a>
-    <a href="https://linkedin.com/in/prapanchkokkalemada/" class="ft-link" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
-    <a href="https://broad.campusgroups.com/gscma/events/" class="ft-link" target="_blank" rel="noopener noreferrer">🏅&nbsp;GSCMA</a>
-    <button class="ft-top-btn" id="footer-top-btn" aria-label="Scroll to top of page" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Top</button>
-  </nav>
-</footer>
+
 
   </main>
 
@@ -213,13 +258,16 @@
         
         window.addEventListener("resize", this.onResize);
         window.addEventListener("wheel", this.onWheel, { passive: false });
-        window.addEventListener("mousemove", this.onMouseMove);
-        this.$container.addEventListener("mousedown", this.onMouseDown);
-        window.addEventListener("mouseup", this.onMouseUp);
+        window.addEventListener("pointermove", this.onMouseMove);
+        this.$container.addEventListener("pointerdown", this.onMouseDown);
+        window.addEventListener("pointerup", this.onMouseUp);
+        window.addEventListener("pointercancel", this.onMouseUp);
         
         this.observer = new IntersectionObserver(n => {
           n.forEach(s => {
             s.target.classList.toggle("visible", s.isIntersecting);
+            const cap = s.target.querySelector && s.target.querySelector(".cap");
+            if (cap) cap.classList.toggle("visible", s.isIntersecting); /* caption starts clipped inside the photo, so watch the photo */
           });
         });
         
@@ -249,9 +297,10 @@
       onResize() {
         this.winW = window.innerWidth;
         this.winH = window.innerHeight;
+        const k = this.winW <= 600 ? 2.4 : this.winW <= 1024 ? 1.5 : 1; /* phone 2.4x, tablet 1.5x the screen width */
         this.tileSize = {
-          w: this.winW,
-          h: this.winW * (this.originalSize.h / this.originalSize.w)
+          w: this.winW * k,
+          h: this.winW * k * (this.originalSize.h / this.originalSize.w)
         };
         
         this.scroll.current = { x: 0, y: 0 };
@@ -263,7 +312,7 @@
           const s = this.tileSize.w / this.originalSize.w,
                 o = this.tileSize.h / this.originalSize.h,
                 l = this.sources[n % this.sources.length];
-          return { src: l.src, caption: l.caption, x: r.x * s, y: r.y * o, w: r.w * s, h: r.h * o };
+          return { src: l.src, pos: l.pos, caption: l.caption, idx: n % this.sources.length, x: r.x * s, y: r.y * o, w: r.w * s, h: r.h * o };
         });
         
         this.items = [];
@@ -290,18 +339,27 @@
                const u = new Image();
                 u.alt = "";
                 u.src = r.src.startsWith('http') ? r.src : `./${r.src}`;
+                if (r.pos) u.style.objectPosition = r.pos; /* keep faces in frame */
               h.appendChild(u);
               
-              const c = document.createElement("small");
-              c.innerHTML = r.caption;
-              new Ci(c, { type: "lines", mask: "lines", linesClass: "line" }).lines.forEach((d, p) => {
-                d.style.transitionDelay = `${p * 0.15}s`;
-                d.parentElement.style.transitionDelay = `${p * 0.15}s`;
+              /* Caption = frosted "tag" on the photo: gold eyebrow (text before ":" or a No. index) + words that rise in */
+              const c = document.createElement("div");
+              c.className = "cap";
+              const m = r.caption.match(/^([^:]{2,30}):\s*(.+)$/),
+                    eye = document.createElement("span"),
+                    txt = document.createElement("p");
+              eye.className = "cap-eye";
+              eye.textContent = m ? m[1] : "No. " + String(r.idx + 1).padStart(2, "0");
+              txt.className = "cap-txt";
+              (m ? m[2] : r.caption).split(/\s+/).forEach((w, p) => {
+                const sp = document.createElement("span");
+                sp.className = "w"; sp.style.setProperty("--i", p); sp.textContent = w;
+                txt.appendChild(sp); txt.appendChild(document.createTextNode(" "));
               });
-              
-              l.appendChild(c);
+              c.appendChild(eye); c.appendChild(txt);
+              h.appendChild(c);
               this.$container.appendChild(o);
-              this.observer.observe(c);
+              this.observer.observe(h);
               
               this.items.push({
                 el: o, container: h, wrapper: l, img: u,
@@ -338,7 +396,12 @@
         this.drag.scrollY = this.scroll.target.y;
       }
       
-      onMouseUp() {
+      onMouseUp(t) {
+        if (this.isDragging && t && t.type === "pointerup" &&
+            Math.abs(t.clientX - this.drag.startX) < 6 && Math.abs(t.clientY - this.drag.startY) < 6) {
+          const it = t.target.closest && t.target.closest(".item");   /* tap = toggle full caption */
+          if (it) it.classList.toggle("open");
+        }
         this.isDragging = false;
         document.documentElement.classList.remove("dragging");
         this.mouse.press.t = 0;
@@ -372,8 +435,8 @@
               e = this.scroll.current.y > this.scroll.last.y ? "down" : "up";
               
         this.items.forEach(i => {
-          const r = 5 * this.scroll.delta.x.c * i.ease + (this.mouse.x.c - 0.5) * i.rect.width * 0.6,
-                n = 5 * this.scroll.delta.y.c * i.ease + (this.mouse.y.c - 0.5) * i.rect.height * 0.6,
+          const r = 5 * this.scroll.delta.x.c * i.ease + (this.mouse.x.c - 0.5) * i.rect.width * 0.3,
+                n = 5 * this.scroll.delta.y.c * i.ease + (this.mouse.y.c - 0.5) * i.rect.height * 0.3,
                 s = this.scroll.current.x,
                 o = this.scroll.current.y,
                 l = i.x + s + i.extraX + r,
@@ -397,6 +460,8 @@
           i.img.style.transform = `scale(${1.2 + 0.2 * this.mouse.press.c * i.ease}) translate(${-this.mouse.x.c * i.ease * 10}%, ${-this.mouse.y.c * i.ease * 10}%)`;
         });
         
+        window.__galScroll = this.scroll.current; /* read by the background network for parallax */
+
         this.scroll.last.x = this.scroll.current.x;
         this.scroll.last.y = this.scroll.current.y;
         requestAnimationFrame(this.render);
@@ -405,9 +470,10 @@
       destroy() {
         window.removeEventListener("resize", this.onResize);
         window.removeEventListener("wheel", this.onWheel);
-        window.removeEventListener("mousemove", this.onMouseMove);
-        this.$container.removeEventListener("mousedown", this.onMouseDown);
-        window.removeEventListener("mouseup", this.onMouseUp);
+        window.removeEventListener("pointermove", this.onMouseMove);
+        this.$container.removeEventListener("pointerdown", this.onMouseDown);
+        window.removeEventListener("pointerup", this.onMouseUp);
+        window.removeEventListener("pointercancel", this.onMouseUp);
         this.observer.disconnect();
       }
     }
@@ -420,27 +486,30 @@
         
         // I swapped local images for picsum placeholders so you can test it immediately
        this.sources = [
-          { src: "assets/img/gallery/about-1.jpeg", caption: "With 3 years working in Business Operations, I felt I had limited my thinking in a specific niche. MBA learning of end-to-end business is forever. Who Will? Spartans WILL" },
-          { src: "assets/img/site/sparty.jpg", caption: "DAY 1: Where it all began. Alongside my MBA, as a Global Student Ambassador" },
-          { src: "assets/img/gallery/banff.jpg", caption: "Canada is Home 🍁 No filter needed for this one." },
-          { src: "assets/img/gallery/canada-family.jpg", caption: "NO Wi-Fi. NO Problem. Falmily Time Only. Proof that we actually like each other in the woods" },
-          { src: "assets/img/gallery/canada-trail.jpg", caption: "Stone Mountain Trek: 10/10 would hike again." },
-          { src: "assets/img/gallery/422-club.jpg", caption: "DAY 625: From Classmates to the Graduation Floor! GO GREEN!💚🤍" },
-          { src: "assets/img/gallery/speaker.jpg", caption: "Tech Consulting: Presentation on M&A Project Timelines." },
-          { src: "assets/img/gallery/class.jpg", caption: "The MBA cohort: A collection of brilliant minds and packed schedules." },
-          { src: "assets/img/gallery/team-9.jpg", caption: "3-Day Consulting Workshop: Growth Strategy Digital Transformation." }
+          { src: "assets/img/gallery/about-1.jpeg", pos: "50% 35%", caption: "With 3 years working in Business Operations, I felt I had limited my thinking in a specific niche. MBA learning of end-to-end business is forever. Who Will? Spartans WILL" },
+          { src: "assets/img/site/sparty.jpg", pos: "50% 30%", caption: "DAY 1: Where it all began. Alongside my MBA, as a Global Student Ambassador" },
+          { src: "assets/img/gallery/banff.jpg", pos: "50% 45%", caption: "Canada is Home 🍁 No filter needed for this one." },
+          { src: "assets/img/gallery/canada-family.jpg", pos: "50% 45%", caption: "NO Wi-Fi. NO Problem. Family Time Only. Proof that we actually like each other in the woods" },
+          { src: "assets/img/gallery/canada-trail.jpg", pos: "50% 50%", caption: "Stone Mountain Trek: 10/10 would hike again." },
+          { src: "assets/img/gallery/422-club.jpg", pos: "50% 35%", caption: "DAY 625: From Classmates to the Graduation Floor! GO GREEN!💚🤍" },
+          { src: "assets/img/gallery/speaker.jpg", pos: "50% 18%", caption: "Tech Consulting: Presentation on M&A Project Timelines." },
+          { src: "assets/img/gallery/class.jpg", pos: "50% 40%", caption: "The MBA cohort: A collection of brilliant minds and packed schedules." },
+          { src: "assets/img/gallery/team-9.jpg", pos: "50% 35%", caption: "3-Day Consulting Workshop: Growth Strategy & Digital Transformation." }
         ];
         
+       /* Layout v2, fitted to each photo's real aspect ratio and caption length: >=44px gutters, only 4 corner
+          overlaps (each <=5% of a photo), captions clear at every mouse-parallax extreme, story pairs kept near
+          (DAY 1 + DAY 625, the Canada trip, the MBA workshop shots). Tile wraps at 1522 x 1238. */
        this.data = [
-        { x: 71, y: 58, w: 400, h: 300 },   // About1 (Portrait - Professional face)
-        { x: 411, y: 100, w: 280, h: 380 }, // Sparty 
-        { x: 731, y: 58, w: 500, h: 330 },  // Banff (Landscape - Wide mountain view)
-        { x: 1100, y: 150, w: 450, h: 300 },// Canada Family (Landscape)
-        { x: 100, y: 550, w: 450, h: 300 }, // Canada-trail (Landscape)
-        { x: 600, y: 500, w: 500, h: 330 }, // 422CLUB Graduation
-        { x: 1150, y: 550, w: 294, h: 420 }, // Speaker
-        { x: -20, y: 900, w: 500, h: 350 }, // Class (Landscape - Group photo)
-        { x: 650, y: 910, w: 500, h: 330 }  // Team 9 (Landscape - Wide workshop shot)
+        { x: 1048, y: -57, w: 555, h: 417 }, // About-1 (4:3)
+        { x: 1111, y: 404, w: 273, h: 364 }, // Sparty, DAY 1 (3:4)
+        { x: -161, y: 812, w: 547, h: 411 }, // Banff (4:3)
+        { x: 142, y: 29, w: 445, h: 334 }, // Canada family (4:3)
+        { x: -78, y: 409, w: 570, h: 428 }, // Canada trail (4:3)
+        { x: 477, y: 409, w: 581, h: 387 }, // 422 Club, DAY 625 (3:2)
+        { x: 648, y: 18, w: 254, h: 347 }, // Speaker (portrait)
+        { x: 464, y: 881, w: 441, h: 331 }, // Class (4:3)
+        { x: 955, y: 842, w: 275, h: 367 }, // Team 9 workshop (3:4)
       ];
         
         new gs({
@@ -468,6 +537,112 @@
         function setOpen(open) { toggle.classList.toggle('open', open); menu.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open ? 'true' : 'false'); document.body.style.overflow = open ? 'hidden' : ''; }
         toggle.addEventListener('click', function () { setOpen(!menu.classList.contains('open')); });
         menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    })();
+  </script>
+  <script>
+    /* Cursor-trailing aura, same easing as the homepage (assets/js/script.js) */
+    (function () {
+      var aura = document.getElementById('gal-aura');
+      if (!aura || !window.matchMedia('(hover: hover) and (min-width: 1025px)').matches) return;
+      var mx = innerWidth / 2, my = innerHeight / 2, ax = mx, ay = my;
+      document.addEventListener('pointermove', function (e) { mx = e.clientX; my = e.clientY; });
+      (function loop() {
+        ax += (mx - ax) * .04; ay += (my - ay) * .04;
+        aura.style.transform = 'translate(' + (ax - 320) + 'px,' + (ay - 320) + 'px)';
+        requestAnimationFrame(loop);
+      })();
+    })();
+
+    /* Smoke background: soft puffs rise, drift, rotate and fade; a few carry a gold tint.
+       Parallax-pans with the photo drag (window.__galScroll); the cursor stirs nearby smoke. */
+    (function () {
+      var cv = document.getElementById('gal-net');
+      if (!cv) return;
+      var ctx = cv.getContext('2d');
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var W, H, dpr, puffs = [], sprites = [], mx = -9999, my = -9999, pmx = 0, pmy = 0, mvx = 0, mvy = 0;
+
+      /* Build wispy smoke sprites: domain-warped fractal noise, shaped by a soft radial falloff.
+         Generated once at load (6 x 256px), so the per-frame cost is just drawImage. */
+      function hash(x, y, sd) { var h = Math.sin(x * 127.1 + y * 311.7 + sd * 74.7) * 43758.5453; return h - Math.floor(h); }
+      function vnoise(x, y, sd) {
+        var xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi;
+        var u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+        var a = hash(xi, yi, sd), b = hash(xi + 1, yi, sd), c = hash(xi, yi + 1, sd), d = hash(xi + 1, yi + 1, sd);
+        return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+      }
+      function fbm(x, y, sd) { var t = 0, amp = .5; for (var o = 0; o < 5; o++) { t += amp * vnoise(x, y, sd); x *= 2.03; y *= 2.03; amp *= .5; } return t; }
+      function sprite(rgb) {
+        var S = 256, s = document.createElement('canvas'); s.width = s.height = S;
+        var g = s.getContext('2d'), img = g.createImageData(S, S), D = img.data, sd = Math.random() * 100;
+        var c = rgb.split(',').map(Number);
+        for (var y = 0; y < S; y++) for (var x = 0; x < S; x++) {
+          var nx = x / S * 3.2, ny = y / S * 3.2;
+          var wx = fbm(nx + 1.7, ny + 9.2, sd), wy = fbm(nx + 8.3, ny + 2.8, sd);       /* domain warp -> curls */
+          var n = fbm(nx + 3.5 * wx, ny + 3.5 * wy, sd);
+          var dx = x / S - .5, dy = y / S - .5, r = Math.sqrt(dx * dx + dy * dy) * 2;   /* 0 centre .. 1 edge */
+          var fall = Math.max(0, 1 - r); fall = fall * fall * (3 - 2 * fall);
+          var v = Math.max(0, (n - .38) * 2.6); v = Math.min(1, v * v) * fall;          /* contrast -> defined wisps */
+          var i = (y * S + x) * 4; D[i] = c[0]; D[i + 1] = c[1]; D[i + 2] = c[2]; D[i + 3] = v * 200;
+        }
+        g.putImageData(img, 0, 0);
+        return s;
+      }
+      for (var k = 0; k < 4; k++) sprites.push(sprite('205,200,190'));   /* warm grey smoke */
+      for (var k2 = 0; k2 < 2; k2++) sprites.push(sprite('201,168,76'));  /* gold wisps */
+
+      function puff(anywhere) {
+        var gold = Math.random() < .22;
+        return {
+          x: Math.random() * W, y: anywhere ? Math.random() * H : H + 200,
+          size: (W < 700 ? 260 : 380) + Math.random() * (W < 700 ? 240 : 420),
+          vx: (Math.random() - .5) * .25, vy: -(.18 + Math.random() * .32),
+          rot: Math.random() * 6.283, vr: (Math.random() - .5) * .0016,
+          life: anywhere ? Math.random() : 0, speed: .0008 + Math.random() * .0009,
+          spr: sprites[gold ? 4 + (Math.random() * 2 | 0) : (Math.random() * 4 | 0)],
+          peak: gold ? .38 : .26 + Math.random() * .16
+        };
+      }
+      function setup() {
+        dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+        W = cv.clientWidth; H = cv.clientHeight;
+        cv.width = W * dpr; cv.height = H * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        var n = W < 700 ? 10 : 18;
+        puffs = []; for (var i = 0; i < n; i++) puffs.push(puff(true));
+      }
+      function wrap(v, m) { return ((v % m) + m) % m; }
+      var lastS = { x: 0, y: 0 };
+      function frame() {
+        var s = window.__galScroll || { x: 0, y: 0 };
+        var dsx = (s.x - lastS.x) * .25, dsy = (s.y - lastS.y) * .25; lastS = { x: s.x, y: s.y };
+        mvx *= .9; mvy *= .9;
+        ctx.clearRect(0, 0, W, H);
+        ctx.globalCompositeOperation = 'screen';
+        for (var i = 0; i < puffs.length; i++) {
+          var p = puffs[i];
+          p.life += p.speed; p.rot += p.vr;
+          p.x += p.vx + dsx; p.y += p.vy + dsy;
+          /* cursor stirs: push away + drag along with mouse motion */
+          var dx = p.x - mx, dy = p.y - my, d2 = dx * dx + dy * dy, R = p.size * .6;
+          if (d2 < R * R) { var f = 1 - Math.sqrt(d2) / R; p.x += mvx * f * .5 + dx * f * .004; p.y += mvy * f * .5 + dy * f * .004; p.vr += (mvx * dy - mvy * dx) * 1e-8; }
+          p.x = wrap(p.x + p.size, W + p.size * 2) - p.size;
+          if (p.life >= 1 || p.y < -p.size) { puffs[i] = puff(false); puffs[i].y = p.y < -p.size ? H + p.size * .5 : Math.random() * H; continue; }
+          ctx.globalAlpha = Math.sin(p.life * Math.PI) * p.peak;
+          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot);
+          ctx.drawImage(p.spr, -p.size / 2, -p.size / 2, p.size, p.size);
+          ctx.restore();
+        }
+        ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
+        if (!reduce) requestAnimationFrame(frame);
+      }
+      document.addEventListener('pointermove', function (e) {
+        var r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+        mvx = x - pmx; mvy = y - pmy; pmx = mx = x; pmy = my = y;
+      });
+      var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(setup, 200); });
+      setup();
+      requestAnimationFrame(frame);
     })();
   </script>
 </body>
