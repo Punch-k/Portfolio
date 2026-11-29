@@ -60,6 +60,9 @@
   </script>
   <style>
     .hero-sub { font-size: clamp(0.775rem, 2vw, 0.875rem); }
+    /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
+    .hero-hl { font-size: clamp(2.6rem, 7.2vw, 6.6rem); margin-bottom: 1.8rem; }
+    #section-intro { justify-content: center; padding-top: clamp(6.5rem, 9vw, 8rem); }
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
     /* Skills staircase: five rows slide left to right with scroll and settle as a staircase */
     .skills-stair { display: flex; flex-direction: column; gap: clamp(.4rem, 1vw, .9rem); margin-top: clamp(1.5rem, 4vw, 3rem); }
@@ -424,10 +427,10 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <section id="section-intro" aria-label="Hero">
   <div id="hero-bg" role="img" aria-label="MSU Spartan Stadium"></div>
   <div class="hero-content">
-    <p class="hero-eyebrow" id="h-eyebrow">Operations &amp; Strategy · Category Performance</p>
+    <p class="hero-eyebrow" id="h-eyebrow">Operations &amp; Strategy · Category Performance · Supply Planning</p>
     <h1 class="hero-hl" id="h-hl">
       <span class="line-mask">
-        <span class="word" style="transition-delay:.2s">Process</span>&nbsp;<span class="word" style="transition-delay:.4s">Design</span>
+        <span class="word" style="transition-delay:.2s">Process-</span><span class="word" style="transition-delay:.4s">Product</span>
       </span>
       <em><span class="line-mask">
         <span class="word" style="transition-delay:.5s">Value</span>&nbsp;<span class="word" style="transition-delay:.7s">Creation</span>
