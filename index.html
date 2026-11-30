@@ -69,7 +69,7 @@
     },
     {
       "@type": "EducationalOccupationalCredential",
-      "name": "Lean Six Sigma Yellow Belt",
+      "name": "Lean Six Sigma (IASSC)",
       "credentialCategory": "certificate"
     },
     {
@@ -138,7 +138,7 @@
     @media (max-width: 900px) { #h-sub { margin-bottom: 2.4rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
     .hero-hl { font-size: clamp(2.6rem, 7.2vw, 6.6rem); margin-bottom: 1.8rem; }
-    #section-intro { justify-content: center; padding-top: clamp(6.5rem, 9vw, 8rem); }
+    #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
     /* Skills staircase: five rows slide left to right with scroll and settle as a staircase */
     .skills-stair { display: flex; flex-direction: column; gap: clamp(.4rem, 1vw, .9rem); margin-top: clamp(1.5rem, 4vw, 3rem); }
@@ -166,9 +166,9 @@
     .hero-content .scroll-hint .scroll-line { height: 0; animation: sline 1.8s 1.6s var(--ease) forwards; }
     @keyframes hintIn { to { opacity: 1; } }
     /* ── Supply Chain Pulse: frosted cards stacked beside the portrait, wire along the hero's bottom edge ── */
-    .hero-pulse { position: absolute; z-index: 2; right: clamp(1.5rem, 5vw, 3rem); top: 50%; transform: translateY(-46%); width: clamp(230px, 21vw, 280px);
+    .hero-pulse { position: absolute; z-index: 2; right: clamp(1.5rem, 5vw, 3rem); top: auto; bottom: calc(4.4rem + 2.2rem); transform: translateY(4%); width: clamp(230px, 21vw, 280px);
       opacity: 0; transition: opacity .9s 1.3s, transform .9s 1.3s var(--ease); }
-    .hero-pulse.show { opacity: 1; transform: translateY(-50%); }
+    .hero-pulse.show { opacity: 1; transform: translateY(0); }
     .pulse-upd { display: block; margin-top: .55rem; font-size: .55rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(237,233,224,.45); line-height: 1.5; }
     .pulse-grid { display: flex; flex-direction: column; gap: .55rem; }
     .pulse-tile { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "lab lab" "val spark" "meta meta"; gap: .25rem .7rem; align-items: end;
@@ -633,7 +633,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         <li><a class="edu-badge" tabindex="0" aria-label="B.Eng. Civil Engineering, The National Institute of Engineering, May 2020"><img src="assets/img/logos/nie.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>B.Eng., Civil Engineering</strong><em>The National Institute of Engineering (NIE)</em><span class="edu-date">May 2020</span></span></a></li>
         <li><a class="edu-badge" tabindex="0" aria-label="Sales and Distribution Management, Symbiosis Centre for Distance Learning, January 2021"><img src="assets/img/logos/scdl.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Sales &amp; Distribution Management</strong><em>Symbiosis Centre for Distance Learning (SCDL)</em><span class="edu-date">Jan 2021</span></span></a></li>
         <li><a class="edu-badge" tabindex="0" aria-label="IBM Data Analyst Professional Certificate, Coursera, August 2024"><img src="assets/img/logos/ibm.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>IBM Data Analyst</strong><em>Professional Certificate, Coursera</em><span class="edu-date">Aug 2024</span></span></a></li>
-        <li><a class="edu-badge" tabindex="0" aria-label="Lean Six Sigma, IASSC, May 2026"><img src="assets/img/logos/iassc.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Lean Six Sigma</strong><em>IASSC</em><span class="edu-date">May 2026</span></span></a></li>
+        <li><a class="edu-badge" tabindex="0" aria-label="Lean Six Sigma, IASSC, Jun 2026"><img src="assets/img/logos/iassc.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Lean Six Sigma</strong><em>IASSC</em><span class="edu-date">Jun 2026</span></span></a></li>
       </ul>
       </div>
      <p class="body-xl scrub-text" id="scrub-text" data-a="up" data-delay="100">
@@ -1626,7 +1626,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     <header class="wk-head">
       <div>
         <h2 class="wk-title" id="wk-title">Prapanch <em>(Punch)</em> Kokkalemada</h2>
-        <ul class="wk-creds" aria-label="Credentials"><li>MBA - SCMP</li><li>Engineer</li><li>PMP</li></ul>
+        <ul class="wk-creds" aria-label="Credentials"><li>MBA - SCMP</li><li>Engineer</li></ul>
       </div>
       <div class="wk-right">
         <div class="wk-tabs" role="tablist" aria-label="Work sections">
@@ -1742,7 +1742,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         <ul class="wk-certs">
           <li class="wk-cert"><div class="wk-cert-body"><h4>Project Management Professional <span class="wk-tag">In progress</span></h4><p>PMI</p></div></li>
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/mitx-micromasters-scm.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the MITx MicroMasters in Supply Chain Management certificate image"><img src="assets/img/certs/mitx-micromasters-scm.webp" alt="MITx MicroMasters Program Certificate in Supply Chain Management" loading="lazy"></a><div class="wk-cert-body"><h4>MicroMasters in Supply Chain Management</h4><p>MITx · MIT CTL · edX · Nov 2024</p><p class="wk-certno">Certificate ID ea955394b81d487189e2afcbc5a8c916</p></div></li>
-          <li class="wk-cert"><a class="wk-img" href="assets/img/certs/lean-six-sigma-yellow-belt.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IASSC Lean Six Sigma Yellow Belt certificate image"><img src="assets/img/certs/lean-six-sigma-yellow-belt.webp" alt="IASSC Lean Six Sigma Yellow Belt certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Lean Six Sigma Yellow Belt</h4><p>IASSC · PeopleCert · Jun 2026</p><p class="wk-certno">Certificate no. GR812000838PK</p><a class="wk-verify" href="https://www.peoplecert.org/for-corporations/certificate-verification-service" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
+          <li class="wk-cert"><a class="wk-img" href="assets/img/certs/lean-six-sigma.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IASSC Lean Six Sigma certificate image"><img src="assets/img/certs/lean-six-sigma.webp" alt="IASSC Lean Six Sigma certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Lean Six Sigma</h4><p>IASSC · PeopleCert · Jun 2026</p><p class="wk-certno">Certificate no. GR812000838PK</p><a class="wk-verify" href="https://www.peoplecert.org/for-corporations/certificate-verification-service" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/ibm-data-analyst.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IBM Data Analyst Professional Certificate certificate image"><img src="assets/img/certs/ibm-data-analyst.webp" alt="IBM Data Analyst Professional Certificate certificate" loading="lazy"></a><div class="wk-cert-body"><h4>IBM Data Analyst Professional Certificate</h4><p>IBM · Coursera · Jun 2026</p><a class="wk-verify" href="https://coursera.org/verify/professional-cert/OYGI8BF79CHZ" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/ibm-generative-ai-data-analytics.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the IBM Generative AI for Data Analytics certificate image"><img src="assets/img/certs/ibm-generative-ai-data-analytics.webp" alt="IBM Generative AI for Data Analytics certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Generative AI: Enhance your Data Analytics Career</h4><p>IBM · Coursera · Jun 2026</p><a class="wk-verify" href="https://coursera.org/verify/AFPLS4QTC9FP" target="_blank" rel="noopener noreferrer">Verify ↗</a></div></li>
           <li class="wk-cert"><a class="wk-img" href="assets/img/certs/scdl-sales-distribution-management.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Symbiosis Sales and Distribution Management certificate image"><img src="assets/img/certs/scdl-sales-distribution-management.webp" alt="Symbiosis Sales and Distribution Management certificate" loading="lazy"></a><div class="wk-cert-body"><h4>Sales &amp; Distribution Management</h4><p>Symbiosis Centre for Distance Learning · Jan 2021 · Grade A+</p></div></li>
