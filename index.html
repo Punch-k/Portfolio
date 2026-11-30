@@ -189,6 +189,20 @@
     .pulse-chg.up::before { content: '▲ '; color: var(--gold); font-size: .52rem; }
     .pulse-chg.dn::before { content: '▼ '; color: rgba(237,233,224,.55); font-size: .52rem; }
     .pulse-tile.skel { min-height: 82px; }
+    .proj-head { margin: 0 0 .55rem; padding-left: .95rem; color: var(--gold); letter-spacing: .22em; }   /* lines up with the card text */
+    .proj-tile { grid-template-areas: "val spark" "meta spark"; align-items: center; padding: .7rem .95rem; }   /* compact: no label, no arrow */
+    .proj-name { font-size: clamp(1.25rem, 1.7vw, 1.6rem); }
+    .proj-ico { grid-area: spark; width: 70px; height: 26px; overflow: visible; fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+    .proj-ico circle, .proj-ico rect { fill: rgba(201,168,76,.18); }
+    .proj-ico .thin { stroke-width: 1.1; opacity: .8; }
+    .proj-tile .pulse-meta { font-size: .66rem; color: rgba(237,233,224,.62); }
+    .proj-tile { position: relative; }
+    /* real logos as tilted app icons: straighten, grow and glow gold on hover */
+    .proj-logo { grid-area: spark; justify-self: end; width: 42px; height: 42px; border-radius: 12px; overflow: hidden; transform: rotate(-6deg);
+      box-shadow: 0 0 0 1px rgba(201,168,76,.35), 0 10px 24px rgba(0,0,0,.5); transition: transform .45s var(--ease), box-shadow .45s; }
+    .proj-tile:nth-child(even) .proj-logo { transform: rotate(5deg); }
+    .proj-logo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+    .proj-tile:hover .proj-logo, .proj-tile:focus-visible .proj-logo { transform: rotate(0) scale(1.1); box-shadow: 0 0 0 1px rgba(201,168,76,.8), 0 0 22px rgba(201,168,76,.45), 0 12px 26px rgba(0,0,0,.5); }
     .pulse-tile.skel .pulse-val { color: transparent; background: rgba(255,255,255,.06); border-radius: 4px; width: 60%; }
     /* Wire: full-bleed strip in the empty space under "Scroll to Explore" */
     section#section-intro { padding-bottom: 4.4rem; } /* room for the wire pinned to the hero's bottom edge */
@@ -588,9 +602,14 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   </div>
   <!-- SUPPLY CHAIN PULSE: live global indicators (frosted cards beside the portrait) + headline wire.
        Data: data/pulse.json, refreshed every 6h by .github/workflows/pulse.yml (scripts/fetch_pulse.py). -->
-  <aside class="hero-pulse" id="pulse" aria-label="Supply chain indicators">
-    <div class="pulse-grid" id="pulse-grid" role="list"></div>
-    <span class="pulse-upd" id="pulse-upd">Refreshed every 6h</span>
+  <aside class="hero-pulse" id="pulse" aria-label="Projects">
+    <span class="pulse-upd proj-head">Projects</span>
+    <div class="pulse-grid" id="pulse-grid" role="list" data-static="1">
+      <a class="pulse-tile proj-tile" role="listitem" href="scopsim.html"><span class="pulse-val proj-name">SCOPSim</span><span class="proj-logo"><img src="assets/img/logos/projects/scopsim.svg" alt="" width="46" height="46" loading="lazy"></span><span class="pulse-meta">Run a supply chain network for 12 weeks</span></a>
+      <a class="pulse-tile proj-tile" role="listitem" href="https://punch-k.github.io/FinSTR-app/" target="_blank" rel="noopener noreferrer"><span class="pulse-val proj-name">FinSTR</span><span class="proj-logo"><img src="assets/img/logos/projects/finstr.png" alt="" width="46" height="46" loading="lazy"></span><span class="pulse-meta">Free S&amp;P 500 screener, maps and signals</span></a>
+      <a class="pulse-tile proj-tile" role="listitem" href="https://punch-k.github.io/treadfleet/" target="_blank" rel="noopener noreferrer"><span class="pulse-val proj-name">TreadFleet</span><span class="proj-logo"><img src="assets/img/logos/projects/treadfleet.svg" alt="" width="46" height="46" loading="lazy"></span><span class="pulse-meta">Voice-to-work-order software | SME trade business.</span></a>
+      <a class="pulse-tile proj-tile" role="listitem" href="https://thecasingstudio.com/" target="_blank" rel="noopener noreferrer"><span class="pulse-val proj-name">The Casing Studio</span><span class="proj-logo"><img src="assets/img/logos/projects/casing-studio.png" alt="" width="46" height="46" loading="lazy"></span><span class="pulse-meta">Consulting case practice with 1:1 sessions</span></a>
+    </div>
   </aside>
   <div class="pulse-wire" id="pulse-wire" aria-label="Market trends: latest supply chain headlines">
     <span class="pulse-wire-tag">Market Trends</span>
@@ -1431,8 +1450,10 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 /* Supply Chain Pulse: renders data/pulse.json (refreshed every 6h by a GitHub Action). Hides itself if the data is missing. */
 (function () {
   var sec = document.getElementById('pulse'), wire = document.getElementById('pulse-wire'); if (!sec) return;
-  var grid = document.getElementById('pulse-grid'), track = document.getElementById('pulse-track'), upd = document.getElementById('pulse-upd');
-  for (var k = 0; k < 4; k++) grid.insertAdjacentHTML('beforeend', '<div class="pulse-tile skel" role="listitem"><span class="pulse-lab">&nbsp;</span><span class="pulse-val">00.0</span></div>');
+  var grid = document.getElementById('pulse-grid'), track = document.getElementById('pulse-track'), upd = document.getElementById('pulse-upd') || document.createElement('span');
+  var isStatic = grid.hasAttribute('data-static');
+  if (isStatic) { sec.classList.add('show'); requestAnimationFrame(function () { sec.classList.add('in'); }); }
+  if (!isStatic) for (var k = 0; k < 4; k++) grid.insertAdjacentHTML('beforeend', '<div class="pulse-tile skel" role="listitem"><span class="pulse-lab">&nbsp;</span><span class="pulse-val">00.0</span></div>');
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function day(d) { return new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); }
   function month(d) { return new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' }); }
@@ -1451,8 +1472,8 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     return svg;
   }
   fetch('data/pulse.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
-    grid.innerHTML = '';
-    d.indicators.forEach(function (i) {
+    if (!isStatic) { grid.innerHTML = ''; }
+    if (!isStatic) d.indicators.forEach(function (i) {
       var t = el('a', 'pulse-tile'); t.href = i.source; t.target = '_blank'; t.rel = 'noopener noreferrer';
       t.setAttribute('role', 'listitem'); t.title = i.note;
       t.appendChild(el('span', 'pulse-lab', i.label));
@@ -1473,10 +1494,10 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     items.forEach(function (a) { track.appendChild(a); });
     items.forEach(function (a) { var c = a.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.tabIndex = -1; track.appendChild(c); }); /* 2nd copy = seamless loop */
     track.style.setProperty('--dur', Math.max(60, items.length * 7) + 's');
-    upd.textContent = 'Refreshed every 6h · IMF PortWatch, FRED';
+    if (!isStatic) upd.textContent = 'Refreshed every 6h · IMF PortWatch, FRED';
     sec.classList.add('show'); wire.classList.add('show');
     requestAnimationFrame(function () { sec.classList.add('in'); });
-  }).catch(function () { sec.hidden = true; wire.hidden = true; });
+  }).catch(function () { if (!isStatic) sec.hidden = true; wire.hidden = true; });
 })();
 
 </script>
@@ -1798,6 +1819,22 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     }
   });
   var m = /[?&]work=(exp|edu|cert)/.exec(location.search); if (m) { open(); select(tabs[{exp: 0, edu: 0, cert: 1}[m[1]]]); }   // preview hook
+})();
+</script>
+<script>
+/* Projects stack: first card aligned with the hero headline; label sits just above it. */
+(function () {
+  var sec = document.getElementById('section-intro'), hl = document.getElementById('h-hl'), ps = document.getElementById('pulse');
+  if (!sec || !hl || !ps) return;
+  function align() {   /* first project card starts on the PROCESS-PRODUCT headline line */
+    if (window.innerWidth <= 900) { ps.style.top = ''; ps.style.bottom = ''; return; }
+    var y = hl.offsetTop, n = hl.offsetParent;
+    while (n && n !== sec) { y += n.offsetTop; n = n.offsetParent; }   /* offsets ignore entrance transforms */
+    var first = ps.querySelector('.proj-tile'), lead = first ? first.offsetTop : 0;
+    ps.style.bottom = 'auto'; ps.style.top = (y - lead) + 'px';
+  }
+  align(); window.addEventListener('resize', align); window.addEventListener('load', align);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(align);
 })();
 </script>
 </body>
