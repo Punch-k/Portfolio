@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:29+00:00",
+ "updated": "2026-11-30T08:19+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,16 +156,76 @@
  ],
  "news": [
   {
-   "title": "MSC to apply peak season surcharge on European short-sea trades",
-   "link": "https://container-news.com/msc-to-apply-peak-season-surcharge-on-european-short-sea-trades/",
-   "source": "Container News",
-   "date": "2026-11-29T19:00:16+00:00"
+   "title": "DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
+   "link": "https://theloadstar.com/dhl-kn-et-al-your-warehouse-ai-runs-on-chips-washington-just-embargoed/",
+   "source": "The Loadstar",
+   "date": "2026-11-30T08:17:44+00:00"
   },
   {
-   "title": "Hengli pours billions more into Chinese shipbuilding capacity",
-   "link": "https://splash247.com/hengli-pours-billions-more-into-chinese-shipbuilding-capacity/",
+   "title": "How the containership glut will reshape Africa’s ports",
+   "link": "https://container-news.com/how-the-containership-glut-will-reshape-africas-ports/",
+   "source": "Container News",
+   "date": "2026-11-30T08:00:49+00:00"
+  },
+  {
+   "title": "US forces strike Iranian uncrewed vessel laying mines in Hormuz",
+   "link": "https://www.seatrade-maritime.com/security/us-forces-strike-iranian-uncrewed-vessel-laying-mines-in-hormuz",
+   "source": "Seatrade Maritime",
+   "date": "2026-11-30T08:00:41+00:00"
+  },
+  {
+   "title": "Rising Bills Squeeze U.S. Household Budgets Ahead of Holidays",
+   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16542542/rising-bills-squeeze-us-household-budgets-ahead-of-holidays",
+   "source": "SupplyChainBrain",
+   "date": "2026-11-30T08:00:00+00:00"
+  },
+  {
+   "title": "NYK clears final hurdles for NS United takeover",
+   "link": "https://splash247.com/nyk-clears-final-hurdles-for-ns-united-takeover/",
    "source": "Splash247",
-   "date": "2026-11-29T19:00:00+00:00"
+   "date": "2026-11-30T07:58:10+00:00"
+  },
+  {
+   "title": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull",
+   "link": "https://gcaptain.com/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull/",
+   "source": "gCaptain",
+   "date": "2026-11-30T03:10:50+00:00"
+  },
+  {
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+   "source": "FreightWaves",
+   "date": "2026-11-29T12:00:00+00:00"
+  },
+  {
+   "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
+   "link": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
+   "source": "Supply Chain Dive",
+   "date": "2026-11-25T18:41:00+00:00"
+  },
+  {
+   "title": "Survey: Warehouses Look to Give AI More Autonomy in Coming Years",
+   "link": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16542522/survey-warehouses-look-to-give-ai-more-autonomy-in-coming-years",
+   "source": "SupplyChainBrain",
+   "date": "2026-11-30T08:00:00+00:00"
+  },
+  {
+   "title": "Historic Liemba hit by tanker on Lake Tanganyika",
+   "link": "https://splash247.com/historic-liemba-hit-by-tanker-on-lake-tanganyika/",
+   "source": "Splash247",
+   "date": "2026-11-30T07:22:03+00:00"
+  },
+  {
+   "title": "Guangzhou Port and APM Terminals launch Nansha joint venture",
+   "link": "https://www.seatrade-maritime.com/ports-logistics/guangzhou-port-and-apm-terminals-launch-nansha-joint-venture",
+   "source": "Seatrade Maritime",
+   "date": "2026-11-30T07:02:55+00:00"
+  },
+  {
+   "title": "Port of Barcelona launches tender for shore power network",
+   "link": "https://container-news.com/port-of-barcelona-launches-tender-for-shore-power-network/",
+   "source": "Container News",
+   "date": "2026-11-30T07:00:19+00:00"
   },
   {
    "title": "News in Brief Podcast | Week 47 | Pre-CNY contracting and DAWB woes",
@@ -180,70 +240,10 @@
    "date": "2026-11-29T15:08:11+00:00"
   },
   {
-   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-   "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
-   "source": "FreightWaves",
-   "date": "2026-11-29T12:00:00+00:00"
-  },
-  {
-   "title": "US forces disable bulker day after it turned back from blockade",
-   "link": "https://www.seatrade-maritime.com/security/us-forces-disable-bulker-day-after-it-turned-back-from-blockade",
-   "source": "Seatrade Maritime",
-   "date": "2026-11-28T06:31:07+00:00"
-  },
-  {
-   "title": "Why 97 NY Towns Halted Data Centers on Top of State Pause",
-   "link": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16543008/why-97-ny-towns-halted-data-centers-on-top-of-state-pause",
-   "source": "SupplyChainBrain",
-   "date": "2026-11-27T14:13:00+00:00"
-  },
-  {
-   "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
-   "link": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
-   "source": "Supply Chain Dive",
-   "date": "2026-11-25T18:41:00+00:00"
-  },
-  {
-   "title": "Nirint Shipping launches direct Sagunto–Mariel service",
-   "link": "https://container-news.com/nirint-shipping-launches-direct-sagunto-mariel-service/",
-   "source": "Container News",
-   "date": "2026-11-29T17:00:50+00:00"
-  },
-  {
-   "title": "Greece Faces ‘Most Difficult’ Migrant Influx As 1,700 Rescued Or Arrive Near Crete",
-   "link": "https://gcaptain.com/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete/",
-   "source": "gCaptain",
-   "date": "2026-11-29T14:36:57+00:00"
-  },
-  {
-   "title": "Container fleet correction set for 2028",
-   "link": "https://www.seatrade-maritime.com/containers/container-fleet-correction-set-for-2028",
-   "source": "Seatrade Maritime",
-   "date": "2026-11-27T23:45:34+00:00"
-  },
-  {
    "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
    "link": "https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares",
    "source": "FreightWaves",
    "date": "2026-11-27T20:38:15+00:00"
-  },
-  {
-   "title": "Precious Shipping lines up five-ship buying spree",
-   "link": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
-   "source": "Splash247",
-   "date": "2026-11-27T17:50:09+00:00"
-  },
-  {
-   "title": "Container spot rates set to rise as carriers launch peak season surcharges",
-   "link": "https://theloadstar.com/container-spot-rates-set-to-rise-as-carriers-launch-peak-season-surcharges/",
-   "source": "The Loadstar",
-   "date": "2026-11-27T13:33:53+00:00"
-  },
-  {
-   "title": "EU Decision on Biocide Anti-Foulings Prompts Objection from Manufacturer",
-   "link": "https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16543062/eu-decision-on-biocide-antifoulings-prompts-objection-from-manufacturer",
-   "source": "SupplyChainBrain",
-   "date": "2026-11-25T18:11:54+00:00"
   },
   {
    "title": "US readies tariffs over manufacturing capacity, production concerns",
@@ -252,34 +252,34 @@
    "date": "2026-11-25T16:34:26+00:00"
   },
   {
-   "title": "Maersk keeps Mexico inland fuel surcharge unchanged",
-   "link": "https://container-news.com/maersk-keeps-mexico-inland-fuel-surcharge-unchanged/",
-   "source": "Container News",
-   "date": "2026-11-29T15:30:36+00:00"
-  },
-  {
-   "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-   "link": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
-   "source": "gCaptain",
-   "date": "2026-11-29T01:16:14+00:00"
-  },
-  {
-   "title": "Weekly US rail freight climbs 4.7% as intermodal surges 8.3%",
-   "link": "https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-4-7-as-intermodal-surges-8-3",
-   "source": "FreightWaves",
-   "date": "2026-11-27T14:45:31+00:00"
-  },
-  {
-   "title": "Marine Alliance snaps up German marine insurance broker Marincon",
-   "link": "https://splash247.com/marine-alliance-snaps-up-german-marine-insurance-broker-marincon/",
+   "title": "Germany warns Kyiv against further ship strikes in the Baltic",
+   "link": "https://splash247.com/germany-warns-kyiv-against-further-ship-strikes-in-the-baltic/",
    "source": "Splash247",
-   "date": "2026-11-27T13:42:53+00:00"
+   "date": "2026-11-30T07:15:27+00:00"
   },
   {
-   "title": "Hyundai Glovis eyes more third-party airfreight with new Incheon hub",
-   "link": "https://theloadstar.com/hyundai-glovis-eyes-more-third-party-airfreight-with-new-incheon-hub/",
-   "source": "The Loadstar",
-   "date": "2026-11-27T13:16:07+00:00"
+   "title": "Supply Chain Transformation Is, First and Foremost, a Leadership Challenge",
+   "link": "https://www.supplychainbrain.com/blogs/think-tank/article/16543074/supply-chain-transformation-is-first-and-foremost-a-leadership-challenge",
+   "source": "SupplyChainBrain",
+   "date": "2026-11-30T07:02:00+00:00"
+  },
+  {
+   "title": "Readers Speak: Port congestion is masking container shipping’s overcapacity",
+   "link": "https://container-news.com/readers-speak-port-congestion-is-masking-container-shippings-overcapacity/",
+   "source": "Container News",
+   "date": "2026-11-30T06:00:32+00:00"
+  },
+  {
+   "title": "Panama Canal to auction 66 transit slots for early 2027",
+   "link": "https://www.seatrade-maritime.com/maritime-transportation/panama-canal-to-auction-66-transit-slots-for-early-2027",
+   "source": "Seatrade Maritime",
+   "date": "2026-11-30T02:04:15+00:00"
+  },
+  {
+   "title": "Greece Faces ‘Most Difficult’ Migrant Influx As 1,700 Rescued Or Arrive Near Crete",
+   "link": "https://gcaptain.com/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete/",
+   "source": "gCaptain",
+   "date": "2026-11-29T14:36:57+00:00"
   }
  ]
 }
