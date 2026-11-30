@@ -1,0 +1,33 @@
+name: SEO (sitemap, checks, IndexNow)
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['sitemap.xml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild sitemap, check every page, notify IndexNow
+        run: python scripts/seo.py
+      - name: Commit the updated sitemap
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain sitemap.xml)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sitemap.xml
+            git commit -m "Update sitemap.xml [skip ci]"
+            git push
+          fi
