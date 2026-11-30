@@ -58,6 +58,60 @@
   }
 }
   </script>
+<style>
+/* Decision deck: art cards that preview each model */
+.sim-deck { margin: 0 0 3.5rem; }
+.deck-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.4rem; }
+.deck-card { position: relative; display: flex; flex-direction: column; gap: .55rem; padding: 1.4rem 1.4rem 1.3rem; border: 1px solid var(--line); border-radius: 14px;
+  background: radial-gradient(120% 90% at 0% 0%, rgba(201,168,76,.10), transparent 60%), rgba(255,255,255,.02); color: var(--fg); text-decoration: none;
+  transition: transform .35s var(--ease), border-color .35s, box-shadow .35s; overflow: hidden; }
+.deck-card:hover, .deck-card:focus-visible { transform: translateY(-4px); border-color: rgba(201,168,76,.55); box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+.deck-flag { grid-column: 1 / -1; background: radial-gradient(80% 120% at 100% 0%, rgba(201,168,76,.16), transparent 60%), rgba(255,255,255,.025); }
+.deck-art { width: 100%; height: auto; margin-bottom: .4rem; overflow: visible; }
+.deck-tag { font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+.deck-card h3 { font-family: 'EB Garamond', serif; font-weight: 500; font-size: clamp(1.2rem, 1.6vw, 1.45rem); line-height: 1.25; margin: 0; }
+.deck-flag h3 { font-size: clamp(1.35rem, 2vw, 1.8rem); }
+.deck-meta { font-size: .72rem; color: rgba(237,233,224,.55); }
+.deck-go { margin-top: auto; padding-top: .5rem; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+.da-axis { stroke: rgba(237,233,224,.25); fill: none; stroke-width: 1; }
+.da-lbl { fill: rgba(237,233,224,.5); font: 9px 'DM Sans', sans-serif; letter-spacing: .06em; }
+.da-hold { stroke: #4a90e2; stroke-width: 1.6; fill: none; stroke-dasharray: 4 4; opacity: .8; }
+.da-ord { stroke: #e05a00; stroke-width: 1.6; fill: none; stroke-dasharray: 4 4; opacity: .8; }
+.da-total { stroke: var(--gold); stroke-width: 3; fill: none; stroke-dasharray: 320; stroke-dashoffset: 320; animation: daDraw 2.4s var(--ease) .3s forwards; }
+.da-min { fill: var(--gold); opacity: 0; animation: daFade .4s 2.2s forwards; }
+.da-ring { fill: none; stroke: var(--gold); stroke-width: 1.5; opacity: 0; animation: daRing 2s 2.4s infinite; transform-box: fill-box; transform-origin: center; }
+.da-flow circle { fill: var(--gold); animation: daFlow 4s linear infinite; opacity: 0; }
+.da-flow circle:nth-child(2) { animation-delay: .8s; } .da-flow circle:nth-child(3) { animation-delay: 1.6s; }
+.da-flow circle:nth-child(4) { animation-delay: 2.4s; } .da-flow circle:nth-child(5) { animation-delay: 3.2s; }
+.da-srv { fill: rgba(201,168,76,.12); stroke: rgba(201,168,76,.6); animation: daBusy 2.4s ease-in-out infinite; }
+.da-srv.s2 { animation-delay: .8s; } .da-srv.s3 { animation-delay: 1.6s; }
+.da-bar { fill: rgba(201,168,76,.35); transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: daGrow 1.4s var(--ease) forwards; }
+.da-bar.b2 { fill: var(--gold); animation-delay: .25s; } .da-bar.b3 { fill: rgba(201,168,76,.55); animation-delay: .5s; }
+.da-price { stroke: #ede9e0; stroke-width: 1.4; stroke-dasharray: 3 3; }
+.da-link { stroke: rgba(237,233,224,.18); stroke-width: 1.5; fill: none; }
+.da-ship { stroke: var(--gold); stroke-width: 2.5; fill: none; stroke-dasharray: 10 260; animation: daShip 3.6s linear infinite; }
+.da-ship.sh2 { animation-delay: 1.4s; animation-duration: 3s; }
+.da-node { fill: #111214; stroke: var(--gold); stroke-width: 1.6; }
+.da-node.hub { fill: rgba(201,168,76,.25); animation: daBusy 2.4s ease-in-out infinite; }
+@keyframes daDraw { to { stroke-dashoffset: 0; } }
+@keyframes daFade { to { opacity: 1; } }
+@keyframes daRing { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(3.2); } }
+@keyframes daFlow { 0% { transform: translateX(0); opacity: 0; } 10% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(165px); opacity: 0; } }
+@keyframes daBusy { 0%, 100% { fill-opacity: .35; } 50% { fill-opacity: 1; } }
+@keyframes daGrow { to { transform: scaleX(1); } }
+@keyframes daShip { to { stroke-dashoffset: -270; } }
+@media (prefers-reduced-motion: reduce) { .deck-art * { animation: none !important; stroke-dashoffset: 0 !important; transform: none !important; opacity: 1 !important; } }
+@media (max-width: 900px) { .deck-grid { grid-template-columns: 1fr; } .deck-flag { grid-column: auto; } }
+/* The answer strip: the case-page "bottom line" for each lab, written from the live result */
+.sim-answer { border-left: 3px solid var(--gold); background: rgba(201,168,76,.06); border-radius: 0 10px 10px 0; padding: 1.1rem 1.4rem; margin: 0 0 1.6rem; }
+.sa-k { font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+.sa-v { font-family: 'EB Garamond', serif; font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.4; margin: .35rem 0 .6rem; color: var(--fg); }
+.sa-v b { color: var(--gold); font-weight: 600; }
+.sa-ins { font-size: .82rem; line-height: 1.6; color: rgba(237,233,224,.7); margin: 0; }
+.sa-ins span { font-size: .6rem; letter-spacing: .18em; text-transform: uppercase; color: rgba(237,233,224,.5); margin-right: .4rem; }
+.sim-answer.live .sa-v { animation: saPulse .6s var(--ease); }
+@keyframes saPulse { 0% { opacity: .35; } 100% { opacity: 1; } }
+</style>
 </head>
 <body>
 
@@ -101,24 +155,68 @@
 <div class="sim-page-hero">
     <div class="sim-page-breadcrumbs"><a href="index.html">Portfolio</a> / Simulators</div>
     <h1>Interactive <em>Operations Models.</em></h1>
-    <p>Three self-contained models built from real operations problems — run them with your own inputs. Looking for the full 12-week supply chain network game? <a href="scopsim.html" style="color:var(--gold);">Open SCOPSim ↗</a> (best on a laptop/desktop screen).</p>
+    <p>Three real-world decisions, built as live models. Change any number and watch the answer move. Pick one below, or play the full 12-week network game.</p>
 </div>
 
 <!-- ── V. SIMULATORS ─────────────────────────────────── -->
 <section id="gtm-simulators" aria-labelledby="sim-heading">
   <div class="sim-wrap">
     <div class="exp-layout">
-      <div class="exp-header" data-a="up">
-        <div>
-          <p class="sec-num">III. Operations Simulators</p>
-          <h2 id="sim-heading">Data in Action.<br><em>Interactive Models</em></h2>
-        </div>
-        <p>Strategic growth relies on mastering the trade-offs between operational efficiency and financial performance.<br>
-           <br>Three interactive models built from real-world operations problems, stacked below one after another.
-           <em>Inventory Lab</em> uses EOQ and safety stock logic applied at Ward Tires.
-           <em>Queue &amp; Staffing Lab</em> models the staffing trade-off from Six Flags — finding the right number
-           of servers without over-spending on idle capacity.
-           <em>Financial &amp; DCF Lab</em> builds a discounted cash flow valuation for a mid-market acquisition target.</p>
+      <div class="sim-deck" data-a="up">
+      <p class="sec-num">Pick a decision</p>
+      <div class="deck-grid">
+        <a class="deck-card" href="#tab-panel-inv" onclick="switchSimTab('inv');return false;">
+          <svg class="deck-art" viewBox="0 0 240 120" aria-hidden="true">
+            <path class="da-axis" d="M14 8 V108 H232"/>
+            <path class="da-hold" d="M18 104 L228 22"/>
+            <path class="da-ord" d="M30 10 Q60 82 228 100"/>
+            <path class="da-total" d="M24 18 Q70 132 118 70 T228 30"/>
+            <circle class="da-min" cx="84.5" cy="92" r="5"/><circle class="da-ring" cx="84.5" cy="92" r="5"/>
+            <text x="96" y="112" class="da-lbl">best order size</text>
+          </svg>
+          <span class="deck-tag">Scenario · Ward Tires, Calgary DC</span>
+          <h3>How much do we order, and how much buffer do we keep?</h3>
+          <span class="deck-meta">EOQ · safety stock · cost curve</span>
+          <span class="deck-go">Open the Inventory Lab ↓</span>
+        </a>
+        <a class="deck-card" href="#tab-panel-queue" onclick="switchSimTab('queue');return false;">
+          <svg class="deck-art" viewBox="0 0 240 120" aria-hidden="true">
+            <path class="da-axis" d="M10 60 H168"/>
+            <g class="da-flow"><circle r="5" cy="60"/><circle r="5" cy="60"/><circle r="5" cy="60"/><circle r="5" cy="60"/><circle r="5" cy="60"/></g>
+            <rect class="da-srv" x="178" y="20" width="44" height="20" rx="3"/><rect class="da-srv s2" x="178" y="50" width="44" height="20" rx="3"/><rect class="da-srv s3" x="178" y="80" width="44" height="20" rx="3"/>
+            <text x="10" y="92" class="da-lbl">guests arrive</text><text x="178" y="114" class="da-lbl">3 operators</text>
+          </svg>
+          <span class="deck-tag">Scenario · Six Flags Great Lakes, peak Saturday</span>
+          <h3>Add a fourth operator, or let the line grow?</h3>
+          <span class="deck-meta">Queueing · utilisation · staffing cost</span>
+          <span class="deck-go">Open the Queue Lab ↓</span>
+        </a>
+        <a class="deck-card" href="#tab-panel-dcf" onclick="switchSimTab('dcf');return false;">
+          <svg class="deck-art" viewBox="0 0 240 120" aria-hidden="true">
+            <text x="8" y="31" class="da-lbl">Bear</text><text x="8" y="63" class="da-lbl">Base</text><text x="8" y="95" class="da-lbl">Bull</text>
+            <rect class="da-bar b1" x="40" y="20" width="96" height="16" rx="2"/>
+            <rect class="da-bar b2" x="40" y="52" width="140" height="16" rx="2"/>
+            <rect class="da-bar b3" x="40" y="84" width="182" height="16" rx="2"/>
+            <path class="da-price" d="M160 10 V110"/><text x="164" y="114" class="da-lbl">asking price</text>
+          </svg>
+          <span class="deck-tag">Scenario · TechSmith acquisition, consulting engagement</span>
+          <h3>Does the growth story support the price?</h3>
+          <span class="deck-meta">DCF · NPV · IRR · valuation range</span>
+          <span class="deck-go">Open the Valuation Lab ↓</span>
+        </a>
+        <a class="deck-card deck-flag" href="scopsim.html">
+          <svg class="deck-art" viewBox="0 0 480 120" aria-hidden="true">
+            <path class="da-link" d="M40 60 L150 28 L270 70 L390 34 L450 86 M150 28 L170 96 L270 70 M390 34 L330 100 L270 70"/>
+            <path class="da-ship" d="M40 60 L150 28 L270 70 L390 34 L450 86"/>
+            <path class="da-ship sh2" d="M150 28 L170 96 L270 70 L330 100"/>
+            <circle class="da-node" cx="40" cy="60" r="7"/><circle class="da-node" cx="150" cy="28" r="7"/><circle class="da-node hub" cx="270" cy="70" r="10"/>
+            <circle class="da-node" cx="390" cy="34" r="7"/><circle class="da-node" cx="450" cy="86" r="7"/><circle class="da-node" cx="170" cy="96" r="6"/><circle class="da-node" cx="330" cy="100" r="6"/>
+          </svg>
+          <span class="deck-tag">Flagship · 12-week network game</span>
+          <h3>Run a whole supply chain for 12 weeks. Every decision has a cost.</h3>
+          <span class="deck-meta">Network · inventory · capacity · service level · best on a laptop</span>
+          <span class="deck-go">Play SCOPSim ↗</span>
+        </a>
       </div>
     </div>
 
@@ -147,6 +245,7 @@
         <p>Find the order quantity that minimises total inventory cost, and the safety stock needed to hit a target service level.</p>
       </div>
 
+      <div class="sim-answer" id="ans-inv"><span class="sa-k">The answer</span><p class="sa-v" id="ans-inv-v">Running the model…</p><p class="sa-ins"><span>What it shows</span> The total-cost curve is flat around its minimum, so the order size can be rounded to a convenient pallet or truck quantity at almost no cost. Safety stock, not order size, is what protects the fill rate.</p></div>
       <div class="sim-scenario-card">
         <div class="ssc-eyebrow">Hypothetical Scenario</div>
         <div class="ssc-body">
@@ -156,7 +255,7 @@
           costs ~$150 in admin and receiving labour. At what order quantity do you minimise total inventory cost — and how much
           safety stock do you need to maintain a 95% fill rate through demand spikes?
         </div>
-        <div class="ssc-defaults">Default inputs are pre-loaded from this scenario. Run the model to see the EOQ and cost curve.</div>
+        <div class="ssc-defaults">Default inputs come from this scenario. Change any number and the answer updates.</div>
       </div>
 
       <div class="sim-guide">
@@ -356,15 +455,16 @@
         <h3>Servers vs. Wait Time</h3>
         <p>Simulate customer queueing to find the staffing level that balances wait time against the cost of idle labour.</p>
       </div>
+      <div class="sim-answer" id="ans-queue"><span class="sa-k">The answer</span><p class="sa-v" id="ans-queue-v">Running the model…</p><p class="sa-ins"><span>What it shows</span> Waiting time does not grow in a straight line: it climbs steeply as operators get close to fully busy. That is why one extra operator at peak buys far more calm than the same hour on a quiet morning.</p></div>
       <div class="sim-scenario-card">
         <div class="ssc-eyebrow">Hypothetical Scenario</div>
         <div class="ssc-body">
           <strong>Six Flags Great Lakes — Peak Saturday Operations.</strong> It's a summer Saturday and the park's flagship
           coaster is running at full capacity. On average, a new guest joins the queue every 2.5 minutes. Each boarding cycle
           takes about 5 minutes per customer. Management has deployed 3 ride operators to handle loading, safety checks, and
-          dispatch. By 11am the queue is visibly growing. Do you add a 4th operator, or is the system still within tolerance?
+          dispatch. By 11am the line looks long and the instinct is to add a 4th operator. Do you add a 4th operator, or is the system still within tolerance?
         </div>
-        <div class="ssc-defaults">Default inputs are pre-loaded from this scenario. Run the simulation to see real-time queue dynamics.</div>
+        <div class="ssc-defaults">Default inputs come from this scenario. Change any number and the answer updates.</div>
       </div>
 
       <div class="sim-guide">
@@ -470,6 +570,7 @@
         <h3>Acquisition Valuation</h3>
         <p>Build a discounted cash flow model — NPV, IRR, and a WACC/terminal-growth valuation range — for a mid-market acquisition target.</p>
       </div>
+      <div class="sim-answer" id="ans-dcf"><span class="sa-k">The answer</span><p class="sa-v" id="ans-dcf-v">Running the model…</p><p class="sa-ins"><span>What it shows</span> Most of the value sits in the terminal value, so small changes to the discount rate or exit multiple move the valuation more than next year's growth does. Read the range, not the single number.</p></div>
       <div class="sim-scenario-card">
         <div class="ssc-eyebrow">Hypothetical Scenario</div>
         <div class="ssc-body">
@@ -478,7 +579,7 @@
           with strong early-stage growth (~18% per year). EBITDA margins are at 22%. The acquirer's WACC is 10%, and comparable
           SaaS transactions are clearing at 8× EBITDA. Does the current growth trajectory support the acquisition price?
         </div>
-        <div class="ssc-defaults">Default inputs are pre-loaded from this scenario. Run the model to see NPV, IRR and the valuation football field.</div>
+        <div class="ssc-defaults">Default inputs come from this scenario. Change any number and the answer updates.</div>
       </div>
 
       <div class="sim-guide">
@@ -589,6 +690,50 @@
 <!-- ── SCRIPTS ────────────────────────────────────────── -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="assets/js/script.js"></script>
+<script src="assets/js/script.js?v=2"></script>
+<script>
+/* Labs run themselves with their scenario defaults, write a plain-English answer, and re-run as inputs change. */
+(function () {
+  var $ = function (id) { var e = document.getElementById(id); return e ? e.textContent.trim() : '--'; };
+  var val = function (id) { var e = document.getElementById(id); return e ? e.value : ''; };
+  function setAns(k, html) { var box = document.getElementById('ans-' + k), v = document.getElementById('ans-' + k + '-v');
+    if (!v || !html) return; v.innerHTML = html; box.classList.remove('live'); void box.offsetWidth; box.classList.add('live'); }
+  var writers = {
+    inv: function () { if ($('out-eoq') === '--') return '';
+      return 'Order <b>' + $('out-eoq') + '</b> units at a time, keep <b>' + $('out-ss') + '</b> as safety stock and reorder at <b>' + $('out-rop') +
+             '</b>. Total inventory cost: <b>' + $('out-tc') + '</b> a year.'; },
+    queue: function () { if ($('q-out-wait') === '--') return '';
+      var m = function (t) { return /h$/.test(t) ? t : t + ' min'; };
+      return 'With <b>' + val('q-servers') + '</b> operators, guests wait <b>' + m($('q-out-wait')) + '</b> on average (longest <b>' + m($('q-out-maxwait')) +
+             '</b>) and operators are busy <b>' + $('q-out-util') + '</b> of the time.'; },
+    dcf: function () { if ($('d-out-base') === '--') return '';
+      return 'Base-case value <b>' + $('d-out-base') + '</b>, with a range of <b>' + $('d-out-bear') + '</b> to <b>' + $('d-out-bull') +
+             '</b>. IRR <b>' + $('d-out-irr') + '</b>.'; }
+  };
+  var watch = { inv: 'sim-results', queue: 'q-results', dcf: 'd-results' };
+  Object.keys(watch).forEach(function (k) {
+    var el = document.getElementById(watch[k]) || document.getElementById('tab-panel-' + k);
+    if (!el) return;
+    new MutationObserver(function () { setAns(k, writers[k]()); }).observe(el, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['style'] });
+  });
+  function dcfValid() {
+    var inputs = document.querySelectorAll('#tab-panel-dcf input'), w = null, g = null;
+    inputs.forEach(function (i) { if (/wacc/i.test(i.id)) w = parseFloat(i.value); if (/tgr|terminal/i.test(i.id)) g = parseFloat(i.value); });
+    return w === null || g === null || w > g;
+  }
+  var runners = { inv: function () { window.runSimulator && window.runSimulator(); }, queue: function () { window.runQueueSim && window.runQueueSim(); },
+                  dcf: function () { if (window.Chart && window.runDCF && dcfValid()) window.runDCF(); } };
+  Object.keys(runners).forEach(function (k) {
+    var t; var panel = document.getElementById('tab-panel-' + k); if (!panel) return;
+    panel.addEventListener('input', function (e) { if (e.target.tagName !== 'INPUT') return; clearTimeout(t); t = setTimeout(runners[k], 650); });
+  });
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      runners.inv(); runners.queue();
+      var tries = 0, iv = setInterval(function () { if (window.Chart || ++tries > 40) { clearInterval(iv); runners.dcf(); } }, 250);
+    }, 400);
+  });
+})();
+</script>
 </body>
 </html>
