@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:00+00:00",
+ "updated": "2026-12-02T02:24+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -7,10 +7,10 @@
    "unit": "ships / day",
    "note": "Ships through Suez per day (7-day average), Asia-Europe trade route",
    "freq": "daily",
-   "value": 46.0,
+   "value": 42.0,
    "dec": 0,
-   "date": "2026-11-22",
-   "yoy_pct": 13.9,
+   "date": "2026-11-29",
+   "yoy_pct": -2.6,
    "spark": [
     35.7,
     37.1,
@@ -35,7 +35,7 @@
     41.0,
     40.4,
     43.1,
-    45.4
+    44.6
    ],
    "source": "https://portwatch.imf.org/pages/cb5856222a5b4105adc6ee7e880a1730"
   },
@@ -45,10 +45,10 @@
    "unit": "ships / day",
    "note": "Ships through Panama per day (7-day average), Asia-Americas trade route",
    "freq": "daily",
-   "value": 28.0,
+   "value": 27.0,
    "dec": 0,
-   "date": "2026-11-22",
-   "yoy_pct": -6.7,
+   "date": "2026-11-29",
+   "yoy_pct": -20.6,
    "spark": [
     31.4,
     29.7,
@@ -73,7 +73,7 @@
     29.0,
     28.1,
     27.3,
-    27.7
+    27.5
    ],
    "source": "https://portwatch.imf.org/pages/cb5856222a5b4105adc6ee7e880a1730"
   },
@@ -121,12 +121,11 @@
    "unit": "IMF index",
    "note": "IMF index of all primary commodity prices (2016 = 100)",
    "freq": "monthly",
-   "value": 222.4,
+   "value": 224.9,
    "dec": 1,
-   "date": "2026-09-01",
-   "yoy_pct": 32.8,
+   "date": "2026-10-01",
+   "yoy_pct": 34.0,
    "spark": [
-    166.52,
     166.22,
     166.7,
     172.88,
@@ -146,140 +145,141 @@
     218.77,
     214.29,
     214.47,
-    194.64,
-    193.91,
-    205.59,
-    222.43
+    194.63,
+    193.62,
+    205.53,
+    223.14,
+    224.91
    ],
    "source": "https://fred.stlouisfed.org/series/PALLFNFINDEXM"
   }
  ],
  "news": [
   {
-   "title": "Gemadept targets late 2027 start for Gemalink Phase 2",
-   "link": "https://container-news.com/gemadept-targets-late-2027-start-for-gemalink-phase-2/",
+   "title": "CEVA Logistics handles over 120 million garments annually at automated Toledo hub",
+   "link": "https://container-news.com/ceva-logistics-handles-over-120-million-garments-annually-at-automated-toledo-hub/",
    "source": "Container News",
-   "date": "2026-12-01T00:30:34+00:00"
+   "date": "2026-12-02T01:15:23+00:00"
   },
   {
-   "title": "EXCLUSIVE: CH Robinson Global Forwarding – top executive jumps ship",
-   "link": "https://theloadstar.com/exclusive-ch-robinson-global-forwarding-top-executive-jumps-ship/",
-   "source": "The Loadstar",
-   "date": "2026-12-01T00:00:27+00:00"
-  },
-  {
-   "title": "Cutting the cardboard: VC-backed Paccurate seeks packaging efficiency",
-   "link": "https://www.freightwaves.com/news/cutting-the-cardboard-vc-backed-paccurate-seeks-packaging-efficiency",
-   "source": "FreightWaves",
-   "date": "2026-11-30T21:48:56+00:00"
-  },
-  {
-   "title": "Historic Great Lakes Freighter ‘Michipicoten’ Under Tow to Scrapyard After 2024 Hull Failure",
-   "link": "https://gcaptain.com/historic-great-lakes-freighter-michipicoten-under-tow-to-scrapyard-after-2024-hull-failure/",
+   "title": "U.S. Center for Maritime Innovation Launches New Projects on Maritime Nuclear Readiness and Port Efficiency",
+   "link": "https://gcaptain.com/u-s-center-for-maritime-innovation-launches-new-projects-on-maritime-nuclear-readiness-and-port-efficiency/",
    "source": "gCaptain",
-   "date": "2026-11-30T21:29:16+00:00"
+   "date": "2026-12-01T23:40:28+00:00"
   },
   {
-   "title": "Geneva Dry: Star Bulk’s Milena Pappas on dry bulk’s saving grace",
-   "link": "https://splash247.com/geneva-dry-star-bulks-milena-pappas-on-dry-bulks-saving-grace/",
-   "source": "Splash247",
-   "date": "2026-11-30T21:00:00+00:00"
-  },
-  {
-   "title": "Capsized Tanker Gets Towed to Spanish Port",
-   "link": "https://www.supplychainbrain.com/logistics/ocean-transportation/article/16579324/capsized-tanker-gets-towed-to-spanish-port",
-   "source": "SupplyChainBrain",
-   "date": "2026-11-30T18:17:00+00:00"
-  },
-  {
-   "title": "Four vessels hit in Hormuz as Houthis threaten Saudi ports",
-   "link": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports",
+   "title": "Nordic American Tankers eyes record year as earnings surge",
+   "link": "https://www.seatrade-maritime.com/tankers/nordic-american-tankers-eyes-record-year-as-earnings-surge",
    "source": "Seatrade Maritime",
-   "date": "2026-11-30T16:47:11+00:00"
+   "date": "2026-12-01T23:08:38+00:00"
   },
   {
-   "title": "BJ’s launches first wave of SKU reset",
-   "link": "https://www.supplychaindive.com/news/bjs-launches-first-wave-of-sku-reset/875522/",
-   "source": "Supply Chain Dive",
-   "date": "2026-11-30T15:39:00+00:00"
-  },
-  {
-   "title": "Suria Capital reports lower Q3 revenue as Sabah Ports’ bulk and general cargo volumes rise",
-   "link": "https://container-news.com/suria-capital-reports-lower-q3-revenue-as-sabah-ports-bulk-and-general-cargo-volumes-rise/",
-   "source": "Container News",
-   "date": "2026-11-30T22:35:30+00:00"
-  },
-  {
-   "title": "Autonomous Trucks: Why Driverless Tech Isn’t Ubiquitous (Yet)",
-   "link": "https://www.freightwaves.com/news/autonomous-trucks-why-driverless-tech-isnt-ubiquitous-yet",
+   "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
+   "link": "https://www.freightwaves.com/news/bonds-to-buy-rxo-ready-to-roll-at-c-h-robinson-ratings-agencies-check-in",
    "source": "FreightWaves",
-   "date": "2026-11-30T19:29:02+00:00"
+   "date": "2026-12-01T21:45:46+00:00"
   },
   {
-   "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
-   "link": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/",
-   "source": "gCaptain",
-   "date": "2026-11-30T19:23:09+00:00"
-  },
-  {
-   "title": "Trump Admin Rolls Out New Proposed Tariffs Against 14 Trade Partners",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16579317/trump-admin-rolls-out-new-proposed-tariffs-against-14-trade-partners",
+   "title": "Ford to End Vehicle Production in Germany",
+   "link": "https://www.supplychainbrain.com/industries/automotive/article/16579520/ford-to-end-vehicle-production-in-germany",
    "source": "SupplyChainBrain",
-   "date": "2026-11-30T17:50:38+00:00"
+   "date": "2026-12-01T18:44:00+00:00"
   },
   {
-   "title": "How Lego is leveraging automation with its latest Portugal factory",
-   "link": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
-   "source": "Supply Chain Dive",
-   "date": "2026-11-30T15:04:00+00:00"
-  },
-  {
-   "title": "Shipping's next chapter: Can the maritime industry help regenerate the ocean, not just protect it?",
-   "link": "https://www.seatrade-maritime.com/sustainability/shipping-industry-could-help-ocean-life-recover-by-tackling-underwater-noise-pollution-at-its-source",
-   "source": "Seatrade Maritime",
-   "date": "2026-11-30T14:52:07+00:00"
-  },
-  {
-   "title": "Liner schedule reliability – Gemini leads, but MSC closes in",
-   "link": "https://theloadstar.com/schedule-reliability-figures-gemini-leads-but-msc-closes-in/",
-   "source": "The Loadstar",
-   "date": "2026-11-30T13:55:31+00:00"
-  },
-  {
-   "title": "Yang Ming sets sights on 24,000 teu club",
-   "link": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/",
+   "title": "Norwegian ammonia bunkering network takes shape with triple order",
+   "link": "https://splash247.com/norwegian-ammonia-bunkering-network-takes-shape-with-triple-order/",
    "source": "Splash247",
-   "date": "2026-11-30T12:46:49+00:00"
+   "date": "2026-12-01T17:08:57+00:00"
   },
   {
-   "title": "Haizhongzhou wins two feeder ship contracts from Suzhou Port & Shipping Group",
-   "link": "https://container-news.com/haizhongzhou-wins-two-feeder-ship-contracts-from-suzhou-port-shipping-group/",
-   "source": "Container News",
-   "date": "2026-11-30T21:00:28+00:00"
+   "title": "Walmart’s in-store Symbotic fulfillment system going live in 2027",
+   "link": "https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-01T16:26:44+00:00"
   },
   {
-   "title": "The “Boring” Freight Market: Shippers’ Dream, Carriers’ Calm",
-   "link": "https://www.freightwaves.com/news/the-boring-freight-market-shippers-dream-carriers-calm",
-   "source": "FreightWaves",
-   "date": "2026-11-30T19:27:41+00:00"
-  },
-  {
-   "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer",
-   "link": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
-   "source": "gCaptain",
-   "date": "2026-11-30T19:09:13+00:00"
-  },
-  {
-   "title": "U.S. Holiday Shoppers Face Rare Price Rises for Playthings",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16579305/us-holiday-shoppers-face-rare-price-rises-for-playthings",
-   "source": "SupplyChainBrain",
-   "date": "2026-11-30T16:39:13+00:00"
-  },
-  {
-   "title": "Mumbai airfreight rates soar as freighters divert from airport bottlenecks",
-   "link": "https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/",
+   "title": "Casper Ellerbaek: when supplier diversification creates the illusion of resilience",
+   "link": "https://theloadstar.com/casper-ellerbaek-when-supplier-diversification-creates-the-illusion-of-resilience/",
    "source": "The Loadstar",
-   "date": "2026-11-30T13:45:42+00:00"
+   "date": "2026-12-01T15:10:40+00:00"
+  },
+  {
+   "title": "Lloyd’s Register and NPL partner to advance maritime autonomy and safety",
+   "link": "https://container-news.com/lloyds-register-and-npl-partner-to-advance-maritime-autonomy-and-safety/",
+   "source": "Container News",
+   "date": "2026-12-01T23:30:21+00:00"
+  },
+  {
+   "title": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
+   "link": "https://gcaptain.com/russian-diesel-tanker-turns-away-from-u-s-after-three-week-standoff/",
+   "source": "gCaptain",
+   "date": "2026-12-01T22:07:05+00:00"
+  },
+  {
+   "title": "Orders for alternative fuelled ships hit two-year high in November",
+   "link": "https://www.seatrade-maritime.com/shipyards/orders-for-alternative-fuelled-ships-hit-two-year-high-in-november",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-01T21:59:54+00:00"
+  },
+  {
+   "title": "Augment raises $100 million to expand AI agents across freight and distribution",
+   "link": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+   "source": "FreightWaves",
+   "date": "2026-12-01T21:11:12+00:00"
+  },
+  {
+   "title": "Thanksgiving Weekend Shopping Exceeds NRF’s Expectations",
+   "link": "https://www.supplychainbrain.com/industries/retail/article/16579525/thanksgiving-weekend-shopping-exceeds-nrfs-expectations",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-01T17:36:38+00:00"
+  },
+  {
+   "title": "Pyxis buys out boss’s kamsarmax stake in $6.7m deal",
+   "link": "https://splash247.com/pyxis-buys-out-bosss-kamsarmax-stake-in-6-7m-deal/",
+   "source": "Splash247",
+   "date": "2026-12-01T16:58:25+00:00"
+  },
+  {
+   "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
+   "link": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-01T15:41:59+00:00"
+  },
+  {
+   "title": "Shifting trade flows bring airfreight opportunities for East Africa",
+   "link": "https://theloadstar.com/shifting-trade-flows-bring-airfreight-opportunities-for-east-africa/",
+   "source": "The Loadstar",
+   "date": "2026-12-01T13:32:15+00:00"
+  },
+  {
+   "title": "PSA and MOL begin operations at joint venture Ro-Ro terminal in Singapore",
+   "link": "https://container-news.com/psa-and-mol-begin-operations-at-joint-venture-ro-ro-terminal-in-singapore/",
+   "source": "Container News",
+   "date": "2026-12-01T22:00:49+00:00"
+  },
+  {
+   "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
+   "link": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/",
+   "source": "gCaptain",
+   "date": "2026-12-01T21:54:52+00:00"
+  },
+  {
+   "title": "More than a third of Port of Long Beach import containers wait 9 days or more for rail",
+   "link": "https://www.freightwaves.com/news/more-than-a-third-of-port-of-long-beach-import-containers-wait-9-days-or-more-for-rail",
+   "source": "FreightWaves",
+   "date": "2026-12-01T20:38:55+00:00"
+  },
+  {
+   "title": "IMO delays NZF decision again",
+   "link": "https://www.seatrade-maritime.com/regulations/imo-delays-nzf-decision-again",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-01T16:51:09+00:00"
+  },
+  {
+   "title": "Transocean completes landmark $5.8bn Valaris deal",
+   "link": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
+   "source": "Splash247",
+   "date": "2026-12-01T16:50:16+00:00"
   }
  ]
 }
