@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:24+00:00",
+ "updated": "2026-12-03T07:15+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -83,12 +83,11 @@
    "unit": "$ / bbl",
    "note": "Global oil benchmark, the main driver of bunker fuel and freight costs",
    "freq": "daily",
-   "value": 91.8,
+   "value": 98.28,
    "dec": 2,
-   "date": "2026-11-24",
-   "yoy_pct": 41.6,
+   "date": "2026-12-01",
+   "yoy_pct": 53.0,
    "spark": [
-    73.859,
     79.27,
     75.438,
     72.733,
@@ -111,7 +110,8 @@
     91.076,
     114.159,
     123.927,
-    95.036
+    95.662,
+    98.28
    ],
    "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
   },
@@ -156,130 +156,130 @@
  ],
  "news": [
   {
-   "title": "CEVA Logistics handles over 120 million garments annually at automated Toledo hub",
-   "link": "https://container-news.com/ceva-logistics-handles-over-120-million-garments-annually-at-automated-toledo-hub/",
+   "title": "Hapag-Lloyd replaces Mundra with Kandla on MIAX service",
+   "link": "https://container-news.com/hapag-lloyd-replaces-mundra-with-kandla-on-miax-service/",
    "source": "Container News",
-   "date": "2026-12-02T01:15:23+00:00"
+   "date": "2026-12-03T07:00:58+00:00"
   },
   {
-   "title": "U.S. Center for Maritime Innovation Launches New Projects on Maritime Nuclear Readiness and Port Efficiency",
-   "link": "https://gcaptain.com/u-s-center-for-maritime-innovation-launches-new-projects-on-maritime-nuclear-readiness-and-port-efficiency/",
-   "source": "gCaptain",
-   "date": "2026-12-01T23:40:28+00:00"
-  },
-  {
-   "title": "Nordic American Tankers eyes record year as earnings surge",
-   "link": "https://www.seatrade-maritime.com/tankers/nordic-american-tankers-eyes-record-year-as-earnings-surge",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-01T23:08:38+00:00"
-  },
-  {
-   "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
-   "link": "https://www.freightwaves.com/news/bonds-to-buy-rxo-ready-to-roll-at-c-h-robinson-ratings-agencies-check-in",
-   "source": "FreightWaves",
-   "date": "2026-12-01T21:45:46+00:00"
-  },
-  {
-   "title": "Ford to End Vehicle Production in Germany",
-   "link": "https://www.supplychainbrain.com/industries/automotive/article/16579520/ford-to-end-vehicle-production-in-germany",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-01T18:44:00+00:00"
-  },
-  {
-   "title": "Norwegian ammonia bunkering network takes shape with triple order",
-   "link": "https://splash247.com/norwegian-ammonia-bunkering-network-takes-shape-with-triple-order/",
+   "title": "Geneva Dry: Cargill’s Jan Dieleman on taking AI beyond experimentation",
+   "link": "https://splash247.com/geneva-dry-cargills-jan-dieleman-on-taking-ai-beyond-experimentation/",
    "source": "Splash247",
-   "date": "2026-12-01T17:08:57+00:00"
+   "date": "2026-12-03T04:33:49+00:00"
   },
   {
-   "title": "Walmart’s in-store Symbotic fulfillment system going live in 2027",
-   "link": "https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-01T16:26:44+00:00"
+   "title": "New at the helm of SSA Marine Mexico",
+   "link": "https://www.seatrade-maritime.com/ports-logistics/new-at-the-helm-of-ssa-marine-mexico",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-03T00:10:01+00:00"
   },
   {
-   "title": "Casper Ellerbaek: when supplier diversification creates the illusion of resilience",
-   "link": "https://theloadstar.com/casper-ellerbaek-when-supplier-diversification-creates-the-illusion-of-resilience/",
+   "title": "Freightmate puts freight forwarding on autopilot with new AI-native platform",
+   "link": "https://theloadstar.com/freightmate-puts-freight-forwarding-on-autopilot-with-new-ai-native-platform/",
    "source": "The Loadstar",
-   "date": "2026-12-01T15:10:40+00:00"
+   "date": "2026-12-03T00:01:32+00:00"
   },
   {
-   "title": "Lloyd’s Register and NPL partner to advance maritime autonomy and safety",
-   "link": "https://container-news.com/lloyds-register-and-npl-partner-to-advance-maritime-autonomy-and-safety/",
-   "source": "Container News",
-   "date": "2026-12-01T23:30:21+00:00"
-  },
-  {
-   "title": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
-   "link": "https://gcaptain.com/russian-diesel-tanker-turns-away-from-u-s-after-three-week-standoff/",
-   "source": "gCaptain",
-   "date": "2026-12-01T22:07:05+00:00"
-  },
-  {
-   "title": "Orders for alternative fuelled ships hit two-year high in November",
-   "link": "https://www.seatrade-maritime.com/shipyards/orders-for-alternative-fuelled-ships-hit-two-year-high-in-november",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-01T21:59:54+00:00"
-  },
-  {
-   "title": "Augment raises $100 million to expand AI agents across freight and distribution",
-   "link": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+   "title": "Trade volatility, strategic M&A drive record quarter for Descartes",
+   "link": "https://www.freightwaves.com/news/trade-volatility-strategic-ma-drive-record-quarter-for-descartes",
    "source": "FreightWaves",
-   "date": "2026-12-01T21:11:12+00:00"
+   "date": "2026-12-02T23:33:19+00:00"
   },
   {
-   "title": "Thanksgiving Weekend Shopping Exceeds NRF’s Expectations",
-   "link": "https://www.supplychainbrain.com/industries/retail/article/16579525/thanksgiving-weekend-shopping-exceeds-nrfs-expectations",
+   "title": "LNG Carrier Struck by Projectile in Strait of Hormuz",
+   "link": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+   "source": "gCaptain",
+   "date": "2026-12-02T21:15:21+00:00"
+  },
+  {
+   "title": "Dozens of Tankers Targeted in Cyberattacks Potentially Linked to Iran",
+   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579733/dozens-of-tankers-targeted-in-cyberattacks-potentially-linked-to-iran",
    "source": "SupplyChainBrain",
-   "date": "2026-12-01T17:36:38+00:00"
+   "date": "2026-12-02T20:38:00+00:00"
   },
   {
-   "title": "Pyxis buys out boss’s kamsarmax stake in $6.7m deal",
-   "link": "https://splash247.com/pyxis-buys-out-bosss-kamsarmax-stake-in-6-7m-deal/",
-   "source": "Splash247",
-   "date": "2026-12-01T16:58:25+00:00"
-  },
-  {
-   "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
-   "link": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+   "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
+   "link": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
    "source": "Supply Chain Dive",
-   "date": "2026-12-01T15:41:59+00:00"
+   "date": "2026-12-02T15:48:04+00:00"
   },
   {
-   "title": "Shifting trade flows bring airfreight opportunities for East Africa",
-   "link": "https://theloadstar.com/shifting-trade-flows-bring-airfreight-opportunities-for-east-africa/",
-   "source": "The Loadstar",
-   "date": "2026-12-01T13:32:15+00:00"
-  },
-  {
-   "title": "PSA and MOL begin operations at joint venture Ro-Ro terminal in Singapore",
-   "link": "https://container-news.com/psa-and-mol-begin-operations-at-joint-venture-ro-ro-terminal-in-singapore/",
+   "title": "PowerCell secures SEK 73 million contract for two hydrogen-powered cargo vessels",
+   "link": "https://container-news.com/powercell-secures-sek-73-million-contract-for-two-hydrogen-powered-cargo-vessels/",
    "source": "Container News",
-   "date": "2026-12-01T22:00:49+00:00"
+   "date": "2026-12-03T06:00:08+00:00"
   },
   {
-   "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
-   "link": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/",
-   "source": "gCaptain",
-   "date": "2026-12-01T21:54:52+00:00"
-  },
-  {
-   "title": "More than a third of Port of Long Beach import containers wait 9 days or more for rail",
-   "link": "https://www.freightwaves.com/news/more-than-a-third-of-port-of-long-beach-import-containers-wait-9-days-or-more-for-rail",
-   "source": "FreightWaves",
-   "date": "2026-12-01T20:38:55+00:00"
-  },
-  {
-   "title": "IMO delays NZF decision again",
-   "link": "https://www.seatrade-maritime.com/regulations/imo-delays-nzf-decision-again",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-01T16:51:09+00:00"
-  },
-  {
-   "title": "Transocean completes landmark $5.8bn Valaris deal",
-   "link": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/",
+   "title": "US Congress clears sweeping energy permitting reforms",
+   "link": "https://splash247.com/us-congress-clears-sweeping-energy-permitting-reforms/",
    "source": "Splash247",
-   "date": "2026-12-01T16:50:16+00:00"
+   "date": "2026-12-03T02:40:00+00:00"
+  },
+  {
+   "title": "Werner flags $9.5M insurance hit to Q4",
+   "link": "https://www.freightwaves.com/news/werner-flags-9-5m-insurance-hit-to-q4",
+   "source": "FreightWaves",
+   "date": "2026-12-02T20:28:43+00:00"
+  },
+  {
+   "title": "Nationwide Ground Stop Partly Fault of Poor FAA Oversight",
+   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579726/nationwide-ground-stop-partly-fault-of-poor-faa-oversight",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-02T19:34:00+00:00"
+  },
+  {
+   "title": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
+   "link": "https://gcaptain.com/eu-releases-stateless-shadow-fleet-tanker-following-landmark-indian-ocean-boarding/",
+   "source": "gCaptain",
+   "date": "2026-12-02T18:16:47+00:00"
+  },
+  {
+   "title": "Door remains open for shock IMO net zero vote",
+   "link": "https://www.seatrade-maritime.com/regulations/door-remains-open-for-shock-imo-net-zero-vote",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-02T17:48:40+00:00"
+  },
+  {
+   "title": "A queen without heirs: why Moscow’s jumbos are lost to the world",
+   "link": "https://theloadstar.com/a-queen-without-heirs-why-moscows-jumbos-are-lost-to-the-world/",
+   "source": "The Loadstar",
+   "date": "2026-12-02T15:30:07+00:00"
+  },
+  {
+   "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
+   "link": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-02T15:16:00+00:00"
+  },
+  {
+   "title": "PSA Singapore and Mitsui O.S.K. Lines Begin Operations at Ro-Ro terminal",
+   "link": "https://container-news.com/psa-singapore-and-mitsui-o-s-k-lines-begin-operations-at-ro-ro-terminal/",
+   "source": "Container News",
+   "date": "2026-12-03T04:30:37+00:00"
+  },
+  {
+   "title": "Halliburton picks new CEO as Jeff Miller prepares to step down",
+   "link": "https://splash247.com/halliburton-picks-new-ceo-as-jeff-miller-prepares-to-step-down/",
+   "source": "Splash247",
+   "date": "2026-12-03T02:20:00+00:00"
+  },
+  {
+   "title": "Is Rail Traffic Signaling an Economic Recovery?",
+   "link": "https://www.freightwaves.com/news/is-rail-traffic-signaling-an-economic-recovery",
+   "source": "FreightWaves",
+   "date": "2026-12-02T19:58:58+00:00"
+  },
+  {
+   "title": "IMO Identifies Nearly 600 Ships Flying False Flags as Maritime Fraud Expands",
+   "link": "https://gcaptain.com/imo-identifies-nearly-600-ships-flying-false-flags-as-maritime-fraud-expands/",
+   "source": "gCaptain",
+   "date": "2026-12-02T18:10:49+00:00"
+  },
+  {
+   "title": "EU naval forces board shadow fleet tanker in Arabian Sea",
+   "link": "https://www.seatrade-maritime.com/security/eu-naval-forces-board-shadow-fleet-tanker-in-arabian-sea",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-02T17:40:21+00:00"
   }
  ]
 }
