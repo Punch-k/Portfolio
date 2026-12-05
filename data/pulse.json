@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:49+00:00",
+ "updated": "2026-12-05T07:43+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,28 @@
  ],
  "news": [
   {
-   "title": "Great White Fleet replaces Wilmington plan with weekly Florida–Guatemala shuttle",
-   "link": "https://container-news.com/great-white-fleet-replaces-wilmington-plan-with-weekly-florida-guatemala-shuttle/",
+   "title": "Straits Orient Lines launches fortnightly Port Klang–east India service",
+   "link": "https://container-news.com/straits-orient-lines-launches-fortnightly-port-klang-east-india-service/",
    "source": "Container News",
-   "date": "2026-12-04T20:00:12+00:00"
+   "date": "2026-12-05T07:00:59+00:00"
+  },
+  {
+   "title": "Broker transparency rule out of OMB review, heads toward release",
+   "link": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release",
+   "source": "FreightWaves",
+   "date": "2026-12-05T00:30:00+00:00"
+  },
+  {
+   "title": "Nvidia delays quarterly filing; identifies ‘material weaknesses in internal control’; re-evaluates ‘certain shipments of controlled products’",
+   "link": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/",
+   "source": "The Loadstar",
+   "date": "2026-12-04T23:42:23+00:00"
+  },
+  {
+   "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
+   "link": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market/",
+   "source": "gCaptain",
+   "date": "2026-12-04T20:46:33+00:00"
   },
   {
    "title": "OECD: AI Borrowing, Iran War Put Global Economy at Growing Risk",
@@ -168,28 +186,10 @@
    "date": "2026-12-04T19:20:57+00:00"
   },
   {
-   "title": "Amazon prepares to launch drone delivery in Australia",
-   "link": "https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia",
-   "source": "FreightWaves",
-   "date": "2026-12-04T19:19:14+00:00"
-  },
-  {
-   "title": "Capsized Tanker Med Emre Enters Spanish Port",
-   "link": "https://gcaptain.com/capsized-tanker-med-emre-enters-spanish-port/",
-   "source": "gCaptain",
-   "date": "2026-12-04T18:26:32+00:00"
-  },
-  {
    "title": "Shippers aim to scale transport provider networks in 2027",
    "link": "https://www.supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/",
    "source": "Supply Chain Dive",
    "date": "2026-12-04T15:51:00+00:00"
-  },
-  {
-   "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
-   "link": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
-   "source": "The Loadstar",
-   "date": "2026-12-04T13:26:25+00:00"
   },
   {
    "title": "US demands EU scrap emissions regulations to advance Net Zero Framework",
@@ -204,22 +204,22 @@
    "date": "2026-12-04T09:25:55+00:00"
   },
   {
-   "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
-   "link": "https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model",
-   "source": "FreightWaves",
-   "date": "2026-12-04T19:03:39+00:00"
-  },
-  {
-   "title": "CMA CGM to split Cagema V into two weekly loops and deploy seven ships",
-   "link": "https://container-news.com/cma-cgm-to-split-cagema-v-into-two-weekly-loops-and-deploy-seven-ships/",
+   "title": "CU Lines to operate Red Sea Express alone after X-Press Feeders exits",
+   "link": "https://container-news.com/cu-lines-to-operate-red-sea-express-alone-after-x-press-feeders-exits/",
    "source": "Container News",
-   "date": "2026-12-04T19:00:11+00:00"
+   "date": "2026-12-05T05:00:57+00:00"
   },
   {
-   "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
-   "link": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+   "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
+   "link": "https://gcaptain.com/climate-advocates-warn-imo-is-watering-down-landmark-shipping-emissions-deal/",
    "source": "gCaptain",
-   "date": "2026-12-04T18:14:05+00:00"
+   "date": "2026-12-04T20:45:15+00:00"
+  },
+  {
+   "title": "Amazon prepares to launch drone delivery in Australia",
+   "link": "https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia",
+   "source": "FreightWaves",
+   "date": "2026-12-04T19:19:14+00:00"
   },
   {
    "title": "How B2B payments are evolving",
@@ -234,10 +234,10 @@
    "date": "2026-12-04T14:35:00+00:00"
   },
   {
-   "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
-   "link": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
+   "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
+   "link": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
    "source": "The Loadstar",
-   "date": "2026-12-04T12:50:50+00:00"
+   "date": "2026-12-04T13:26:25+00:00"
   },
   {
    "title": "Alternative-fuel ship orders nosedive due to regulatory uncertainty",
@@ -252,22 +252,22 @@
    "date": "2026-12-04T09:00:00+00:00"
   },
   {
-   "title": "Saronic Advances Port Alpha Shipyard With $60 Million Automation Contract",
-   "link": "https://gcaptain.com/saronic-advances-port-alpha-shipyard-with-60-million-automation-contract/",
-   "source": "gCaptain",
-   "date": "2026-12-04T18:08:04+00:00"
-  },
-  {
-   "title": "Yangzijiang confirms order for twelve 24,000 TEU ships as Yang Ming approves plans for six",
-   "link": "https://container-news.com/yangzijiang-confirms-order-for-twelve-24000-teu-ships-as-yang-ming-approves-plans-for-six/",
+   "title": "Arkas to end slot charter on Hapag-Lloyd’s WAX service",
+   "link": "https://container-news.com/arkas-to-end-slot-charter-on-hapag-lloyds-wax-service/",
    "source": "Container News",
-   "date": "2026-12-04T18:00:56+00:00"
+   "date": "2026-12-05T03:00:01+00:00"
   },
   {
-   "title": "Class 8 truck orders skyrocket 147% in November, hit four-year high",
-   "link": "https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high",
+   "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
+   "link": "https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model",
    "source": "FreightWaves",
-   "date": "2026-12-04T16:04:40+00:00"
+   "date": "2026-12-04T19:03:39+00:00"
+  },
+  {
+   "title": "Capsized Tanker Med Emre Enters Spanish Port",
+   "link": "https://gcaptain.com/capsized-tanker-med-emre-enters-spanish-port/",
+   "source": "gCaptain",
+   "date": "2026-12-04T18:26:32+00:00"
   },
   {
    "title": "UniUni could reduce US operations via potential Gofo deal, lawsuit claims",
@@ -276,10 +276,10 @@
    "date": "2026-12-04T14:58:49+00:00"
   },
   {
-   "title": "The flavour of the Chile-China cherry trade is changing",
-   "link": "https://theloadstar.com/the-flavour-of-the-chile-china-cherry-trade-is-changing/",
+   "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
+   "link": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
    "source": "The Loadstar",
-   "date": "2026-12-04T12:41:21+00:00"
+   "date": "2026-12-04T12:50:50+00:00"
   }
  ]
 }
