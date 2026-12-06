@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:29+00:00",
+ "updated": "2026-12-06T20:29+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,34 +156,40 @@
  ],
  "news": [
   {
-   "title": "Caribbean Feeder Services restores Port of Spain call on weekly Guyana loop",
-   "link": "https://container-news.com/caribbean-feeder-services-restores-port-of-spain-call-on-weekly-guyana-loop/",
-   "source": "Container News",
-   "date": "2026-12-06T05:00:25+00:00"
+   "title": "Purus returns to Samsung for $248m LNG carrier",
+   "link": "https://splash247.com/purus-adds-to-samsung-lng-carrier-orderbook/",
+   "source": "Splash247",
+   "date": "2026-12-06T20:02:00+00:00"
   },
   {
-   "title": "Spot and rejection rate separation suggests shipper strategy shift",
-   "link": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
-   "source": "FreightWaves",
-   "date": "2026-12-06T01:30:00+00:00"
-  },
-  {
-   "title": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
-   "link": "https://gcaptain.com/bored-crew-on-stranded-odyssey-play-waiting-game-off-singapore/",
-   "source": "gCaptain",
-   "date": "2026-12-05T21:20:00+00:00"
-  },
-  {
-   "title": "U.S. Farm Income Drops Nearly 15% Despite Surging Government Payments",
-   "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16580117/us-farm-income-drops-nearly-15-despite-surging-government-payments",
+   "title": "World Food Prices Extend Monthly Fall in November",
+   "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16580113/world-food-prices-extend-monthly-fall-in-november",
    "source": "SupplyChainBrain",
-   "date": "2026-12-05T19:14:00+00:00"
+   "date": "2026-12-06T18:55:00+00:00"
   },
   {
-   "title": "Nvidia delays quarterly filing; identifies ‘material weaknesses in internal control’; re-evaluates ‘certain shipments of controlled products’",
-   "link": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/",
+   "title": "CMA CGM drops Huelva from weekly ALGOM service",
+   "link": "https://container-news.com/cma-cgm-drops-huelva-from-weekly-algom-service/",
+   "source": "Container News",
+   "date": "2026-12-06T18:23:04+00:00"
+  },
+  {
+   "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
+   "link": "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/",
    "source": "The Loadstar",
-   "date": "2026-12-04T23:42:23+00:00"
+   "date": "2026-12-06T17:00:51+00:00"
+  },
+  {
+   "title": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
+   "link": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/",
+   "source": "gCaptain",
+   "date": "2026-12-06T16:47:48+00:00"
+  },
+  {
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+   "source": "FreightWaves",
+   "date": "2026-12-06T12:00:00+00:00"
   },
   {
    "title": "Shippers aim to scale transport provider networks in 2027",
@@ -198,22 +204,70 @@
    "date": "2026-12-04T13:20:15+00:00"
   },
   {
-   "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
-   "link": "https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/",
+   "title": "Diana locks in $53m Glencore charter",
+   "link": "https://splash247.com/diana-locks-in-53m-glencore-charter/",
    "source": "Splash247",
-   "date": "2026-12-04T09:25:55+00:00"
+   "date": "2026-12-06T20:00:00+00:00"
   },
   {
-   "title": "MTT Shipping orders four feeder ships from Linhai Huipu",
-   "link": "https://container-news.com/mtt-shipping-orders-four-feeder-ships-from-linhai-huipu/",
-   "source": "Container News",
-   "date": "2026-12-06T03:00:23+00:00"
-  },
-  {
-   "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
-   "link": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/",
+   "title": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
+   "link": "https://gcaptain.com/as-crisis-bites-cubas-endangered-sea-turtles-fend-for-themselves/",
    "source": "gCaptain",
-   "date": "2026-12-05T20:44:57+00:00"
+   "date": "2026-12-06T16:32:43+00:00"
+  },
+  {
+   "title": "Heung-A and Sinokor to take slots on weekly Far East–Red Sea service",
+   "link": "https://container-news.com/heung-a-and-sinokor-to-take-slots-on-weekly-far-east-red-sea-service/",
+   "source": "Container News",
+   "date": "2026-12-06T16:32:30+00:00"
+  },
+  {
+   "title": "Spot and rejection rate separation suggests shipper strategy shift",
+   "link": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
+   "source": "FreightWaves",
+   "date": "2026-12-06T01:30:00+00:00"
+  },
+  {
+   "title": "U.S. Farm Income Drops Nearly 15% Despite Surging Government Payments",
+   "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16580117/us-farm-income-drops-nearly-15-despite-surging-government-payments",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-05T19:14:00+00:00"
+  },
+  {
+   "title": "Nvidia delays quarterly filing; identifies ‘material weaknesses in internal control’; re-evaluates ‘certain shipments of controlled products’",
+   "link": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/",
+   "source": "The Loadstar",
+   "date": "2026-12-04T23:42:23+00:00"
+  },
+  {
+   "title": "How B2B payments are evolving",
+   "link": "https://www.supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-04T15:24:00+00:00"
+  },
+  {
+   "title": "Alternative-fuel ship orders nosedive due to regulatory uncertainty",
+   "link": "https://www.seatrade-maritime.com/regulations/alternative-fuel-ship-orders-nosedive-due-to-regulatory-uncertainty",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-04T12:32:51+00:00"
+  },
+  {
+   "title": "Grimaldi firms up massive car carrier order in China",
+   "link": "https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/",
+   "source": "Splash247",
+   "date": "2026-12-06T19:40:00+00:00"
+  },
+  {
+   "title": "CMA CGM drops Antalya and Iskenderun from EMED2 service",
+   "link": "https://container-news.com/cma-cgm-drops-antalya-and-iskenderun-from-emed2-service/",
+   "source": "Container News",
+   "date": "2026-12-06T14:43:29+00:00"
+  },
+  {
+   "title": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
+   "link": "https://gcaptain.com/bored-crew-on-stranded-odyssey-play-waiting-game-off-singapore/",
+   "source": "gCaptain",
+   "date": "2026-12-05T21:20:00+00:00"
   },
   {
    "title": "Samsara adds autonomous trucks to its safety and ELD tools",
@@ -226,60 +280,6 @@
    "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580013/oecd-ai-borrowing-iran-war-put-global-economy-at-growing-risk",
    "source": "SupplyChainBrain",
    "date": "2026-12-04T19:20:57+00:00"
-  },
-  {
-   "title": "How B2B payments are evolving",
-   "link": "https://www.supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-04T15:24:00+00:00"
-  },
-  {
-   "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
-   "link": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
-   "source": "The Loadstar",
-   "date": "2026-12-04T13:26:25+00:00"
-  },
-  {
-   "title": "Alternative-fuel ship orders nosedive due to regulatory uncertainty",
-   "link": "https://www.seatrade-maritime.com/regulations/alternative-fuel-ship-orders-nosedive-due-to-regulatory-uncertainty",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-04T12:32:51+00:00"
-  },
-  {
-   "title": "Germany moves to let developers hand back offshore wind sites",
-   "link": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/",
-   "source": "Splash247",
-   "date": "2026-12-04T09:00:00+00:00"
-  },
-  {
-   "title": "Maersk routes cargo via Indjija and Leget amid Rijeka congestion",
-   "link": "https://container-news.com/maersk-routes-cargo-via-indjija-and-leget-amid-rijeka-congestion/",
-   "source": "Container News",
-   "date": "2026-12-06T00:00:22+00:00"
-  },
-  {
-   "title": "Tanker Struck By Unidentified Projectile Off UAE",
-   "link": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
-   "source": "gCaptain",
-   "date": "2026-12-05T18:04:57+00:00"
-  },
-  {
-   "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
-   "link": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates",
-   "source": "FreightWaves",
-   "date": "2026-12-05T11:00:00+00:00"
-  },
-  {
-   "title": "UniUni could reduce US operations via potential Gofo deal, lawsuit claims",
-   "link": "https://www.supplychaindive.com/news/uniuni-could-reduce-us-operations-via-potential-gofo-deal-lawsuit-claims/875988/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-04T14:58:49+00:00"
-  },
-  {
-   "title": "Two Insurance Mutuals to Merge, Widening Maritime Coverage",
-   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579956/two-insurance-mutuals-to-merge-widening-maritime-coverage",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-04T14:35:00+00:00"
   }
  ]
 }
