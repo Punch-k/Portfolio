@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:29+00:00",
+ "updated": "2026-12-07T08:05+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,34 +156,40 @@
  ],
  "news": [
   {
-   "title": "Purus returns to Samsung for $248m LNG carrier",
-   "link": "https://splash247.com/purus-adds-to-samsung-lng-carrier-orderbook/",
+   "title": "IMO Net Zero Framework ‘like hugging a cloud’",
+   "link": "https://www.seatrade-maritime.com/regulations/imo-net-zero-framework-like-hugging-a-cloud-",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-07T07:07:27+00:00"
+  },
+  {
+   "title": "Grimaldi orders five 11,500 CEU car carriers in $600 million-plus investment",
+   "link": "https://container-news.com/grimaldi-orders-five-11500-ceu-car-carriers-in-600-million-plus-investment/",
+   "source": "Container News",
+   "date": "2026-12-07T07:00:19+00:00"
+  },
+  {
+   "title": "IMO climate deal faces a fundamental rewrite",
+   "link": "https://splash247.com/imo-climate-deal-faces-a-fundamental-rewrite/",
    "source": "Splash247",
-   "date": "2026-12-06T20:02:00+00:00"
+   "date": "2026-12-07T06:30:16+00:00"
+  },
+  {
+   "title": "How importers are using stablecoins to pay suppliers on time",
+   "link": "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/",
+   "source": "The Loadstar",
+   "date": "2026-12-07T00:01:55+00:00"
+  },
+  {
+   "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
+   "link": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
+   "source": "gCaptain",
+   "date": "2026-12-06T22:41:01+00:00"
   },
   {
    "title": "World Food Prices Extend Monthly Fall in November",
    "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16580113/world-food-prices-extend-monthly-fall-in-november",
    "source": "SupplyChainBrain",
    "date": "2026-12-06T18:55:00+00:00"
-  },
-  {
-   "title": "CMA CGM drops Huelva from weekly ALGOM service",
-   "link": "https://container-news.com/cma-cgm-drops-huelva-from-weekly-algom-service/",
-   "source": "Container News",
-   "date": "2026-12-06T18:23:04+00:00"
-  },
-  {
-   "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
-   "link": "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/",
-   "source": "The Loadstar",
-   "date": "2026-12-06T17:00:51+00:00"
-  },
-  {
-   "title": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
-   "link": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/",
-   "source": "gCaptain",
-   "date": "2026-12-06T16:47:48+00:00"
   },
   {
    "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
@@ -198,28 +204,34 @@
    "date": "2026-12-04T15:51:00+00:00"
   },
   {
-   "title": "US demands EU scrap emissions regulations to advance Net Zero Framework",
-   "link": "https://www.seatrade-maritime.com/regulations/imo-s-net-zero-framework-remains-on-life-support",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-04T13:20:15+00:00"
-  },
-  {
-   "title": "Diana locks in $53m Glencore charter",
-   "link": "https://splash247.com/diana-locks-in-53m-glencore-charter/",
+   "title": "Fujairah becomes new flashpoint in Gulf tanker war",
+   "link": "https://splash247.com/fujairah-becomes-new-flashpoint-in-gulf-tanker-war/",
    "source": "Splash247",
-   "date": "2026-12-06T20:00:00+00:00"
+   "date": "2026-12-07T06:20:44+00:00"
   },
   {
-   "title": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
-   "link": "https://gcaptain.com/as-crisis-bites-cubas-endangered-sea-turtles-fend-for-themselves/",
-   "source": "gCaptain",
-   "date": "2026-12-06T16:32:43+00:00"
-  },
-  {
-   "title": "Heung-A and Sinokor to take slots on weekly Far East–Red Sea service",
-   "link": "https://container-news.com/heung-a-and-sinokor-to-take-slots-on-weekly-far-east-red-sea-service/",
+   "title": "Readers Speak: Maersk–ONE alliance could challenge MSC on selected trades",
+   "link": "https://container-news.com/readers-speak-maersk-one-alliance-could-challenge-msc-on-selected-trades/",
    "source": "Container News",
-   "date": "2026-12-06T16:32:30+00:00"
+   "date": "2026-12-07T06:00:33+00:00"
+  },
+  {
+   "title": "Iran hits five ships in Gulf of Oman targeting STS operations",
+   "link": "https://www.seatrade-maritime.com/security/iran-hits-five-ships-in-gulf-of-oman-targeting-sts-operations",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-07T05:03:54+00:00"
+  },
+  {
+   "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
+   "link": "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/",
+   "source": "The Loadstar",
+   "date": "2026-12-06T17:00:51+00:00"
+  },
+  {
+   "title": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
+   "link": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/",
+   "source": "gCaptain",
+   "date": "2026-12-06T16:47:48+00:00"
   },
   {
    "title": "Spot and rejection rate separation suggests shipper strategy shift",
@@ -234,52 +246,40 @@
    "date": "2026-12-05T19:14:00+00:00"
   },
   {
-   "title": "Nvidia delays quarterly filing; identifies ‘material weaknesses in internal control’; re-evaluates ‘certain shipments of controlled products’",
-   "link": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/",
-   "source": "The Loadstar",
-   "date": "2026-12-04T23:42:23+00:00"
-  },
-  {
    "title": "How B2B payments are evolving",
    "link": "https://www.supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
    "source": "Supply Chain Dive",
    "date": "2026-12-04T15:24:00+00:00"
   },
   {
-   "title": "Alternative-fuel ship orders nosedive due to regulatory uncertainty",
-   "link": "https://www.seatrade-maritime.com/regulations/alternative-fuel-ship-orders-nosedive-due-to-regulatory-uncertainty",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-04T12:32:51+00:00"
-  },
-  {
-   "title": "Grimaldi firms up massive car carrier order in China",
-   "link": "https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/",
+   "title": "Shadow fleet crackdown turns to Russian oil imports",
+   "link": "https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
    "source": "Splash247",
-   "date": "2026-12-06T19:40:00+00:00"
+   "date": "2026-12-07T06:10:00+00:00"
   },
   {
-   "title": "CMA CGM drops Antalya and Iskenderun from EMED2 service",
-   "link": "https://container-news.com/cma-cgm-drops-antalya-and-iskenderun-from-emed2-service/",
+   "title": "FMC hits MSC and ZIM with penalty order over unfiled pact",
+   "link": "https://www.seatrade-maritime.com/containers/fmc-hits-msc-and-zim-with-penalty-order-over-unfiled-pact",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-07T02:39:28+00:00"
+  },
+  {
+   "title": "CMA CGM drops Huelva from weekly ALGOM service",
+   "link": "https://container-news.com/cma-cgm-drops-huelva-from-weekly-algom-service/",
    "source": "Container News",
-   "date": "2026-12-06T14:43:29+00:00"
+   "date": "2026-12-06T18:23:04+00:00"
   },
   {
-   "title": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
-   "link": "https://gcaptain.com/bored-crew-on-stranded-odyssey-play-waiting-game-off-singapore/",
+   "title": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
+   "link": "https://gcaptain.com/as-crisis-bites-cubas-endangered-sea-turtles-fend-for-themselves/",
    "source": "gCaptain",
-   "date": "2026-12-05T21:20:00+00:00"
+   "date": "2026-12-06T16:32:43+00:00"
   },
   {
    "title": "Samsara adds autonomous trucks to its safety and ELD tools",
    "link": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld",
    "source": "FreightWaves",
    "date": "2026-12-05T13:00:00+00:00"
-  },
-  {
-   "title": "OECD: AI Borrowing, Iran War Put Global Economy at Growing Risk",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580013/oecd-ai-borrowing-iran-war-put-global-economy-at-growing-risk",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-04T19:20:57+00:00"
   }
  ]
 }
