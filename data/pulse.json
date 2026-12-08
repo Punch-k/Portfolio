@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:58+00:00",
+ "updated": "2026-12-08T18:21+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -7,12 +7,11 @@
    "unit": "ships / day",
    "note": "Ships through Suez per day (7-day average), Asia-Europe trade route",
    "freq": "daily",
-   "value": 42.0,
+   "value": 48.0,
    "dec": 0,
-   "date": "2026-11-29",
-   "yoy_pct": -2.6,
+   "date": "2026-12-06",
+   "yoy_pct": 17.3,
    "spark": [
-    35.7,
     37.1,
     34.1,
     37.3,
@@ -35,7 +34,8 @@
     41.0,
     40.4,
     43.1,
-    44.6
+    45.0,
+    46.3
    ],
    "source": "https://portwatch.imf.org/pages/cb5856222a5b4105adc6ee7e880a1730"
   },
@@ -45,12 +45,11 @@
    "unit": "ships / day",
    "note": "Ships through Panama per day (7-day average), Asia-Americas trade route",
    "freq": "daily",
-   "value": 27.0,
+   "value": 28.0,
    "dec": 0,
-   "date": "2026-11-29",
-   "yoy_pct": -20.6,
+   "date": "2026-12-06",
+   "yoy_pct": -18.4,
    "spark": [
-    31.4,
     29.7,
     31.7,
     31.3,
@@ -73,7 +72,8 @@
     29.0,
     28.1,
     27.3,
-    27.5
+    27.5,
+    27.8
    ],
    "source": "https://portwatch.imf.org/pages/cb5856222a5b4105adc6ee7e880a1730"
   },
@@ -156,130 +156,130 @@
  ],
  "news": [
   {
-   "title": "FMC dishes out $24.6m in penalties as shipper disputes surge",
-   "link": "https://www.seatrade-maritime.com/containers/fmc-dishes-out-24-6m-in-penalties-as-shipper-disputes-surge",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-08T01:38:20+00:00"
-  },
-  {
-   "title": "Congress Votes to Roll Back California’s Controversial Ship and Harbor Craft Emissions Rules",
-   "link": "https://gcaptain.com/congress-votes-to-roll-back-californias-controversial-ship-and-harbor-craft-emissions-rules/",
-   "source": "gCaptain",
-   "date": "2026-12-07T23:42:42+00:00"
-  },
-  {
-   "title": "Lloyd’s Register Advisory confirms Propspeed coating efficiency benefit in six-month trial",
-   "link": "https://container-news.com/lloyds-register-advisory-confirms-propspeed-coating-efficiency-benefit-in-six-month-trial/",
+   "title": "Georgia Ports sets November container record at Savannah",
+   "link": "https://container-news.com/georgia-ports-sets-november-container-record-at-savannah/",
    "source": "Container News",
-   "date": "2026-12-07T22:32:21+00:00"
+   "date": "2026-12-08T18:00:45+00:00"
   },
   {
-   "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
-   "link": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review",
-   "source": "FreightWaves",
-   "date": "2026-12-07T22:22:20+00:00"
-  },
-  {
-   "title": "Vincent Bolloré ‘slapped on entering court’ – corruption trial begins…",
-   "link": "https://theloadstar.com/vincent-bollore-slapped-on-entering-court-corruption-trial-begins/",
-   "source": "The Loadstar",
-   "date": "2026-12-07T21:11:10+00:00"
-  },
-  {
-   "title": "Maritime Events: Show me the delegate list",
-   "link": "https://splash247.com/maritime-events-show-me-the-delegate-list/",
-   "source": "Splash247",
-   "date": "2026-12-07T20:00:00+00:00"
-  },
-  {
-   "title": "Cyberattack Disrupts Operations at South African Container Terminals",
-   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580450/cyberattack-disrupts-operations-at-south-african-container-terminals",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-07T19:56:03+00:00"
-  },
-  {
-   "title": "Mars inks California solar deal to cut supply chain emissions",
-   "link": "https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/",
+   "title": "Dollar General’s SKU cuts hit 1,600",
+   "link": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
    "source": "Supply Chain Dive",
-   "date": "2026-12-07T14:57:00+00:00"
+   "date": "2026-12-08T17:26:00+00:00"
   },
   {
-   "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
-   "link": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
-   "source": "gCaptain",
-   "date": "2026-12-07T22:27:56+00:00"
-  },
-  {
-   "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
-   "link": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts",
+   "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
+   "link": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey",
    "source": "FreightWaves",
-   "date": "2026-12-07T22:06:23+00:00"
+   "date": "2026-12-08T17:10:08+00:00"
   },
   {
-   "title": "Samawat and HT partner to expand logistics services between Italy and Libya",
-   "link": "https://container-news.com/samawat-and-ht-partner-to-expand-logistics-services-between-italy-and-libya/",
-   "source": "Container News",
-   "date": "2026-12-07T21:00:13+00:00"
+   "title": "You are involved in a “minor” Marine Incident…So you think!",
+   "link": "https://gcaptain.com/you-are-involved-in-a-minor-marine-incidentso-you-think/",
+   "source": "gCaptain",
+   "date": "2026-12-08T16:14:35+00:00"
   },
   {
-   "title": "Boxship orderbook swells to 50% of existing fleet",
-   "link": "https://splash247.com/boxship-orderbook-swells-to-50-of-existing-fleet/",
-   "source": "Splash247",
-   "date": "2026-12-07T19:07:00+00:00"
-  },
-  {
-   "title": "Pipeline Leak, Fire Close Parts of Rotterdam Port",
-   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580439/pipeline-leak-fire-close-parts-of-rotterdam-port",
+   "title": "China's $1.16 Trillion Trade Surplus Raises Stakes for Xi-Trump Summit",
+   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580629/chinas-116-trillion-trade-surplus-raises-stakes-for-xitrump-summit",
    "source": "SupplyChainBrain",
-   "date": "2026-12-07T18:06:33+00:00"
+   "date": "2026-12-08T15:17:46+00:00"
   },
   {
-   "title": "Seaborne volumes stagnant as global trade hits record value",
-   "link": "https://www.seatrade-maritime.com/containers/seaborne-volumes-stagnant-as-global-trade-hits-record-value",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-07T17:24:03+00:00"
-  },
-  {
-   "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
-   "link": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-07T14:29:00+00:00"
-  },
-  {
-   "title": "Global container volumes hit another new high in October",
-   "link": "https://theloadstar.com/global-container-volumes-hit-another-new-high-in-october/",
+   "title": "A family business now in danger, thanks to the Hormuz closure",
+   "link": "https://theloadstar.com/a-family-business-now-in-danger-thanks-to-the-hormuz-closure/",
    "source": "The Loadstar",
-   "date": "2026-12-07T13:26:02+00:00"
+   "date": "2026-12-08T13:31:19+00:00"
   },
   {
-   "title": "Penske adds Cummins X15N natural gas trucks to lease fleet",
-   "link": "https://www.freightwaves.com/news/penske-clean-energy-x15n-rng-lease",
-   "source": "FreightWaves",
-   "date": "2026-12-07T21:16:25+00:00"
+   "title": "DHT Holdings acquiring 10 VLCC resales from EPS’ Quantum",
+   "link": "https://www.seatrade-maritime.com/tankers/dht-holdings-acquiring-10-vlcc-resales-from-eps-quantum",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-08T12:39:55+00:00"
   },
   {
-   "title": "U.S. Coast Guard Selects East Coast Homeport for Two New Arctic Icebreakers",
-   "link": "https://gcaptain.com/u-s-coast-guard-selects-east-coast-homeport-for-two-new-arctic-icebreakers/",
-   "source": "gCaptain",
-   "date": "2026-12-07T20:17:51+00:00"
-  },
-  {
-   "title": "Global air freight rates rise for seventh consecutive week, DHL reports",
-   "link": "https://container-news.com/global-air-freight-rates-rise-for-seventh-consecutive-week-dhl-reports/",
-   "source": "Container News",
-   "date": "2026-12-07T20:00:19+00:00"
-  },
-  {
-   "title": "MISC puts pen to paper on 20-year FSRU deal",
-   "link": "https://splash247.com/misc-puts-pen-to-paper-on-20-year-fsru-deal/",
+   "title": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
+   "link": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/",
    "source": "Splash247",
-   "date": "2026-12-07T17:50:00+00:00"
+   "date": "2026-12-08T12:32:51+00:00"
   },
   {
-   "title": "Taiwan Mulls Tighter Export Controls on Advanced Chips",
-   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16580403/taiwan-mulls-tighter-export-controls-on-advanced-chips",
+   "title": "Maersk adds handling fees and raises local LCL charges in Japan",
+   "link": "https://container-news.com/maersk-adds-handling-fees-and-raises-local-lcl-charges-in-japan/",
+   "source": "Container News",
+   "date": "2026-12-08T17:00:43+00:00"
+  },
+  {
+   "title": "FMCSA data woes cloud picture of US trucking capacity",
+   "link": "https://www.freightwaves.com/news/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity",
+   "source": "FreightWaves",
+   "date": "2026-12-08T16:49:58+00:00"
+  },
+  {
+   "title": "NMFTA evaluates potential mixed-freight rule update",
+   "link": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-08T15:14:00+00:00"
+  },
+  {
+   "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route",
+   "link": "https://gcaptain.com/four-cargo-ships-trapped-in-ice-as-winter-conditions-tighten-on-russias-northern-sea-route/",
+   "source": "gCaptain",
+   "date": "2026-12-08T13:24:49+00:00"
+  },
+  {
+   "title": "Container freight futures sales a threat to Asia-Europe rates",
+   "link": "https://theloadstar.com/container-freight-futures-sales-a-threat-to-asia-europe-rates/",
+   "source": "The Loadstar",
+   "date": "2026-12-08T13:20:29+00:00"
+  },
+  {
+   "title": "Greece and Bahrain rally nations to defend freedom of navigation",
+   "link": "https://splash247.com/greece-and-bahrain-rally-nations-to-defend-freedom-of-navigation/",
+   "source": "Splash247",
+   "date": "2026-12-08T12:23:28+00:00"
+  },
+  {
+   "title": "VLCC owners to benefit from Chinese crude demand in 2027",
+   "link": "https://www.seatrade-maritime.com/tankers/vlcc-owners-to-benefit-from-chinese-crude-demand-in-2027",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-08T09:45:27+00:00"
+  },
+  {
+   "title": "China Pledges to Modernize Factories as U.S. Trade Truce Nears Expiry",
+   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580496/china-pledges-to-modernize-factories-as-us-trade-truce-nears-expiry",
    "source": "SupplyChainBrain",
-   "date": "2026-12-07T15:10:04+00:00"
+   "date": "2026-12-08T08:00:00+00:00"
+  },
+  {
+   "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
+   "link": "https://www.freightwaves.com/news/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-aboard",
+   "source": "FreightWaves",
+   "date": "2026-12-08T16:14:05+00:00"
+  },
+  {
+   "title": "German Federal Ministry backs study on multimodal CO₂ transport from Nuremberg to Hamburg",
+   "link": "https://container-news.com/german-federal-ministry-backs-study-on-multimodal-co%e2%82%82-transport-from-nuremberg-to-hamburg/",
+   "source": "Container News",
+   "date": "2026-12-08T16:00:29+00:00"
+  },
+  {
+   "title": "5 trends shaping today’s restaurant supply chains",
+   "link": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-08T15:00:00+00:00"
+  },
+  {
+   "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
+   "link": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
+   "source": "gCaptain",
+   "date": "2026-12-08T13:20:20+00:00"
+  },
+  {
+   "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
+   "link": "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/",
+   "source": "The Loadstar",
+   "date": "2026-12-08T13:06:59+00:00"
   }
  ]
 }
