@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:21+00:00",
+ "updated": "2026-12-09T11:18+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,46 @@
  ],
  "news": [
   {
-   "title": "Georgia Ports sets November container record at Savannah",
-   "link": "https://container-news.com/georgia-ports-sets-november-container-record-at-savannah/",
+   "title": "COSCO clears out older tanker tonnage",
+   "link": "https://splash247.com/cosco-clears-out-older-tanker-tonnage/",
+   "source": "Splash247",
+   "date": "2026-12-09T11:12:00+00:00"
+  },
+  {
+   "title": "Beyond Suez: How container carriers are reshaping the Red Sea market",
+   "link": "https://container-news.com/beyond-suez-how-container-carriers-are-reshaping-the-red-sea-market/",
    "source": "Container News",
-   "date": "2026-12-08T18:00:45+00:00"
+   "date": "2026-12-09T11:00:31+00:00"
+  },
+  {
+   "title": "Until the wheels come off: record fleet size prioritises capital allocation",
+   "link": "https://theloadstar.com/until-the-wheels-come-off-record-fleet-size-prioritises-capital-allocation/",
+   "source": "The Loadstar",
+   "date": "2026-12-09T10:49:22+00:00"
+  },
+  {
+   "title": "Iranian oil cargoes at Malaysia’s EOPL fall to zero",
+   "link": "https://www.seatrade-maritime.com/tankers/iranian-oil-cargoes-at-malaysia-s-eopl-fall-to-zero",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-09T09:59:48+00:00"
+  },
+  {
+   "title": "Yamal LNG Delivers 200th Cargo to EU as Import Ban Approaches",
+   "link": "https://gcaptain.com/yamal-lng-delivers-200th-cargo-to-eu-as-import-ban-approaches/",
+   "source": "gCaptain",
+   "date": "2026-12-09T08:32:30+00:00"
+  },
+  {
+   "title": "U.K. Regulator Pushes Parcel Firms to Address Delivery Issues",
+   "link": "https://www.supplychainbrain.com/logistics/parcel-express/article/16580723/uk-regulator-pushes-parcel-firms-to-address-delivery-issues",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "title": "FMCA rejects HOS request, decision awaits on PAMT ask",
+   "link": "https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask",
+   "source": "FreightWaves",
+   "date": "2026-12-08T22:32:15+00:00"
   },
   {
    "title": "Dollar General’s SKU cuts hit 1,600",
@@ -168,52 +204,46 @@
    "date": "2026-12-08T17:26:00+00:00"
   },
   {
-   "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
-   "link": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey",
-   "source": "FreightWaves",
-   "date": "2026-12-08T17:10:08+00:00"
-  },
-  {
-   "title": "You are involved in a “minor” Marine Incident…So you think!",
-   "link": "https://gcaptain.com/you-are-involved-in-a-minor-marine-incidentso-you-think/",
-   "source": "gCaptain",
-   "date": "2026-12-08T16:14:35+00:00"
-  },
-  {
-   "title": "China's $1.16 Trillion Trade Surplus Raises Stakes for Xi-Trump Summit",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580629/chinas-116-trillion-trade-surplus-raises-stakes-for-xitrump-summit",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-08T15:17:46+00:00"
-  },
-  {
-   "title": "A family business now in danger, thanks to the Hormuz closure",
-   "link": "https://theloadstar.com/a-family-business-now-in-danger-thanks-to-the-hormuz-closure/",
-   "source": "The Loadstar",
-   "date": "2026-12-08T13:31:19+00:00"
-  },
-  {
-   "title": "DHT Holdings acquiring 10 VLCC resales from EPS’ Quantum",
-   "link": "https://www.seatrade-maritime.com/tankers/dht-holdings-acquiring-10-vlcc-resales-from-eps-quantum",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-08T12:39:55+00:00"
-  },
-  {
-   "title": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
-   "link": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/",
+   "title": "Crown Estate hands financing boost to UK offshore wind supply chain",
+   "link": "https://splash247.com/crown-estate-hands-financing-boost-to-uk-offshore-wind-supply-chain/",
    "source": "Splash247",
-   "date": "2026-12-08T12:32:51+00:00"
+   "date": "2026-12-09T11:00:00+00:00"
   },
   {
-   "title": "Maersk adds handling fees and raises local LCL charges in Japan",
-   "link": "https://container-news.com/maersk-adds-handling-fees-and-raises-local-lcl-charges-in-japan/",
+   "title": "Interview with Breakthrough and Searoutes: What really determines the cost of moving a container?",
+   "link": "https://container-news.com/interview-with-breakthrough-and-searoutes-what-really-determines-the-cost-of-moving-a-container/",
    "source": "Container News",
-   "date": "2026-12-08T17:00:43+00:00"
+   "date": "2026-12-09T10:00:48+00:00"
   },
   {
-   "title": "FMCSA data woes cloud picture of US trucking capacity",
-   "link": "https://www.freightwaves.com/news/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity",
+   "title": "Container Shipping Windfall Year Set to Give Way to Vessel Glut",
+   "link": "https://gcaptain.com/container-shipping-windfall-year-set-to-give-way-to-vessel-glut/",
+   "source": "gCaptain",
+   "date": "2026-12-09T08:25:42+00:00"
+  },
+  {
+   "title": "China Merchants plans $746m containership fleet expansion",
+   "link": "https://www.seatrade-maritime.com/containers/china-merchants-plans-746m-containership-fleet-expansion",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-09T08:07:39+00:00"
+  },
+  {
+   "title": "Amazon Tests Four-Legged Delivery Robots in Texas",
+   "link": "https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16580717/amazon-tests-fourlegged-delivery-robots-in-texas",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "title": "Early Lunar New Year could flatter rates just as you sign 2027 contracts",
+   "link": "https://theloadstar.com/early-lunar-new-year-could-flatter-rates-just-as-you-sign-2027-contracts/",
+   "source": "The Loadstar",
+   "date": "2026-12-09T00:01:56+00:00"
+  },
+  {
+   "title": "Air cargo executive de Bruijn resurfaces at ATSG",
+   "link": "https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg",
    "source": "FreightWaves",
-   "date": "2026-12-08T16:49:58+00:00"
+   "date": "2026-12-08T21:35:44+00:00"
   },
   {
    "title": "NMFTA evaluates potential mixed-freight rule update",
@@ -222,64 +252,34 @@
    "date": "2026-12-08T15:14:00+00:00"
   },
   {
-   "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route",
-   "link": "https://gcaptain.com/four-cargo-ships-trapped-in-ice-as-winter-conditions-tighten-on-russias-northern-sea-route/",
-   "source": "gCaptain",
-   "date": "2026-12-08T13:24:49+00:00"
-  },
-  {
-   "title": "Container freight futures sales a threat to Asia-Europe rates",
-   "link": "https://theloadstar.com/container-freight-futures-sales-a-threat-to-asia-europe-rates/",
-   "source": "The Loadstar",
-   "date": "2026-12-08T13:20:29+00:00"
-  },
-  {
-   "title": "Greece and Bahrain rally nations to defend freedom of navigation",
-   "link": "https://splash247.com/greece-and-bahrain-rally-nations-to-defend-freedom-of-navigation/",
+   "title": "Eastern Pacific moves for $156m LPG carrier double",
+   "link": "https://splash247.com/eastern-pacific-moves-for-156m-lpg-carrier-double/",
    "source": "Splash247",
-   "date": "2026-12-08T12:23:28+00:00"
+   "date": "2026-12-09T10:30:00+00:00"
   },
   {
-   "title": "VLCC owners to benefit from Chinese crude demand in 2027",
-   "link": "https://www.seatrade-maritime.com/tankers/vlcc-owners-to-benefit-from-chinese-crude-demand-in-2027",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-08T09:45:27+00:00"
-  },
-  {
-   "title": "China Pledges to Modernize Factories as U.S. Trade Truce Nears Expiry",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580496/china-pledges-to-modernize-factories-as-us-trade-truce-nears-expiry",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-08T08:00:00+00:00"
-  },
-  {
-   "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
-   "link": "https://www.freightwaves.com/news/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-aboard",
-   "source": "FreightWaves",
-   "date": "2026-12-08T16:14:05+00:00"
-  },
-  {
-   "title": "German Federal Ministry backs study on multimodal CO₂ transport from Nuremberg to Hamburg",
-   "link": "https://container-news.com/german-federal-ministry-backs-study-on-multimodal-co%e2%82%82-transport-from-nuremberg-to-hamburg/",
+   "title": "Emirates Shipping Line expands India–Red Sea network with IRC3 service",
+   "link": "https://container-news.com/emirates-shipping-line-expands-india-red-sea-network-with-irc3-service/",
    "source": "Container News",
-   "date": "2026-12-08T16:00:29+00:00"
+   "date": "2026-12-09T09:00:47+00:00"
   },
   {
-   "title": "5 trends shaping today’s restaurant supply chains",
-   "link": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-08T15:00:00+00:00"
+   "title": "Trusting AI With Food Safety Training",
+   "link": "https://www.supplychainbrain.com/blogs/think-tank/blog/16580519/trusting-ai-with-food-safety-training",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-09T08:00:00+00:00"
   },
   {
-   "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
-   "link": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
+   "title": "Panama’s SSA Marine MIT marks 3m teu milestone",
+   "link": "https://www.seatrade-maritime.com/ports-logistics/panama-s-ssa-marine-mit-marks-3m-teu-milestone",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-09T07:51:04+00:00"
+  },
+  {
+   "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
+   "link": "https://gcaptain.com/trafigura-posts-record-profit-as-hormuz-crisis-reshapes-global-shipping/",
    "source": "gCaptain",
-   "date": "2026-12-08T13:20:20+00:00"
-  },
-  {
-   "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
-   "link": "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/",
-   "source": "The Loadstar",
-   "date": "2026-12-08T13:06:59+00:00"
+   "date": "2026-12-08T23:07:07+00:00"
   }
  ]
 }
