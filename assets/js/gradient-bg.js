@@ -12,7 +12,9 @@
   if (!gl) return;
 
   var COLORS = ['#554226', '#03162D', '#002027', '#020210', '#02152A'];
-  var SPEED = 2, WAVE_AMP = 8, WAVE_FX = 1, WAVE_FY = 3, GRAIN = 0.175, SCALE = 0.5;   // SCALE: render at half size, CSS scales up
+  var SPEED = 2, WAVE_AMP = 8, WAVE_FX = 1, WAVE_FY = 3, GRAIN = 0.175, SCALE = 0.5;   // SCALE: render at half size on desktop, CSS scales up
+  var PHONE = window.matchMedia && window.matchMedia('(max-width: 900px)').matches;
+  if (PHONE) { SCALE = Math.min(window.devicePixelRatio || 1, 2) * 0.6; GRAIN *= 0.55; }   // phones: sharper render, finer grain (no chunky blocks)
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
@@ -61,9 +63,16 @@
   document.documentElement.classList.add('has-grad-bg');
 
   var t = 0, last = 0, raf = 0, on = false;
+  var lastW = 0, cssH = 0;
   function size() {
-    cv.width = Math.max(1, Math.round(window.innerWidth * SCALE));
-    cv.height = Math.max(1, Math.round(window.innerHeight * SCALE));
+    var w = window.innerWidth, h = window.innerHeight;
+    // Phones show/hide the address bar while scrolling, which fires resize. Rebuilding the canvas each time
+    // made the background jump; keep the tallest height for the same width and only rebuild on real changes.
+    if (w === lastW && h <= cssH && cssH - h < 200) { place(); return; }
+    cssH = w === lastW ? Math.max(cssH, h) : h; lastW = w;
+    cv.style.height = cssH + 'px';
+    cv.width = Math.max(1, Math.round(w * SCALE));
+    cv.height = Math.max(1, Math.round(cssH * SCALE));
     gl.viewport(0, 0, cv.width, cv.height); gl.uniform2f(U.uRes, cv.width, cv.height);
     place(); draw();
   }
@@ -78,7 +87,7 @@
     raf = 0;
     if (!on || document.hidden) { last = 0; return; }
     var dt = last ? Math.min(0.05, (now - last) / 1000) : 1 / 60; last = now;
-    t += dt * SPEED; draw();
+    t += dt * SPEED; place(); draw();   // place() every frame so the fade edge tracks touch scrolling smoothly
     raf = requestAnimationFrame(frame);
   }
   function wake() { if (!reduce && !raf && on && !document.hidden) raf = requestAnimationFrame(frame); }
