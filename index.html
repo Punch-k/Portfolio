@@ -229,6 +229,9 @@
     @media (max-width: 600px) {
       .pulse-wire-tag { padding-left: 1.4rem; }
     }
+    /* Hero copy + buttons share the About section's left edge (set by script below) */
+    #section-intro { padding-left: var(--about-x, clamp(1.5rem, 5vw, 3rem)); }
+    #pulse-wire .pulse-wire-tag { padding-left: var(--wire-x, clamp(1.5rem, 5vw, 3rem)); }
     /* ── About: achievement numbers (moved from the old stat strip) ── */
     .proof-row { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 1.6rem 0 1.2rem; padding: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
     .proof-row li { display: flex; flex-direction: column; gap: .2rem; padding: .9rem .9rem .9rem 0; font-size: .58rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); line-height: 1.35; }
@@ -1299,11 +1302,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         <li>Leadership: Program Management, Change Management, Sales Operation Process Improvement, Stakeholder Alignment, Agile (Certified), Scrum (Certified), Waterfall PM</li>
   </ul>
 </section>
-<!-- Market trends wire (moved below Skills) -->
-  <div class="pulse-wire" id="pulse-wire" aria-label="Supply chain trends: latest headlines">
-    <span class="pulse-wire-tag"><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg>Supply Chain Trends |</span>
-    <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
-  </div>
     <!-- ── Quote ─── --> 
 <!-- Quote muted
 <div class="agency-quote-section" id="agency-quote" aria-hidden="true" style="margin: 2rem auto; display: flex; justify-content: center; text-align: center; width: 100%;"> 
@@ -1421,6 +1419,11 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     </div>
   </div>
 </section>   
+<!-- Market trends wire (below Contact FAQ) -->
+  <div class="pulse-wire" id="pulse-wire" aria-label="Supply chain trends: latest headlines">
+    <span class="pulse-wire-tag"><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg>Supply Chain Trends |</span>
+    <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
+  </div>
 
 <!-- ── FOOTER ─────────────────────────────────────────── -->
 <dialog id="req-dialog" class="req-dialog" aria-labelledby="req-heading">
@@ -1847,5 +1850,19 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 })();
 </script>
 <script defer src="assets/js/gradient-bg.js?v=2"></script>
+<script>
+/* Align the hero copy with the About section's content edge at every width */
+(function () {
+  var ref = document.querySelector('#scrub-section .about-head-row'), root = document.documentElement;
+  if (!ref) return;
+  var wire = document.getElementById('pulse-wire');
+  function set() {
+    var x = Math.round(ref.getBoundingClientRect().left);
+    root.style.setProperty('--about-x', x + 'px');
+    if (wire) root.style.setProperty('--wire-x', Math.max(0, x - Math.round(wire.getBoundingClientRect().left)) + 'px');
+  }
+  set(); window.addEventListener('resize', set, { passive: true }); window.addEventListener('load', set);
+})();
+</script>
 </body>
 </html>
