@@ -354,10 +354,11 @@
     .dash-table .dash-na { color: var(--muted); font-size: .85em; }
     /* Dashboards and Code: short industry phrase under each project title (same look as the case-card subtitles) */
     .dash-table .dash-sub { display: block; margin-top: .2rem; font-family: var(--display); font-style: italic; font-size: .98rem; line-height: 1.3; color: var(--gold); }
-  /* Moving gradient behind everything after About (assets/js/gradient-bg.js) */
+  /* Moving gradient behind About and everything after it (assets/js/gradient-bg.js) */
   #grad-bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none;
     -webkit-mask-image: linear-gradient(to bottom, transparent var(--grad-top, 100vh), #000 calc(var(--grad-top, 100vh) + 160px));
             mask-image: linear-gradient(to bottom, transparent var(--grad-top, 100vh), #000 calc(var(--grad-top, 100vh) + 160px)); }
+  html.has-grad-bg #scrub-section { position: relative; z-index: 2; }
   html.has-grad-bg #section-cases, html.has-grad-bg #gtm-simulators, html.has-grad-bg #section-skills,
   html.has-grad-bg #section-get-in-touch, html.has-grad-bg footer.site-footer { background: transparent; }
   </style>
@@ -1843,6 +1844,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(align);
 })();
 </script>
-<script defer src="assets/js/gradient-bg.js?v=1"></script>
+<script defer src="assets/js/gradient-bg.js?v=2"></script>
 </body>
 </html>

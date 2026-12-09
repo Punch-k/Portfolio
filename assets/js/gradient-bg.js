@@ -2,10 +2,10 @@
    Written for this site (no third-party code): one WebGL fragment shader on a fixed canvas.
    Colours: bronze #554226 drifting through deep navies (#03162D, #002027, #020210, #02152A),
    slow wave motion, a light film grain, and an offset that follows the page scroll.
-   Starts at the top border of Case Studies (CSS mask, var --grad-top); pauses when the tab is hidden
+   Starts at the top of About (#scrub-section) (CSS mask, var --grad-top); pauses when the tab is hidden
    or the section is above the screen; one still frame for reduced motion; plain dark background if no WebGL. */
 (function () {
-  var start = document.getElementById('section-cases');
+  var start = document.getElementById('scrub-section');
   if (!start) return;
   var cv = document.createElement('canvas');
   var gl = cv.getContext('webgl', { alpha: false, antialias: false, depth: false, stencil: false, preserveDrawingBuffer: false });
