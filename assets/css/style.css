@@ -156,8 +156,9 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 .nav-logo span { color: var(--gold); }
 /* Tagline under the name in the header (all pages) */
 .nav-logo { display: inline-block; line-height: 1.1; }
-.nav-logo .nav-tag { display: block; margin-top: .3rem; font-family: var(--sans, 'DM Sans', sans-serif); font-size: .5rem; font-weight: 400; letter-spacing: .2em !important; color: rgba(201,168,76,.85); white-space: nowrap; }
-@media (max-width: 600px) { .nav-logo .nav-tag { font-size: .4rem; letter-spacing: .1em !important; } }
+.nav-logo .nav-tag { display: block; margin-top: .3rem; font-family: var(--sans, 'DM Sans', sans-serif); font-size: .42rem; font-weight: 400; letter-spacing: .16em !important; color: rgba(201,168,76,.85); white-space: nowrap;
+  text-align: justify; text-align-last: justify; } /* spread to exactly the width of the name above */
+@media (max-width: 600px) { .nav-logo .nav-tag { font-size: .36rem; letter-spacing: .08em !important; margin-top: .2rem; } }
 .nav-logo:hover { opacity: .65; }
 .nav-links { display: flex; gap: 2.5rem; list-style: none; margin-left: auto; margin-right: 2.5rem; } /* links sit just left of Let's Connect */
 .nav-links a { font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(237,233,224,.35); text-decoration: none; transition: color .2s; position: relative; }
