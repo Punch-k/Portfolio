@@ -192,6 +192,7 @@
     gtag('js', new Date());
     gtag('config', 'G-KE4GVETS40');
   </script>
+<link rel="stylesheet" href="assets/css/supply-trends.css">
 </head>
 <body class="case-page">
 
@@ -518,16 +519,15 @@
     </div>
 </section>
 
-<footer class="site-footer" role="contentinfo">
+<footer class="site-footer has-trends" role="contentinfo">
   <div class="footer-left">
-    <span class="ft-logo">ENGINEER 2020 | MBA 2026 </span>
+    <span class="ft-logo">ENGINEER 2020 | MBA 2026 <span class="ft-sep" aria-hidden="true">|</span></span>
   </div>
-  <nav class="footer-links" aria-label="Footer links">
-    <a href="mailto:p.kokkalemada@gmail.com" class="ft-link">E-MAIL</a>
-    <a href="https://linkedin.com/in/prapanchkokkalemada/" class="ft-link" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
-    <a href="https://broad.campusgroups.com/gscma/events/" class="ft-link" target="_blank" rel="noopener noreferrer">🏅&nbsp;GSCMA</a>
-    <button class="ft-top-btn" id="footer-top-btn" aria-label="Scroll to top of page" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Top</button>
-  </nav>
+  <!-- Supply Trends marquee (same as the homepage footer) -->
+  <div class="pulse-wire" id="pulse-wire" aria-label="Supply trends: latest supply chain headlines">
+    <span class="pulse-wire-tag"><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg>Supply Trends |</span>
+    <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
+  </div>
 </footer>
 
 <script>
@@ -708,5 +708,6 @@
         menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
     })();
 </script>
+<script defer src="assets/js/supply-trends.js"></script>
 </body>
 </html>

@@ -1,0 +1,19 @@
+/* Supply Trends footer marquee for the case pages (same look as the homepage footer). */
+footer.site-footer.has-trends { flex-wrap: nowrap; justify-content: flex-start; gap: .9rem; padding-left: var(--ft-x, 2rem); padding-right: var(--ft-x, 2rem); }
+footer.site-footer.has-trends .footer-left { flex: none; }
+footer.site-footer.has-trends .ft-sep { margin-left: .6rem; }
+.pulse-wire { position: relative; flex: 1 1 0; min-width: 0; display: flex; align-items: center; opacity: 0; transition: opacity .6s; }
+.pulse-wire.show { opacity: 1; }
+.pulse-wire-ico { color: var(--gold); flex: none; }
+.pulse-wire-tag { display: inline-flex; align-items: center; gap: .5rem; flex: none; padding: .8rem .9rem .8rem 0; font-size: .82rem; color: #EDE9E0; font-weight: 700; white-space: nowrap; }
+.pulse-wire-view { position: relative; flex: 1; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); }
+.pulse-track { display: flex; width: max-content; animation: wire var(--dur, 90s) linear infinite; }
+.pulse-wire:hover .pulse-track, .pulse-wire:focus-within .pulse-track { animation-play-state: paused; }
+@keyframes wire { to { transform: translateX(-50%); } }
+.pulse-item { display: inline-flex; align-items: baseline; gap: .6rem; padding: .8rem 1.6rem; white-space: nowrap; text-decoration: none; color: rgba(237,233,224,.8); font-size: .82rem; transition: color .2s; }
+.pulse-item:hover, .pulse-item:focus-visible { color: var(--gold); }
+.pulse-item span { font-size: .56rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); opacity: .85; }
+.pulse-item time { font-size: .62rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .pulse-track { animation: none; } .pulse-wire-view { overflow-x: auto; } }
+@media (max-width: 900px) { .pulse-item { font-size: .78rem; padding: .75rem 1.1rem; } }
+@media (max-width: 600px) { footer.site-footer.has-trends { flex-direction: column; align-items: stretch; } footer.site-footer.has-trends .ft-sep { display: none; } }
