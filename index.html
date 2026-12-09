@@ -210,7 +210,8 @@
       background: none;
       opacity: 0; transition: opacity .9s 1.6s; }
     .pulse-wire.show { opacity: 1; }
-    .pulse-wire-tag { flex: none; padding: .8rem 1rem .8rem clamp(1.5rem, 5vw, 3rem); font-size: .82rem; color: var(--cream, #EDE9E0); font-weight: 700; white-space: nowrap; }
+    .pulse-wire-ico { color: var(--gold); flex: none; }
+    .pulse-wire-tag { display: inline-flex; align-items: center; gap: .5rem; flex: none; padding: .8rem 1rem .8rem clamp(1.5rem, 5vw, 3rem); font-size: .82rem; color: var(--cream, #EDE9E0); font-weight: 700; white-space: nowrap; }
     .pulse-wire-view { position: relative; flex: 1; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); }
     .pulse-track { display: flex; width: max-content; animation: wire var(--dur, 90s) linear infinite; }
     .pulse-wire:hover .pulse-track, .pulse-wire:focus-within .pulse-track { animation-play-state: paused; }
@@ -1300,7 +1301,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 </section>
 <!-- Market trends wire (moved below Skills) -->
   <div class="pulse-wire" id="pulse-wire" aria-label="Supply chain trends: latest headlines">
-    <span class="pulse-wire-tag">Supply Chain Trends |</span>
+    <span class="pulse-wire-tag"><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg>Supply Chain Trends |</span>
     <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
   </div>
     <!-- ── Quote ─── --> 
