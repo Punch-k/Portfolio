@@ -494,7 +494,9 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 .wk, .wk *, [data-wk-open] { -webkit-tap-highlight-color: transparent; }
 .wk :focus:not(:focus-visible), [data-wk-open]:focus:not(:focus-visible) { outline: none; }
 .wk :focus-visible, [data-wk-open]:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-.wk-right { flex-basis: 100%; }
+.wk-right { flex-basis: auto; margin-left: auto; align-self: center; }   /* tabs sit on the name's line, right side */
+@media (min-width: 1000px) { .wk-head { flex-wrap: nowrap; align-items: center; padding-bottom: 1.3rem; border-bottom: 1px solid var(--line); } .wk-title { font-size: 1.85rem; } .wk-tab { white-space: nowrap; padding: .6rem .8rem; letter-spacing: .08em; } }
+@media (min-width: 701px) and (max-width: 999px) { .wk-right { flex-basis: 100%; margin-left: 0; } }
 .wk-close { position: absolute; top: 1.4rem; right: 1.6rem; z-index: 3; background: var(--bg2); }
 @media (max-width: 700px) { .wk-head { padding-right: 1.25rem; } .wk-close { top: 1.1rem; right: 1.1rem; } }
 
@@ -1669,7 +1671,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     <header class="wk-head">
       <div>
         <h2 class="wk-title" id="wk-title">Prapanch <em>(Punch)</em> Kokkalemada</h2>
-        <ul class="wk-creds" aria-label="Credentials"><li>MBA - SCMP</li><li>Engineer</li></ul>
       </div>
       <div class="wk-right">
         <div class="wk-tabs" role="tablist" aria-label="Work sections">
