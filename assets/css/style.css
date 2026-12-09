@@ -155,7 +155,7 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 }
 .nav-logo span { color: var(--gold); }
 .nav-logo:hover { opacity: .65; }
-.nav-links { display: flex; gap: 2.5rem; list-style: none; }
+.nav-links { display: flex; gap: 2.5rem; list-style: none; margin-left: auto; margin-right: 2.5rem; } /* links sit just left of Let's Connect */
 .nav-links a { font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(237,233,224,.35); text-decoration: none; transition: color .2s; position: relative; }
 .nav-links a::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 1px; background: var(--gold); transition: width .32s var(--ease); }
 .nav-links a:hover, .nav-links a.act { color: var(--fg); }
