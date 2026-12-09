@@ -207,15 +207,15 @@
     /* Wire: full-bleed strip between Skills and Contact */
     section#section-intro { padding-bottom: 4.4rem; } /* room for the wire pinned to the hero's bottom edge */
     .pulse-wire { position: relative; z-index: 2; display: flex; align-items: center;
-      background: rgba(10,11,13,.6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      background: none;
       opacity: 0; transition: opacity .9s 1.6s; }
     .pulse-wire.show { opacity: 1; }
-    .pulse-wire-tag { flex: none; padding: .8rem 1rem .8rem clamp(1.5rem, 5vw, 3rem); font-size: .58rem; letter-spacing: .22em; text-transform: uppercase; color: var(--bg); background: var(--gold); font-weight: 500; }
+    .pulse-wire-tag { flex: none; padding: .8rem 1rem .8rem clamp(1.5rem, 5vw, 3rem); font-size: .82rem; color: var(--cream, #EDE9E0); font-weight: 700; white-space: nowrap; }
     .pulse-wire-view { position: relative; flex: 1; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 92%, transparent); }
     .pulse-track { display: flex; width: max-content; animation: wire var(--dur, 90s) linear infinite; }
     .pulse-wire:hover .pulse-track, .pulse-wire:focus-within .pulse-track { animation-play-state: paused; }
     @keyframes wire { to { transform: translateX(-50%); } }
-    .pulse-item { display: inline-flex; align-items: baseline; gap: .6rem; padding: .8rem 1.6rem; white-space: nowrap; text-decoration: none; color: rgba(237,233,224,.8); font-size: .82rem; border-right: 1px solid var(--line); transition: color .2s; }
+    .pulse-item { display: inline-flex; align-items: baseline; gap: .6rem; padding: .8rem 1.6rem; white-space: nowrap; text-decoration: none; color: rgba(237,233,224,.8); font-size: .82rem; transition: color .2s; }
     .pulse-item:hover, .pulse-item:focus-visible { color: var(--gold); }
     .pulse-item span { font-size: .56rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); opacity: .85; }
     .pulse-item time { font-size: .62rem; color: var(--muted); }
@@ -1299,8 +1299,8 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   </ul>
 </section>
 <!-- Market trends wire (moved below Skills) -->
-  <div class="pulse-wire" id="pulse-wire" aria-label="Market trends: latest supply chain headlines">
-    <span class="pulse-wire-tag">Market Trends</span>
+  <div class="pulse-wire" id="pulse-wire" aria-label="Supply chain trends: latest headlines">
+    <span class="pulse-wire-tag">Supply Chain Trends |</span>
     <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
   </div>
     <!-- ── Quote ─── --> 
