@@ -3,32 +3,24 @@ const isDesktop = window.matchMedia("(hover: hover) and (pointer: fine)").matche
 
 // 1. PRELOADER & HERO REVEAL
 (function initPreloader() {
-    let loadProgress = 0;
-    const ltext = document.getElementById('ltext');
+    // Close the loading screen as soon as the page has actually loaded: at least 0.5 s so it doesn't flash,
+    // never more than 3 s even if a slow image or embed holds up the load event.
     const preloader = document.getElementById('preloader');
-
-    if (!preloader) return; 
-
-    const loadInterval = setInterval(() => {
-        // Randomizes the loading speed for a realistic feel
-        loadProgress += Math.floor(Math.random() * 6) + 1; 
-        
-        if (loadProgress >= 100) {
-            loadProgress = 100;
-            clearInterval(loadInterval);
-            
-            // Wait slightly at 100% so it doesn't instantly vanish
-            setTimeout(() => {
-                document.body.classList.add('loaded');
-                revealHero(); // THE FIX: This triggers the text animation
-            }, 600); 
-        }
-        
-        // Silently updates the hidden counter 
-        if (ltext) {
-            ltext.textContent = (loadProgress < 10 ? '0' : '') + loadProgress + '%';
-        }
-    }, 150);
+    if (!preloader) return;
+    const ltext = document.getElementById('ltext');
+    const started = performance.now();
+    let finished = false;
+    function finish() {
+        if (finished) return;
+        finished = true;
+        if (ltext) ltext.textContent = '100%';
+        document.body.classList.add('loaded');
+        revealHero();
+    }
+    function whenLoaded() { setTimeout(finish, Math.max(0, 500 - (performance.now() - started))); }
+    if (document.readyState === 'complete') whenLoaded();
+    else window.addEventListener('load', whenLoaded, { once: true });
+    setTimeout(finish, 3000);
 })();
 
 function revealHero() {
