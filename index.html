@@ -204,9 +204,9 @@
     .proj-logo img { width: 100%; height: 100%; display: block; object-fit: cover; }
     .proj-tile:hover .proj-logo, .proj-tile:focus-visible .proj-logo { transform: rotate(0) scale(1.1); box-shadow: 0 0 0 1px rgba(201,168,76,.8), 0 0 22px rgba(201,168,76,.45), 0 12px 26px rgba(0,0,0,.5); }
     .pulse-tile.skel .pulse-val { color: transparent; background: rgba(255,255,255,.06); border-radius: 4px; width: 60%; }
-    /* Wire: full-bleed strip between Skills and Contact */
+    /* Wire: full-bleed strip at the bottom of the hero, inside the photo fade */
     section#section-intro { padding-bottom: 4.4rem; } /* room for the wire pinned to the hero's bottom edge */
-    .pulse-wire { position: relative; z-index: 2; display: flex; align-items: center;
+    .pulse-wire { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: flex; align-items: center;
       background: none;
       opacity: 0; transition: opacity .9s 1.6s; }
     .pulse-wire.show { opacity: 1; }
@@ -625,6 +625,11 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       <a class="pulse-tile proj-tile" role="listitem" href="https://thecasingstudio.com/" target="_blank" rel="noopener noreferrer"><span class="pulse-val proj-name">The Casing Studio</span><span class="proj-logo"><img src="assets/img/logos/projects/casing-studio.png" alt="" width="46" height="46" loading="lazy"></span><span class="pulse-meta">Consulting case practice with 1:1 sessions</span></a>
     </div>
   </aside>
+  <!-- Market trends wire (bottom of the hero, where the photo fades) -->
+  <div class="pulse-wire" id="pulse-wire" aria-label="Supply trends: latest supply chain headlines">
+    <span class="pulse-wire-tag"><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg>Supply Trends |</span>
+    <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
+  </div>
 </section>
 
 <!-- Old achievement strip (numbers now live in About as .proof-row); restore by removing the comment markers.
@@ -1422,11 +1427,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     </div>
   </div>
 </section>   
-<!-- Market trends wire (below Contact FAQ) -->
-  <div class="pulse-wire" id="pulse-wire" aria-label="Supply chain trends: latest headlines">
-    <span class="pulse-wire-tag"><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg>Supply Chain Trends |</span>
-    <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
-  </div>
 
 <!-- ── FOOTER ─────────────────────────────────────────── -->
 <dialog id="req-dialog" class="req-dialog" aria-labelledby="req-heading">
