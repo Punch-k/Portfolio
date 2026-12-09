@@ -145,9 +145,9 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 #mainnav { position: fixed; top: 0; left: 0; right: 0; z-index: 500; padding: 1.65rem 3rem; display: flex; justify-content: space-between; align-items: center; transition: background .45s, backdrop-filter .45s, padding .4s; }
 #mainnav.stk { background: rgba(10,11,13,.88); backdrop-filter: blur(20px); padding: 1rem 3rem; border-bottom: 1px solid var(--line); }
 .nav-logo {
-  font-family: 'Times New Roman', Times, serif !important;
-  font-weight: 600 !important;
-  font-size: 1.3rem;
+  font-family: 'EB Garamond', Georgia, serif !important; /* same logo as the SCM Compendium */
+  font-weight: 700 !important;
+  font-size: 1.05rem;
   letter-spacing: 0.05em !important;
   text-decoration: none;
   color: #fff;
@@ -156,8 +156,8 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 .nav-logo span { color: var(--gold); }
 /* Tagline under the name in the header (all pages) */
 .nav-logo { display: inline-block; line-height: 1.1; }
-.nav-logo .nav-tag { display: block; margin-top: .2rem; font-family: var(--sans, 'DM Sans', sans-serif); font-size: .42rem; font-weight: 400; letter-spacing: .16em !important; color: rgba(201,168,76,.85); white-space: nowrap; text-align: left; }
-@media (max-width: 600px) { .nav-logo .nav-tag { font-size: .36rem; letter-spacing: .08em !important; margin-top: .2rem; } }
+.nav-logo .nav-tag { display: block; margin-top: .2rem; font-family: var(--sans, 'DM Sans', sans-serif); font-size: .5rem; font-weight: 400; letter-spacing: .16em !important; color: rgba(201,168,76,.85); white-space: nowrap; text-align: left; }
+@media (max-width: 600px) { .nav-logo .nav-tag { font-size: .4rem; letter-spacing: .1em !important; margin-top: .2rem; } }
 .nav-logo:hover { opacity: .65; }
 .nav-links { display: flex; gap: 2.5rem; list-style: none; margin-left: auto; margin-right: 2.5rem; } /* links sit just left of Let's Connect */
 .nav-links a { font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(237,233,224,.35); text-decoration: none; transition: color .2s; position: relative; }
@@ -828,7 +828,7 @@ a.word-link { color: var(--gold); text-decoration: underline; text-decoration-th
 a.word-link:hover, a.word-link:focus-visible { color: var(--fg); text-decoration-color: var(--gold); }
 
 /* Phones: keep the name on one line so the header stays slim (was two lines, 95px tall) */
-@media (max-width: 480px) { #mainnav .nav-logo { font-size: 1.02rem; white-space: nowrap; letter-spacing: .03em; } }
+@media (max-width: 480px) { #mainnav .nav-logo { font-size: .95rem; white-space: nowrap; letter-spacing: .04em; } }
 
 /* ─── MOBILE CONSISTENCY PASS (2026-11-20) ───────────────────────
    One spacing rhythm on phones for every page that loads this file. */

@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css?v=16">
+  <link rel="stylesheet" href="assets/css/style.css?v=17">
 
   <style>
     :root {
@@ -57,13 +57,14 @@
        for its photo grid, so the shared rem-based #mainnav rules would shrink to nothing here. */
     #mainnav { padding: 26px 48px; background: rgba(10,11,13,.88); backdrop-filter: blur(20px); border-bottom: 1px solid var(--line); } /* the photo canvas never scrolls, so keep the dark bar on */
     #mainnav.stk { padding: 16px 48px; }
-    #mainnav .nav-logo { font-size: 21px; }
+    #mainnav .nav-logo { font-size: 16.8px; }
+    #mainnav .nav-logo .nav-tag { font-size: 8px; margin-top: 3.2px; }
     #mainnav .nav-links { gap: 40px; margin: 0 40px 0 auto; padding: 0; }
     #mainnav .nav-links a { font-size: 10.4px; }
     #mainnav .nav-cta { font-size: 10.4px; padding: 8px 19px; }
     @media (max-width: 900px) { #mainnav { padding: 18px 22px; } #mainnav.stk { padding: 13px 22px; } }
     @media (max-width: 600px) { #mainnav { padding: 15px 18px; } }
-    @media (max-width: 480px) { #mainnav .nav-logo { font-size: 16px; } }
+    @media (max-width: 480px) { #mainnav .nav-logo { font-size: 15.2px; } #mainnav .nav-logo .nav-tag { font-size: 6.4px; } }
 
     #hero {
       width: 100%;
