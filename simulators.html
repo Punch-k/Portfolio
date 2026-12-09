@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css?v=15">
+    <link rel="stylesheet" href="assets/css/style.css?v=16">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-KE4GVETS40"></script>
     <script>
@@ -36,6 +36,15 @@
         .sim-page-breadcrumbs a { color: var(--gold); text-decoration: none; }
         .sim-page-hero h1 { font-family: var(--display); font-size: clamp(2.5rem, 6vw, 4.5rem); color: var(--fg); margin: 0 0 1rem; line-height: 1.05; }
         .sim-page-hero h1 em { color: var(--gold); font-style: italic; }
+.sim-hero-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem 2.5rem; flex-wrap: nowrap; margin-bottom: 1rem; }
+.sim-hero-row h1 { flex: 1 1 auto; min-width: 0; }
+.sim-hero-link { flex: none; margin-bottom: .6rem; }
+@media (max-width: 700px) { .sim-hero-row { flex-wrap: wrap; align-items: flex-start; } .sim-hero-link { margin-bottom: 0; } }
+.sim-hero-row h1 { margin-bottom: 0 !important; }
+.sim-hero-link { display: inline-flex; flex-direction: column; gap: .3rem; padding: .85rem 1.2rem; border: 1px solid rgba(201,168,76,.55); border-radius: 4px; color: var(--gold); text-decoration: none; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; transition: background .25s, color .25s; }
+.sim-hero-link small { font-size: .62rem; letter-spacing: .08em; text-transform: none; color: rgba(237,233,224,.55); }
+.sim-hero-link:hover, .sim-hero-link:focus-visible { background: var(--gold); color: #0a0b0d; }
+.sim-hero-link:hover small, .sim-hero-link:focus-visible small { color: #0a0b0d; }
         .sim-page-hero p { font-size: 1.05rem; color: rgba(237,233,224,0.6); max-width: 700px; line-height: 1.7; font-weight: 300; }
     </style>
   <!-- SEO (search and sharing) -->
@@ -154,7 +163,10 @@
 
 <div class="sim-page-hero">
     <div class="sim-page-breadcrumbs"><a href="index.html">Portfolio</a> / Simulators</div>
-    <h1>Interactive <em>Operations Models.</em></h1>
+    <div class="sim-hero-row">
+        <h1>Interactive <em>Operations Models.</em></h1>
+        <a class="sim-hero-link" href="scm-compendium.html">Supply Chain Compendium ↗<small>Fundamentals · Design · Dynamics study notes</small></a>
+    </div>
     <p>Three real-world decisions, built as live models. Change any number and watch the answer move. Pick one below, or play the full 12-week network game.</p>
 </div>
 

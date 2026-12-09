@@ -156,8 +156,7 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 .nav-logo span { color: var(--gold); }
 /* Tagline under the name in the header (all pages) */
 .nav-logo { display: inline-block; line-height: 1.1; }
-.nav-logo .nav-tag { display: block; margin-top: .3rem; font-family: var(--sans, 'DM Sans', sans-serif); font-size: .42rem; font-weight: 400; letter-spacing: .16em !important; color: rgba(201,168,76,.85); white-space: nowrap;
-  text-align: justify; text-align-last: justify; } /* spread to exactly the width of the name above */
+.nav-logo .nav-tag { display: block; margin-top: .2rem; font-family: var(--sans, 'DM Sans', sans-serif); font-size: .42rem; font-weight: 400; letter-spacing: .16em !important; color: rgba(201,168,76,.85); white-space: nowrap; text-align: left; }
 @media (max-width: 600px) { .nav-logo .nav-tag { font-size: .36rem; letter-spacing: .08em !important; margin-top: .2rem; } }
 .nav-logo:hover { opacity: .65; }
 .nav-links { display: flex; gap: 2.5rem; list-style: none; margin-left: auto; margin-right: 2.5rem; } /* links sit just left of Let's Connect */
