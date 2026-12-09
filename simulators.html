@@ -38,11 +38,11 @@
         .sim-page-hero h1 em { color: var(--gold); font-style: italic; }
 .sim-hero { min-height: 75vh; display: flex; align-items: center; justify-content: center; text-align: center; position: relative; padding: 7rem 2rem 4rem; border-bottom: 1px solid var(--line, rgba(237,233,224,.1)); overflow: hidden; }
 .sim-hero-bg { position: absolute; inset: 0; overflow: hidden; opacity: 0; animation: simFade 2s ease-out forwards; -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent); }
-.sim-hero-content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; max-width: 900px; }
+.sim-hero-content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; max-width: 1100px; }
 .sim-hero-crumbs { display: flex; gap: .5rem; color: rgba(237,233,224,0.6); font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; margin-bottom: 2rem; }
 .sim-hero-crumbs a { color: var(--gold); text-decoration: none; }
-.sim-hero h1 { font-family: var(--display); font-size: clamp(3.2rem, 7vw, 6.5rem); color: var(--gold); margin: 0; line-height: 1; }
-.sim-hero p { font-size: 1.2rem; max-width: 680px; margin: 2rem 0 0; line-height: 1.8; color: var(--fg); font-weight: 300; }
+.sim-hero h1 { font-family: var(--display); font-size: clamp(2.2rem, 6.4vw, 5.6rem); white-space: nowrap; color: var(--gold); margin: 0; line-height: 1; }
+.sim-hero p { font-size: 1.2rem; max-width: 748px; margin: 2rem 0 0; line-height: 1.8; color: var(--fg); font-weight: 300; }
 .sim-hero-res { margin-top: 2.2rem; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(237,233,224,.65); text-decoration: none; }
 .sim-hero-res span { color: var(--gold); border-bottom: 1px solid rgba(201,168,76,.45); padding-bottom: 2px; transition: border-color .25s; }
 .sim-hero-res b { display: inline-block; color: var(--gold); font-weight: 400; transition: transform .25s; }
@@ -50,7 +50,7 @@
 .sim-anim { opacity: 0; transform: translateY(24px); animation: simUp 1s cubic-bezier(.2,.7,.2,1) forwards; }
 .sim-anim:nth-child(2) { animation-delay: .2s; } .sim-anim:nth-child(3) { animation-delay: .4s; } .sim-anim:nth-child(4) { animation-delay: .6s; }
 @keyframes simUp { to { opacity: 1; transform: none; } } @keyframes simFade { to { opacity: 1; } }
-@media (max-width: 768px) { .sim-hero { min-height: 70vh; padding: 6rem 1.2rem 3rem; } .sim-hero p { font-size: 1.05rem; } .sim-hero-res { font-size: .72rem; line-height: 1.9; } }
+@media (max-width: 768px) { .sim-hero h1 { white-space: normal; } .sim-hero { min-height: 70vh; padding: 6rem 1.2rem 3rem; } .sim-hero p { font-size: 1.05rem; } .sim-hero-res { font-size: .72rem; line-height: 1.9; } }
 @media (prefers-reduced-motion: reduce) { .sim-anim, .sim-hero-bg { animation: none; opacity: 1; transform: none; } }
 
         .sim-page-hero p { font-size: 1.05rem; color: rgba(237,233,224,0.6); max-width: 700px; line-height: 1.7; font-weight: 300; }
@@ -173,7 +173,7 @@
     <div class="sim-hero-bg" data-pixel-bg></div>
     <div class="sim-hero-content">
         <div class="sim-hero-crumbs sim-anim"><a href="index.html">Portfolio</a> / Simulators</div>
-        <h1 class="sim-anim">INTERACTIVE OPERATIONS MODELS</h1>
+        <h1 class="sim-anim">INTERACTIVE OPERATIONS<br>MODELS</h1>
         <p class="sim-anim">Three real-world decisions, built as live models. Change any number and watch the answer move. Pick one below, or play the full 12-week network game.</p>
         <a class="sim-hero-res sim-anim" href="scm-compendium.html">Check out the comprehensive resource: <span>Supply Chain Compendium</span> <b aria-hidden="true">→</b></a>
     </div>
