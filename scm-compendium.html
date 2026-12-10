@@ -116,7 +116,7 @@
     .pk-foot a { color: #9C7C22; }
     @media (max-width: 600px) { .pk-logo small { display: none; } .pk-logo { font-size: .9rem; } }
     /* Phones: long inline formulas scroll within their own line instead of widening the page */
-    @media (max-width: 760px) { .katex { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; } html, body { overflow-x: hidden; } }
+    @media (max-width: 760px) { .katex { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; } html, body { overflow-x: clip; } }
     :root {
       --prose-size: 1.08rem;
     }
@@ -264,10 +264,15 @@
 
       <!-- Reading Controls -->
       <div class="flex items-center gap-1.5 sm:gap-2">
-        <div class="hidden sm:flex items-center border border-hairline dark:border-white/15 rounded-lg overflow-hidden">
-          <button id="font-dec" title="Decrease font size" class="px-2.5 py-1 text-xs font-mono hover:bg-navy-900/5 dark:hover:bg-white/10 transition">A-</button>
-          <button id="font-inc" title="Increase font size" class="px-2.5 py-1 text-xs font-mono border-l border-hairline dark:border-white/15 hover:bg-navy-900/5 dark:hover:bg-white/10 transition">A+</button>
+        <div class="flex items-center border border-hairline dark:border-white/15 rounded-lg overflow-hidden">
+          <button id="font-dec" title="Smaller text" aria-label="Smaller text" class="px-2.5 py-1 text-xs font-mono hover:bg-navy-900/5 dark:hover:bg-white/10 transition">A&minus;</button>
+          <button id="font-reset" title="Normal text size" aria-label="Normal text size" class="px-2.5 py-1 text-xs font-mono border-l border-hairline dark:border-white/15 hover:bg-navy-900/5 dark:hover:bg-white/10 transition">A</button>
+          <button id="font-inc" title="Larger text" aria-label="Larger text" class="px-2.5 py-1 text-xs font-mono border-l border-hairline dark:border-white/15 hover:bg-navy-900/5 dark:hover:bg-white/10 transition">A+</button>
         </div>
+        <button id="tts-open" title="Read aloud" aria-label="Read aloud" class="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium rounded-lg border border-hairline dark:border-white/15 text-slate-700 dark:text-slate-300 hover:bg-navy-900/5 dark:hover:bg-white/10 transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+          <span class="hidden sm:inline">Listen</span>
+        </button>
 
         <button id="focus-toggle" title="Toggle Focus Mode"
           class="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium rounded-lg border border-hairline dark:border-white/15 text-slate-700 dark:text-slate-300 hover:bg-navy-900/5 dark:hover:bg-white/10 transition">
@@ -1528,6 +1533,7 @@ $$\text{Return on revenue drivers: } \frac{COGS}{\text{Revenue}},\ \frac{R\&D}{\
       applyFont();
       document.getElementById('font-dec').addEventListener('click', () => { proseSize = Math.max(0.92, proseSize - 0.06); applyFont(); });
       document.getElementById('font-inc').addEventListener('click', () => { proseSize = Math.min(1.36, proseSize + 0.06); applyFont(); });
+      document.getElementById('font-reset').addEventListener('click', () => { proseSize = 1.08; applyFont(); });
 
       // 3. Focus Mode
       const focusBtn = document.getElementById('focus-toggle');
@@ -1644,6 +1650,103 @@ $$\text{Return on revenue drivers: } \frac{COGS}{\text{Revenue}},\ \frac{R\&D}{\
       sections.forEach(s => obs.observe(s));
     })();
   </script>
+<style>
+  .tts-bar { position: fixed; left: 50%; bottom: calc(1rem + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 70; display: none; align-items: center; gap: .35rem; padding: .45rem .55rem; background: #fff; border: 1px solid #E8E4DA; border-radius: .9rem; box-shadow: 0 18px 40px -16px rgba(21,23,28,.35); font-family: 'DM Sans', sans-serif; }
+  .tts-bar.on { display: flex; }
+  .tts-bar button { width: 2.4rem; height: 2.4rem; display: grid; place-items: center; border: 0; border-radius: .6rem; background: transparent; color: #15171C; cursor: pointer; }
+  .tts-bar button:hover { background: rgba(21,23,28,.06); }
+  .tts-bar #tts-play { background: #15171C; color: #fff; }
+  .tts-bar #tts-play:hover { background: #2A2D33; }
+  .tts-bar #tts-rate { width: auto; padding: 0 .55rem; font-family: 'JetBrains Mono', monospace; font-size: .72rem; color: #9C7C22; font-weight: 600; }
+  .tts-bar .tts-sep { width: 1px; height: 1.4rem; background: #E8E4DA; margin: 0 .15rem; }
+  .tts-bar .tts-where { max-width: 11rem; font-size: .72rem; color: #6B7079; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 .3rem; }
+  .tts-bar svg { width: 1.05rem; height: 1.05rem; }
+  .tts-now { background: rgba(201,168,76,.16); box-shadow: 0 0 0 .45rem rgba(201,168,76,.16); border-radius: .2rem; transition: background .2s; }
+  @media (max-width: 600px) { .tts-bar { left: .6rem; right: .6rem; transform: none; justify-content: space-between; } .tts-bar .tts-where { display: none; } }
+</style>
+<div class="tts-bar" id="tts-bar" role="region" aria-label="Read aloud controls">
+  <button id="tts-prev" title="Previous paragraph" aria-label="Previous paragraph"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+  <button id="tts-play" title="Play" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></button>
+  <button id="tts-next" title="Next paragraph" aria-label="Next paragraph"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+  <span class="tts-sep"></span>
+  <button id="tts-rate" title="Reading speed" aria-label="Reading speed">1×</button>
+  <span class="tts-where" id="tts-where"></span>
+  <button id="tts-close" title="Stop and close" aria-label="Stop and close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<script>
+  // Keep the reading toolbar (text size, Listen) visible under the site bar while scrolling
+  (function () { const pb = document.querySelector('.pk-bar'), hd = document.querySelector('header.sticky'); if (!pb || !hd) return;
+    const fit = () => { hd.style.top = pb.offsetHeight + 'px'; }; fit(); addEventListener('resize', fit); addEventListener('load', fit); })();
+  // Read aloud: browser speech, paragraph by paragraph, formulas spoken in words
+  (function () {
+    const synth = window.speechSynthesis, openBtn = document.getElementById('tts-open');
+    if (!synth || !window.SpeechSynthesisUtterance) { if (openBtn) openBtn.style.display = 'none'; return; }
+    const bar = document.getElementById('tts-bar'), playBtn = document.getElementById('tts-play'), where = document.getElementById('tts-where');
+    const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>', PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+    const RATES = [1, 1.25, 1.5, 0.85]; let rate = parseFloat(localStorage.getItem('scm-comp-rate') || '1');
+    let items = [], idx = -1, chunks = [], ci = 0, playing = false, token = 0, voice = null;
+    const pickVoice = () => { const v = synth.getVoices().filter(x => /^en/i.test(x.lang)); voice = v.find(x => /natural|google|online/i.test(x.name) && /en-(GB|US)/i.test(x.lang)) || v.find(x => /en-(GB|US)/i.test(x.lang)) || v[0] || null; };
+    pickVoice(); if (synth.onvoiceschanged !== undefined) synth.onvoiceschanged = pickVoice;
+    const GREEK = { alpha: 'alpha', beta: 'beta', gamma: 'gamma', sigma: 'sigma', mu: 'mu', lambda: 'lambda', phi: 'phi', tau: 'tau', pi: 'pi', Delta: 'change in', infty: 'infinity' };
+    function tex(t) {
+      let s = ' ' + t + ' ';
+      for (let i = 0; i < 4; i++) s = s.replace(/\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}/g, ' $1 over $2 ').replace(/\\sqrt\{([^{}]*)\}/g, ' square root of $1 ').replace(/\\text\{([^{}]*)\}/g, ' $1 ').replace(/\\(?:mathrm|operatorname|bar|hat)\{([^{}]*)\}/g, ' $1 ').replace(/\\underbrace\{([^{}]*)\}_\{[^{}]*\}/g, ' $1 ');
+      s = s.replace(/\\(alpha|beta|gamma|sigma|mu|lambda|phi|tau|pi|Delta|infty)\b/g, (m, g) => ' ' + GREEK[g] + ' ')
+        .replace(/\\times|\\cdot/g, ' times ').replace(/\\approx/g, ' approximately ').replace(/\\le(q)?\b/g, ' less than or equal to ').replace(/\\ge(q)?\b/g, ' at least ')
+        .replace(/\\to|\\rightarrow/g, ' to ').replace(/\\sum/g, ' sum of ').replace(/\\ln/g, ' log of ').replace(/\\log/g, ' log ').replace(/\\%/g, ' percent').replace(/\\\$/g, ' dollars ')
+        .replace(/\{,\}/g, ',').replace(/\^\{\s*\*\s*\}|\^\*/g, ' star ').replace(/\^2\b|\^\{2\}/g, ' squared ').replace(/\^\{([^{}]*)\}|\^(\w)/g, ' to the power $1$2 ')
+        .replace(/_\{([^{}]*)\}|_(\w)/g, ' $1$2 ').replace(/\\[a-zA-Z]+/g, ' ').replace(/[{}\\]/g, ' ').replace(/=/g, ' equals ').replace(/\s-\s|−/g, ' minus ').replace(/\+/g, ' plus ').replace(/\//g, ' over ').replace(/\s+/g, ' ');
+      return s.trim();
+    }
+    function speakText(el) {
+      const c = el.cloneNode(true);
+      c.querySelectorAll('.katex').forEach(k => { const a = k.querySelector('annotation'); k.replaceWith(document.createTextNode(' ' + (a ? tex(a.textContent) : k.textContent) + ' ')); });
+      c.querySelectorAll('svg, .sr-only, button').forEach(x => x.remove());
+      return c.textContent.replace(/\s+/g, ' ').replace(/·/g, ', ').trim();
+    }
+    function collect() {
+      const art = document.querySelector('.editorial-prose'); if (!art) return [];
+      return [...art.querySelectorAll('h2, h3, p, li, .sym-box dt, .sym-box dd, td, th')].filter(e => {
+        if (!e.offsetParent || e.closest('details:not([open]), figure, svg, .pk-photo')) return false;
+        if (e.matches('p, li') && e.querySelector('p, li')) return false;
+        if (e.matches('td, th') && e.closest('tr') && e !== e.closest('tr').firstElementChild) return false;
+        return speakText(e).length > 1;
+      }).map(e => e.matches('td, th') ? e.closest('tr') : e);
+    }
+    function split(t) { const out = []; t.replace(/([.!?;:]["')\]]*)\s+/g, '$1\u0001').split('\u0001').forEach(p => { p = p.trim(); if (!p) return; while (p.length > 220) { let k = p.lastIndexOf(',', 220); if (k < 60) k = p.lastIndexOf(' ', 220); out.push(p.slice(0, k + 1)); p = p.slice(k + 1).trim(); } if (p) out.push(p); }); return out; }
+    function mark() {
+      document.querySelectorAll('.tts-now').forEach(e => e.classList.remove('tts-now'));
+      const el = items[idx]; if (!el) return; el.classList.add('tts-now');
+      const r = el.getBoundingClientRect(); if (r.top < 130 || r.bottom > innerHeight - 110) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const h = [...document.querySelectorAll('.editorial-prose section[id] h3, .editorial-prose h2')].filter(x => /^\d/.test(x.textContent.trim())).filter(x => x === el || (x.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING)).pop(); where.textContent = h ? h.textContent.trim() : '';
+    }
+    function sayChunk(my) {
+      if (my !== token || !playing) return;
+      if (ci >= chunks.length) { go(idx + 1, true); return; }
+      const u = new SpeechSynthesisUtterance(chunks[ci]); u.rate = rate; u.lang = voice ? voice.lang : 'en-GB'; if (voice) u.voice = voice;
+      u.onend = () => { if (my === token) { ci++; sayChunk(my); } };
+      u.onerror = (e) => { if (my === token && e.error !== 'interrupted' && e.error !== 'canceled') { ci++; sayChunk(my); } };
+      synth.speak(u);
+    }
+    function go(i, keep) {
+      if (i < 0) i = 0; if (i >= items.length) { stopPlay(); return; }
+      idx = i; ci = 0; chunks = split(items[idx].matches('tr') ? [...items[idx].children].map(speakText).join('. ') : speakText(items[idx]));
+      mark(); token++; synth.cancel(); if (playing || keep) { playing = true; setBtn(); const my = token; setTimeout(() => sayChunk(my), 60); }
+    }
+    function firstVisible() { const i = items.findIndex(e => e.getBoundingClientRect().bottom > 140); return i < 0 ? 0 : i; }
+    function setBtn() { playBtn.innerHTML = playing ? PAUSE : PLAY; playBtn.title = playing ? 'Pause' : 'Play'; playBtn.setAttribute('aria-label', playBtn.title); }
+    function stopPlay() { playing = false; token++; synth.cancel(); setBtn(); }
+    function start() { items = collect(); bar.classList.add('on'); document.getElementById('tts-rate').textContent = rate + '×'; playing = true; go(idx >= 0 && items[idx] ? idx : firstVisible(), true); }
+    openBtn.addEventListener('click', () => { if (bar.classList.contains('on') && playing) { stopPlay(); return; } start(); });
+    playBtn.addEventListener('click', () => { if (playing) { stopPlay(); } else { if (!items.length) items = collect(); playing = true; setBtn(); const keep = ci; token++; synth.cancel(); const my = token; ci = Math.min(keep, chunks.length); if (!chunks.length) go(idx < 0 ? firstVisible() : idx, true); else { mark(); setTimeout(() => sayChunk(my), 60); } } });
+    document.getElementById('tts-next').addEventListener('click', () => go(idx + 1, playing));
+    document.getElementById('tts-prev').addEventListener('click', () => go(ci > 0 && playing ? idx : idx - 1, playing));
+    document.getElementById('tts-rate').addEventListener('click', (e) => { rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length]; localStorage.setItem('scm-comp-rate', String(rate)); e.currentTarget.textContent = rate + '×'; if (playing) go(idx, true); });
+    document.getElementById('tts-close').addEventListener('click', () => { stopPlay(); bar.classList.remove('on'); document.querySelectorAll('.tts-now').forEach(e => e.classList.remove('tts-now')); idx = -1; chunks = []; });
+    addEventListener('pagehide', () => synth.cancel());
+    setInterval(() => { if (playing && synth.speaking && !synth.paused) { synth.pause(); synth.resume(); } }, 12000);   // keeps long readings alive in Chrome
+  })();
+</script>
 <footer class="pk-foot">
   <span>Engineer 2020 | MBA 2026 · Study notes written in my own words, structured around the MITx MicroMasters in Supply Chain Management (SC1x, SC2x, SC3x) and, for Part IV, standard strategic management frameworks, with <a href="https://ctl.mit.edu/" target="_blank" rel="noopener noreferrer">MIT CTL</a> course material as the reference.</span>
   <a href="index.html">Back to portfolio ↗</a>
