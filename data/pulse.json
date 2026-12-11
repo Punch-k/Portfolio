@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:39+00:00",
+ "updated": "2026-12-11T15:02+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,40 @@
  ],
  "news": [
   {
-   "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
-   "link": "https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering",
+   "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
+   "link": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
+   "source": "The Loadstar",
+   "date": "2026-12-11T15:00:04+00:00"
+  },
+  {
+   "title": "Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth",
+   "link": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth",
    "source": "FreightWaves",
-   "date": "2026-12-10T22:32:06+00:00"
+   "date": "2026-12-11T14:53:11+00:00"
+  },
+  {
+   "title": "OpenAI Sets up First Mainland China Subsidiary",
+   "link": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16581178/openai-sets-up-first-mainland-china-subsidiary",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-11T14:21:00+00:00"
+  },
+  {
+   "title": "Iran closes Hormuz to vessels calling Israeli ports",
+   "link": "https://www.seatrade-maritime.com/security/iran-closes-hormuz-to-vessels-calling-israeli-ports",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-11T12:14:07+00:00"
+  },
+  {
+   "title": "Taiwan’s CMT doubles down on newcastlemaxes",
+   "link": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
+   "source": "Splash247",
+   "date": "2026-12-11T10:03:51+00:00"
+  },
+  {
+   "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+   "link": "https://gcaptain.com/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says/",
+   "source": "gCaptain",
+   "date": "2026-12-11T10:02:13+00:00"
   },
   {
    "title": "Circle Digital Ventures launches mental health app for seafarers",
@@ -174,40 +204,34 @@
    "date": "2026-12-10T21:30:00+00:00"
   },
   {
-   "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
-   "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
-   "source": "gCaptain",
-   "date": "2026-12-10T20:38:31+00:00"
-  },
-  {
-   "title": "Arctic Shipping Cargo Volumes Nearly Double in 2026",
-   "link": "https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16581040/arctic-shipping-cargo-volumes-nearly-double-in-2026",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-10T20:17:00+00:00"
-  },
-  {
-   "title": "Who pays for shipping’s cocaine problem?",
-   "link": "https://splash247.com/who-pays-for-shippings-cocaine-problem/",
-   "source": "Splash247",
-   "date": "2026-12-10T19:46:00+00:00"
-  },
-  {
-   "title": "Bloomberg: It’s never mattered more that gold can’t be hacked",
-   "link": "https://theloadstar.com/bloomberg-its-never-mattered-more-that-gold-cant-be-hacked/",
-   "source": "The Loadstar",
-   "date": "2026-12-10T19:16:35+00:00"
-  },
-  {
-   "title": "Navigator Gas and Milaha to establish ammonia shipping pool",
-   "link": "https://www.seatrade-maritime.com/tankers/navigator-gas-and-milaha-to-establish-ammonia-shipping-pool",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-10T11:22:44+00:00"
-  },
-  {
-   "title": "Texas-based carrier with 71 trucks, 66 drivers shuts down",
-   "link": "https://www.freightwaves.com/news/texas-based-carrier-with-71-trucks-66-drivers-shuts-down",
+   "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
+   "link": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
    "source": "FreightWaves",
-   "date": "2026-12-10T21:22:02+00:00"
+   "date": "2026-12-11T14:15:16+00:00"
+  },
+  {
+   "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
+   "link": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
+   "source": "The Loadstar",
+   "date": "2026-12-11T12:49:54+00:00"
+  },
+  {
+   "title": "Gas carrier owner BW Epic Kosan sold to Japanese quartet",
+   "link": "https://www.seatrade-maritime.com/tankers/gas-carrier-owner-bw-epic-kosan-sold-to-japanese-quartet",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-11T10:24:25+00:00"
+  },
+  {
+   "title": "Splash Ports latest: Europe prepares for military mobilisation",
+   "link": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
+   "source": "Splash247",
+   "date": "2026-12-11T09:16:32+00:00"
+  },
+  {
+   "title": "Three Documents to Get From a Chinese Factory Before You Pay a Deposit",
+   "link": "https://www.supplychainbrain.com/blogs/think-tank/article/16425357/three-documents-to-get-from-a-chinese-factory-before-you-pay-a-deposit",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-11T08:00:00+00:00"
   },
   {
    "title": "Alexandria port discuss maritime and trade cooperation with the port of Beirut",
@@ -216,10 +240,10 @@
    "date": "2026-12-10T21:00:05+00:00"
   },
   {
-   "title": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
-   "link": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/",
+   "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
+   "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
    "source": "gCaptain",
-   "date": "2026-12-10T20:31:08+00:00"
+   "date": "2026-12-10T20:38:31+00:00"
   },
   {
    "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
@@ -228,58 +252,34 @@
    "date": "2026-12-10T18:58:00+00:00"
   },
   {
-   "title": "Navigator and Milaha line up world-first ammonia shipping pool",
-   "link": "https://splash247.com/navigator-and-milaha-line-up-world-first-ammonia-shipping-pool/",
-   "source": "Splash247",
-   "date": "2026-12-10T18:46:13+00:00"
-  },
-  {
-   "title": "USDA Opens Probe Into Pair of Meatpacking Giants",
-   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581025/usda-opens-probe-into-pair-of-meatpacking-giants",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-10T18:11:35+00:00"
-  },
-  {
-   "title": "CMA CGM wins 25-year concession to operate Brazil’s Fortaleza port",
-   "link": "https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/",
-   "source": "The Loadstar",
-   "date": "2026-12-10T15:01:53+00:00"
-  },
-  {
-   "title": "Navigating maritime decarbonisation with Alfa Laval",
-   "link": "https://www.seatrade-maritime.com/sustainability/navigating-maritime-decarbonisation-with-alfa-laval",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-10T10:36:50+00:00"
-  },
-  {
-   "title": "US container imports record second-highest November despite seasonal decline",
-   "link": "https://container-news.com/us-container-imports-record-second-highest-november-despite-seasonal-decline/",
-   "source": "Container News",
-   "date": "2026-12-10T20:00:12+00:00"
-  },
-  {
-   "title": "Diesel Down $1 in 5 Weeks: Why Oil Could Snap Back",
-   "link": "https://www.freightwaves.com/news/diesel-down-1-in-5-weeks-why-oil-could-snap-back",
+   "title": "TL recovery to hold through 2027 despite muted demand, blue wave",
+   "link": "https://www.freightwaves.com/news/tl-recovery-to-hold-through-2027-despite-muted-demand-blue-wave",
    "source": "FreightWaves",
-   "date": "2026-12-10T19:44:11+00:00"
+   "date": "2026-12-11T14:08:51+00:00"
   },
   {
-   "title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
-   "link": "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
-   "source": "gCaptain",
-   "date": "2026-12-10T19:29:04+00:00"
+   "title": "Carriers in line to develop new Panama Canal transhipment terminals",
+   "link": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/",
+   "source": "The Loadstar",
+   "date": "2026-12-11T12:38:03+00:00"
   },
   {
-   "title": "OOCL splashes $1.7bn on boxship dozen",
-   "link": "https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+   "title": "OOCL commits over $4bn to 27 container ships",
+   "link": "https://www.seatrade-maritime.com/containers/oocl-commits-over-4bn-to-27-container-ships",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-11T09:54:31+00:00"
+  },
+  {
+   "title": "Viridien strikes seismic data deal with Ghana",
+   "link": "https://splash247.com/viridien-strikes-seismic-data-deal-with-ghana/",
    "source": "Splash247",
-   "date": "2026-12-10T17:32:01+00:00"
+   "date": "2026-12-11T09:00:00+00:00"
   },
   {
-   "title": "Trump Vows to Extend U.S. Trade Truce with China",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581010/trump-vows-to-extend-us-trade-truce-with-china",
+   "title": "FCC Chair to Bar Some New Tech Imports on National Security Grounds",
+   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581083/fcc-chair-to-bar-some-new-tech-imports-on-national-security-grounds",
    "source": "SupplyChainBrain",
-   "date": "2026-12-10T15:58:55+00:00"
+   "date": "2026-12-11T08:00:00+00:00"
   }
  ]
 }
