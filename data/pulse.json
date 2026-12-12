@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:02+00:00",
+ "updated": "2026-12-12T09:34+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,22 +156,34 @@
  ],
  "news": [
   {
+   "title": "U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling",
+   "link": "https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581242/us-lawmakers-blast-nvidia-despite-its-new-move-to-fight-chip-smuggling",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-12T07:53:00+00:00"
+  },
+  {
+   "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
+   "link": "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/",
+   "source": "gCaptain",
+   "date": "2026-12-11T22:30:20+00:00"
+  },
+  {
+   "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+   "link": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+   "source": "FreightWaves",
+   "date": "2026-12-11T21:15:02+00:00"
+  },
+  {
+   "title": "Gofo restricts heavier package entry amid peak season volume surge",
+   "link": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-11T20:12:00+00:00"
+  },
+  {
    "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
    "link": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
    "source": "The Loadstar",
    "date": "2026-12-11T15:00:04+00:00"
-  },
-  {
-   "title": "Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth",
-   "link": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth",
-   "source": "FreightWaves",
-   "date": "2026-12-11T14:53:11+00:00"
-  },
-  {
-   "title": "OpenAI Sets up First Mainland China Subsidiary",
-   "link": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16581178/openai-sets-up-first-mainland-china-subsidiary",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-11T14:21:00+00:00"
   },
   {
    "title": "Iran closes Hormuz to vessels calling Israeli ports",
@@ -186,28 +198,34 @@
    "date": "2026-12-11T10:03:51+00:00"
   },
   {
-   "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
-   "link": "https://gcaptain.com/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says/",
-   "source": "gCaptain",
-   "date": "2026-12-11T10:02:13+00:00"
-  },
-  {
    "title": "Circle Digital Ventures launches mental health app for seafarers",
    "link": "https://container-news.com/circle-digital-ventures-launches-mental-health-app-for-seafarers/",
    "source": "Container News",
    "date": "2026-12-10T22:30:06+00:00"
   },
   {
-   "title": "PepsiCo puts food, beverage supply chain combination on ice",
-   "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-10T21:30:00+00:00"
+   "title": "Congress Almost Banned Mercedes-Benz over China Ties. Here's How",
+   "link": "https://www.supplychainbrain.com/industries/automotive/article/16581264/congress-almost-banned-mercedesbenz-over-china-ties-heres-how",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-11T22:11:42+00:00"
   },
   {
-   "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
-   "link": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
+   "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
+   "link": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests",
    "source": "FreightWaves",
-   "date": "2026-12-11T14:15:16+00:00"
+   "date": "2026-12-11T21:03:12+00:00"
+  },
+  {
+   "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+   "link": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
+   "source": "gCaptain",
+   "date": "2026-12-11T19:21:07+00:00"
+  },
+  {
+   "title": "BMW to pay almost $24M for tariff evasion allegations",
+   "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-11T17:30:00+00:00"
   },
   {
    "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
@@ -228,58 +246,40 @@
    "date": "2026-12-11T09:16:32+00:00"
   },
   {
-   "title": "Three Documents to Get From a Chinese Factory Before You Pay a Deposit",
-   "link": "https://www.supplychainbrain.com/blogs/think-tank/article/16425357/three-documents-to-get-from-a-chinese-factory-before-you-pay-a-deposit",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-11T08:00:00+00:00"
-  },
-  {
    "title": "Alexandria port discuss maritime and trade cooperation with the port of Beirut",
    "link": "https://container-news.com/alexandria-port-discuss-maritime-and-trade-cooperation-with-the-port-of-beirut/",
    "source": "Container News",
    "date": "2026-12-10T21:00:05+00:00"
   },
   {
-   "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
-   "link": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
-   "source": "gCaptain",
-   "date": "2026-12-10T20:38:31+00:00"
-  },
-  {
-   "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
-   "link": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-10T18:58:00+00:00"
-  },
-  {
-   "title": "TL recovery to hold through 2027 despite muted demand, blue wave",
-   "link": "https://www.freightwaves.com/news/tl-recovery-to-hold-through-2027-despite-muted-demand-blue-wave",
+   "title": "DHL discloses system hacked by outside party",
+   "link": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party",
    "source": "FreightWaves",
-   "date": "2026-12-11T14:08:51+00:00"
+   "date": "2026-12-11T19:31:06+00:00"
+  },
+  {
+   "title": "Norway Maps Huge Seabed Copper Resources, But Mining Questions Remain",
+   "link": "https://gcaptain.com/norway-maps-huge-seabed-copper-resources-but-mining-questions-remain/",
+   "source": "gCaptain",
+   "date": "2026-12-11T17:11:38+00:00"
+  },
+  {
+   "title": "Report: 'Super' El Niño Shows How Climate Will Shape the Future of Trade",
+   "link": "https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581212/report-super-el-nio-shows-how-climate-will-shape-the-future-of-trade",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-11T16:57:25+00:00"
+  },
+  {
+   "title": "Amazon expands coverage of same-day delivery with fresh groceries",
+   "link": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-11T15:00:00+00:00"
   },
   {
    "title": "Carriers in line to develop new Panama Canal transhipment terminals",
    "link": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/",
    "source": "The Loadstar",
    "date": "2026-12-11T12:38:03+00:00"
-  },
-  {
-   "title": "OOCL commits over $4bn to 27 container ships",
-   "link": "https://www.seatrade-maritime.com/containers/oocl-commits-over-4bn-to-27-container-ships",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-11T09:54:31+00:00"
-  },
-  {
-   "title": "Viridien strikes seismic data deal with Ghana",
-   "link": "https://splash247.com/viridien-strikes-seismic-data-deal-with-ghana/",
-   "source": "Splash247",
-   "date": "2026-12-11T09:00:00+00:00"
-  },
-  {
-   "title": "FCC Chair to Bar Some New Tech Imports on National Security Grounds",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581083/fcc-chair-to-bar-some-new-tech-imports-on-national-security-grounds",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-11T08:00:00+00:00"
   }
  ]
 }
