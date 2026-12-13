@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:25+00:00",
+ "updated": "2026-12-13T21:32+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,34 +156,34 @@
  ],
  "news": [
   {
-   "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
-   "link": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
+   "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
+   "link": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
    "source": "gCaptain",
-   "date": "2026-12-13T01:58:03+00:00"
+   "date": "2026-12-13T18:30:24+00:00"
   },
   {
-   "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
-   "link": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
+   "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
+   "link": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/",
+   "source": "The Loadstar",
+   "date": "2026-12-13T17:00:34+00:00"
+  },
+  {
+   "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth",
    "source": "FreightWaves",
-   "date": "2026-12-13T01:30:00+00:00"
+   "date": "2026-12-13T12:00:00+00:00"
   },
   {
-   "title": "U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling",
-   "link": "https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581242/us-lawmakers-blast-nvidia-despite-its-new-move-to-fight-chip-smuggling",
+   "title": "British Chocoholics Face Shock Price Increases This Christmas",
+   "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16581260/british-chocoholics-face-shock-price-increases-this-christmas",
    "source": "SupplyChainBrain",
-   "date": "2026-12-12T07:53:00+00:00"
+   "date": "2026-12-13T09:53:00+00:00"
   },
   {
    "title": "Gofo restricts heavier package entry amid peak season volume surge",
    "link": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
    "source": "Supply Chain Dive",
    "date": "2026-12-11T20:12:00+00:00"
-  },
-  {
-   "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
-   "link": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
-   "source": "The Loadstar",
-   "date": "2026-12-11T15:00:04+00:00"
   },
   {
    "title": "Iran closes Hormuz to vessels calling Israeli ports",
@@ -204,22 +204,22 @@
    "date": "2026-12-10T22:30:06+00:00"
   },
   {
-   "title": "US Wants More Oil Tankers Through Strait Of Hormuz",
-   "link": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/",
+   "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
+   "link": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/",
    "source": "gCaptain",
-   "date": "2026-12-13T01:32:28+00:00"
+   "date": "2026-12-13T16:28:15+00:00"
   },
   {
-   "title": "Congress Almost Banned Mercedes-Benz over China Ties. Here's How",
-   "link": "https://www.supplychainbrain.com/industries/automotive/article/16581264/congress-almost-banned-mercedesbenz-over-china-ties-heres-how",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-11T22:11:42+00:00"
-  },
-  {
-   "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
-   "link": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+   "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
+   "link": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
    "source": "FreightWaves",
-   "date": "2026-12-11T21:15:02+00:00"
+   "date": "2026-12-13T01:30:00+00:00"
+  },
+  {
+   "title": "U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling",
+   "link": "https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581242/us-lawmakers-blast-nvidia-despite-its-new-move-to-fight-chip-smuggling",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-12T07:53:00+00:00"
   },
   {
    "title": "BMW to pay almost $24M for tariff evasion allegations",
@@ -228,10 +228,10 @@
    "date": "2026-12-11T17:30:00+00:00"
   },
   {
-   "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
-   "link": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
+   "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
+   "link": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
    "source": "The Loadstar",
-   "date": "2026-12-11T12:49:54+00:00"
+   "date": "2026-12-11T15:00:04+00:00"
   },
   {
    "title": "Gas carrier owner BW Epic Kosan sold to Japanese quartet",
@@ -252,22 +252,22 @@
    "date": "2026-12-10T21:00:05+00:00"
   },
   {
-   "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
-   "link": "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/",
+   "title": "Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz",
+   "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
    "source": "gCaptain",
-   "date": "2026-12-11T22:30:20+00:00"
+   "date": "2026-12-13T16:07:20+00:00"
   },
   {
-   "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
-   "link": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests",
-   "source": "FreightWaves",
-   "date": "2026-12-11T21:03:12+00:00"
-  },
-  {
-   "title": "Report: 'Super' El Niño Shows How Climate Will Shape the Future of Trade",
-   "link": "https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581212/report-super-el-nio-shows-how-climate-will-shape-the-future-of-trade",
+   "title": "Congress Almost Banned Mercedes-Benz over China Ties. Here's How",
+   "link": "https://www.supplychainbrain.com/industries/automotive/article/16581264/congress-almost-banned-mercedesbenz-over-china-ties-heres-how",
    "source": "SupplyChainBrain",
-   "date": "2026-12-11T16:57:25+00:00"
+   "date": "2026-12-11T22:11:42+00:00"
+  },
+  {
+   "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+   "link": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+   "source": "FreightWaves",
+   "date": "2026-12-11T21:15:02+00:00"
   },
   {
    "title": "Amazon expands coverage of same-day delivery with fresh groceries",
@@ -276,10 +276,10 @@
    "date": "2026-12-11T15:00:00+00:00"
   },
   {
-   "title": "Carriers in line to develop new Panama Canal transhipment terminals",
-   "link": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/",
+   "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
+   "link": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
    "source": "The Loadstar",
-   "date": "2026-12-11T12:38:03+00:00"
+   "date": "2026-12-11T12:49:54+00:00"
   }
  ]
 }
