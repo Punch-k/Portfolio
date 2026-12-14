@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:32+00:00",
+ "updated": "2026-12-14T14:02+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,46 +156,46 @@
  ],
  "news": [
   {
-   "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
-   "link": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
-   "source": "gCaptain",
-   "date": "2026-12-13T18:30:24+00:00"
-  },
-  {
-   "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
-   "link": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/",
-   "source": "The Loadstar",
-   "date": "2026-12-13T17:00:34+00:00"
-  },
-  {
-   "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
-   "link": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth",
+   "title": "Lawmakers move to end Postal Service prohibition on shipping alcohol",
+   "link": "https://www.freightwaves.com/news/lawmakers-move-to-end-postal-service-prohibition-on-shipping-alcohol",
    "source": "FreightWaves",
-   "date": "2026-12-13T12:00:00+00:00"
+   "date": "2026-12-14T13:45:09+00:00"
   },
   {
-   "title": "British Chocoholics Face Shock Price Increases This Christmas",
-   "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16581260/british-chocoholics-face-shock-price-increases-this-christmas",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-13T09:53:00+00:00"
-  },
-  {
-   "title": "Gofo restricts heavier package entry amid peak season volume surge",
-   "link": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-11T20:12:00+00:00"
-  },
-  {
-   "title": "Iran closes Hormuz to vessels calling Israeli ports",
-   "link": "https://www.seatrade-maritime.com/security/iran-closes-hormuz-to-vessels-calling-israeli-ports",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-11T12:14:07+00:00"
-  },
-  {
-   "title": "Taiwan’s CMT doubles down on newcastlemaxes",
-   "link": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/",
+   "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
+   "link": "https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing/",
    "source": "Splash247",
-   "date": "2026-12-11T10:03:51+00:00"
+   "date": "2026-12-14T13:41:27+00:00"
+  },
+  {
+   "title": "Box capacity injection next year will likely lead to more blanked sailings",
+   "link": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/",
+   "source": "The Loadstar",
+   "date": "2026-12-14T13:14:48+00:00"
+  },
+  {
+   "title": "Iran adds 22 ships to blacklist amid fresh Hormuz attacks",
+   "link": "https://www.seatrade-maritime.com/security/iran-adds-22-ships-to-blacklist-amid-fresh-hormuz-attacks",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-14T11:56:32+00:00"
+  },
+  {
+   "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
+   "link": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
+   "link": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/",
+   "source": "gCaptain",
+   "date": "2026-12-14T09:34:54+00:00"
+  },
+  {
+   "title": "Tariff Chaos Isn't Over, But Smart Importers Are Learning How to Adjust",
+   "link": "https://www.supplychainbrain.com/scb-feature/article/16581053/tariff-chaos-isnt-over-but-smart-importers-are-learning-how-to-adjust",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-14T08:59:00+00:00"
   },
   {
    "title": "Circle Digital Ventures launches mental health app for seafarers",
@@ -204,46 +204,46 @@
    "date": "2026-12-10T22:30:06+00:00"
   },
   {
-   "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
-   "link": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/",
-   "source": "gCaptain",
-   "date": "2026-12-13T16:28:15+00:00"
-  },
-  {
-   "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
-   "link": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
-   "source": "FreightWaves",
-   "date": "2026-12-13T01:30:00+00:00"
-  },
-  {
-   "title": "U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling",
-   "link": "https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581242/us-lawmakers-blast-nvidia-despite-its-new-move-to-fight-chip-smuggling",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-12T07:53:00+00:00"
-  },
-  {
-   "title": "BMW to pay almost $24M for tariff evasion allegations",
-   "link": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-11T17:30:00+00:00"
-  },
-  {
-   "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
-   "link": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
-   "source": "The Loadstar",
-   "date": "2026-12-11T15:00:04+00:00"
-  },
-  {
-   "title": "Gas carrier owner BW Epic Kosan sold to Japanese quartet",
-   "link": "https://www.seatrade-maritime.com/tankers/gas-carrier-owner-bw-epic-kosan-sold-to-japanese-quartet",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-11T10:24:25+00:00"
-  },
-  {
-   "title": "Splash Ports latest: Europe prepares for military mobilisation",
-   "link": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
+   "title": "BOMESC bags $418m FPSO deal from SBM Offshore",
+   "link": "https://splash247.com/bomesc-bags-418m-fpso-deal-from-sbm-offshore/",
    "source": "Splash247",
-   "date": "2026-12-11T09:16:32+00:00"
+   "date": "2026-12-14T13:00:00+00:00"
+  },
+  {
+   "title": "Estes tests Optym linehaul software that finds routes humans reject",
+   "link": "https://www.freightwaves.com/news/estes-tests-optym-linehaul-software",
+   "source": "FreightWaves",
+   "date": "2026-12-14T12:30:00+00:00"
+  },
+  {
+   "title": "Won’t get fooled again – why 2027’s rate slide isn’t what you think",
+   "link": "https://theloadstar.com/wont-get-fooled-again-why-2027s-rate-slide-isnt-what-you-think/",
+   "source": "The Loadstar",
+   "date": "2026-12-14T12:24:12+00:00"
+  },
+  {
+   "title": "CMA CGM wins Brazil’s Fortaleza container terminal auction",
+   "link": "https://www.seatrade-maritime.com/ports-logistics/cma-cgm-wins-brazil-s-fortaleza-container-terminal-auction",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-14T10:10:45+00:00"
+  },
+  {
+   "title": "BP Ends Six Decades in UK North Sea With $3.6 Billion Sale",
+   "link": "https://gcaptain.com/bp-ends-six-decades-in-uk-north-sea-with-3-6-billion-sale/",
+   "source": "gCaptain",
+   "date": "2026-12-14T09:26:35+00:00"
+  },
+  {
+   "title": "The Hidden Economics of Peak Season Surcharges and General Rate Increases in Parcel Contracts",
+   "link": "https://www.supplychainbrain.com/logistics/parcel-express/article/16542154/the-hidden-economics-of-peak-season-surcharges-and-general-rate-increases-in-parcel-contracts",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-14T07:26:00+00:00"
+  },
+  {
+   "title": "Gofo restricts heavier package entry amid peak season volume surge",
+   "link": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-11T20:12:00+00:00"
   },
   {
    "title": "Alexandria port discuss maritime and trade cooperation with the port of Beirut",
@@ -252,34 +252,34 @@
    "date": "2026-12-10T21:00:05+00:00"
   },
   {
-   "title": "Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz",
-   "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
-   "source": "gCaptain",
-   "date": "2026-12-13T16:07:20+00:00"
-  },
-  {
-   "title": "Congress Almost Banned Mercedes-Benz over China Ties. Here's How",
-   "link": "https://www.supplychainbrain.com/industries/automotive/article/16581264/congress-almost-banned-mercedesbenz-over-china-ties-heres-how",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-11T22:11:42+00:00"
-  },
-  {
-   "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
-   "link": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
-   "source": "FreightWaves",
-   "date": "2026-12-11T21:15:02+00:00"
-  },
-  {
-   "title": "Amazon expands coverage of same-day delivery with fresh groceries",
-   "link": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-11T15:00:00+00:00"
-  },
-  {
-   "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
-   "link": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
+   "title": "OceanX: Watch PIF’s Global Ports & Logistics; Florida truce; SaaS is cooked",
+   "link": "https://theloadstar.com/oceanx-watch-pifs-global-ports-florida-truce-saas-is-cooked/",
    "source": "The Loadstar",
-   "date": "2026-12-11T12:49:54+00:00"
+   "date": "2026-12-14T12:00:00+00:00"
+  },
+  {
+   "title": "South Korea cracks down on safety breaches at HD Hyundai yards",
+   "link": "https://splash247.com/seoul-uncovers-nearly-800-safety-breaches-at-hd-hyundai-yards/",
+   "source": "Splash247",
+   "date": "2026-12-14T09:50:00+00:00"
+  },
+  {
+   "title": "What maritime AI will actually look like in 2027",
+   "link": "https://www.seatrade-maritime.com/maritime-technology/what-maritime-ai-will-actually-look-like-in-2027-",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-14T09:44:32+00:00"
+  },
+  {
+   "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
+   "link": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
+   "source": "gCaptain",
+   "date": "2026-12-13T18:30:24+00:00"
+  },
+  {
+   "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth",
+   "source": "FreightWaves",
+   "date": "2026-12-13T12:00:00+00:00"
   }
  ]
 }
