@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:02+00:00",
+ "updated": "2026-12-15T13:56+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,40 @@
  ],
  "news": [
   {
-   "title": "Lawmakers move to end Postal Service prohibition on shipping alcohol",
-   "link": "https://www.freightwaves.com/news/lawmakers-move-to-end-postal-service-prohibition-on-shipping-alcohol",
+   "title": "Red Sea container line redeployment gathers pace",
+   "link": "https://www.seatrade-maritime.com/containers/red-sea-container-line-redeployment-gathers-pace",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-15T13:31:25+00:00"
+  },
+  {
+   "title": "Premier Alliance unveils 2027 network, while Gemini teases changes",
+   "link": "https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes/",
+   "source": "The Loadstar",
+   "date": "2026-12-15T13:25:27+00:00"
+  },
+  {
+   "title": "Japan to Delay Replacing Aegis Destroyers as Budget Pressures Bite, Sources Say",
+   "link": "https://gcaptain.com/japan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say/",
+   "source": "gCaptain",
+   "date": "2026-12-15T09:49:44+00:00"
+  },
+  {
+   "title": "The Gap Exposed by Supermarket Refrigeration Cyberattacks",
+   "link": "https://www.supplychainbrain.com/blogs/think-tank/article/16541997/the-gap-exposed-by-supermarket-refrigeration-cyberattacks",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
+   "link": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
    "source": "FreightWaves",
-   "date": "2026-12-14T13:45:09+00:00"
+   "date": "2026-12-14T22:55:54+00:00"
+  },
+  {
+   "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain",
+   "link": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-14T15:03:00+00:00"
   },
   {
    "title": "Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing",
@@ -168,40 +198,40 @@
    "date": "2026-12-14T13:41:27+00:00"
   },
   {
-   "title": "Box capacity injection next year will likely lead to more blanked sailings",
-   "link": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/",
-   "source": "The Loadstar",
-   "date": "2026-12-14T13:14:48+00:00"
-  },
-  {
-   "title": "Iran adds 22 ships to blacklist amid fresh Hormuz attacks",
-   "link": "https://www.seatrade-maritime.com/security/iran-adds-22-ships-to-blacklist-amid-fresh-hormuz-attacks",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-14T11:56:32+00:00"
-  },
-  {
-   "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
-   "link": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-14T10:00:00+00:00"
-  },
-  {
-   "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
-   "link": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/",
-   "source": "gCaptain",
-   "date": "2026-12-14T09:34:54+00:00"
-  },
-  {
-   "title": "Tariff Chaos Isn't Over, But Smart Importers Are Learning How to Adjust",
-   "link": "https://www.supplychainbrain.com/scb-feature/article/16581053/tariff-chaos-isnt-over-but-smart-importers-are-learning-how-to-adjust",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-14T08:59:00+00:00"
-  },
-  {
    "title": "Circle Digital Ventures launches mental health app for seafarers",
    "link": "https://container-news.com/circle-digital-ventures-launches-mental-health-app-for-seafarers/",
    "source": "Container News",
    "date": "2026-12-10T22:30:06+00:00"
+  },
+  {
+   "title": "Call for rules on charges as Australian stevedores rake in record profits",
+   "link": "https://theloadstar.com/call-for-rules-on-charges-as-australian-stevedores-rake-in-record-profits/",
+   "source": "The Loadstar",
+   "date": "2026-12-15T13:04:10+00:00"
+  },
+  {
+   "title": "Hazardous container removed from Maersk ship in LA port",
+   "link": "https://www.seatrade-maritime.com/accidents/hazardous-container-removed-from-maersk-ship-in-la-port",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-15T09:55:53+00:00"
+  },
+  {
+   "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
+   "link": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/",
+   "source": "gCaptain",
+   "date": "2026-12-15T09:45:43+00:00"
+  },
+  {
+   "title": "The Dark Side of Procurement Digitization",
+   "link": "https://www.supplychainbrain.com/blogs/think-tank/article/16542008/the-dark-side-of-procurement-digitization",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "title": "Kodiak launches first driverless highway service with IKEA",
+   "link": "https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch",
+   "source": "FreightWaves",
+   "date": "2026-12-14T22:01:19+00:00"
   },
   {
    "title": "BOMESC bags $418m FPSO deal from SBM Offshore",
@@ -210,40 +240,10 @@
    "date": "2026-12-14T13:00:00+00:00"
   },
   {
-   "title": "Estes tests Optym linehaul software that finds routes humans reject",
-   "link": "https://www.freightwaves.com/news/estes-tests-optym-linehaul-software",
-   "source": "FreightWaves",
-   "date": "2026-12-14T12:30:00+00:00"
-  },
-  {
-   "title": "Won’t get fooled again – why 2027’s rate slide isn’t what you think",
-   "link": "https://theloadstar.com/wont-get-fooled-again-why-2027s-rate-slide-isnt-what-you-think/",
-   "source": "The Loadstar",
-   "date": "2026-12-14T12:24:12+00:00"
-  },
-  {
-   "title": "CMA CGM wins Brazil’s Fortaleza container terminal auction",
-   "link": "https://www.seatrade-maritime.com/ports-logistics/cma-cgm-wins-brazil-s-fortaleza-container-terminal-auction",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-14T10:10:45+00:00"
-  },
-  {
-   "title": "BP Ends Six Decades in UK North Sea With $3.6 Billion Sale",
-   "link": "https://gcaptain.com/bp-ends-six-decades-in-uk-north-sea-with-3-6-billion-sale/",
-   "source": "gCaptain",
-   "date": "2026-12-14T09:26:35+00:00"
-  },
-  {
-   "title": "The Hidden Economics of Peak Season Surcharges and General Rate Increases in Parcel Contracts",
-   "link": "https://www.supplychainbrain.com/logistics/parcel-express/article/16542154/the-hidden-economics-of-peak-season-surcharges-and-general-rate-increases-in-parcel-contracts",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-14T07:26:00+00:00"
-  },
-  {
-   "title": "Gofo restricts heavier package entry amid peak season volume surge",
-   "link": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+   "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
+   "link": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
    "source": "Supply Chain Dive",
-   "date": "2026-12-11T20:12:00+00:00"
+   "date": "2026-12-14T10:00:00+00:00"
   },
   {
    "title": "Alexandria port discuss maritime and trade cooperation with the port of Beirut",
@@ -252,34 +252,34 @@
    "date": "2026-12-10T21:00:05+00:00"
   },
   {
-   "title": "OceanX: Watch PIF’s Global Ports & Logistics; Florida truce; SaaS is cooked",
-   "link": "https://theloadstar.com/oceanx-watch-pifs-global-ports-florida-truce-saas-is-cooked/",
+   "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+   "link": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/",
    "source": "The Loadstar",
-   "date": "2026-12-14T12:00:00+00:00"
+   "date": "2026-12-15T12:41:25+00:00"
   },
   {
-   "title": "South Korea cracks down on safety breaches at HD Hyundai yards",
-   "link": "https://splash247.com/seoul-uncovers-nearly-800-safety-breaches-at-hd-hyundai-yards/",
-   "source": "Splash247",
-   "date": "2026-12-14T09:50:00+00:00"
-  },
-  {
-   "title": "What maritime AI will actually look like in 2027",
-   "link": "https://www.seatrade-maritime.com/maritime-technology/what-maritime-ai-will-actually-look-like-in-2027-",
+   "title": "When neighbours fall out, ships sail further – India–Canada CEPA",
+   "link": "https://www.seatrade-maritime.com/maritime-transportation/when-neighbours-fall-out-ships-sail-further-india-canada-cepa",
    "source": "Seatrade Maritime",
-   "date": "2026-12-14T09:44:32+00:00"
+   "date": "2026-12-15T08:31:39+00:00"
   },
   {
-   "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
-   "link": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
+   "title": "Congress Passes Bill to Map U.S. Supply Chain Gaps",
+   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581441/congress-passes-bill-to-map-us-supply-chain-gaps",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+   "link": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal/",
    "source": "gCaptain",
-   "date": "2026-12-13T18:30:24+00:00"
+   "date": "2026-12-14T21:31:22+00:00"
   },
   {
-   "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
-   "link": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth",
+   "title": "Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter",
+   "link": "https://www.freightwaves.com/news/boeing-wins-tentative-777-8-order-from-uzbekistans-my-freighter",
    "source": "FreightWaves",
-   "date": "2026-12-13T12:00:00+00:00"
+   "date": "2026-12-14T21:10:18+00:00"
   }
  ]
 }
