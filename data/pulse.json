@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:51+00:00",
+ "updated": "2026-12-17T13:01+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,16 +156,40 @@
  ],
  "news": [
   {
-   "title": "DP World adds four methanol dual-fuel vessels",
-   "link": "https://container-news.com/dp-world-adds-four-methanol-dual-fuel-vessels/",
-   "source": "Container News",
-   "date": "2026-12-17T05:30:00+00:00"
+   "title": "Noble jackup lined up for North Sea CO2 well",
+   "link": "https://splash247.com/noble-jackup-lined-up-for-north-sea-co2-well/",
+   "source": "Splash247",
+   "date": "2026-12-17T13:00:00+00:00"
   },
   {
-   "title": "Saudi operated tanker sunk in attack off Djibouti",
-   "link": "https://www.seatrade-maritime.com/security/saudi-operated-tanker-sunk-in-attack-off-djibouti",
+   "title": "Mixed reception to EU green light for heavier and longer trucks",
+   "link": "https://theloadstar.com/mixed-reception-to-eu-green-light-for-heavier-and-longer-trucks/",
+   "source": "The Loadstar",
+   "date": "2026-12-17T12:57:01+00:00"
+  },
+  {
+   "title": "Motive’s AI turns waste truck safety cameras into accurate billing tools",
+   "link": "https://www.freightwaves.com/news/motive-waste-overage-detection-routeware",
+   "source": "FreightWaves",
+   "date": "2026-12-17T12:30:00+00:00"
+  },
+  {
+   "title": "Eastern Pacific Shipping’s RS Atlantico achieves dual DNV noise certification in industry first",
+   "link": "https://container-news.com/eastern-pacific-shippings-rs-atlantico-achieves-dual-dnv-noise-certification-in-industry-first/",
+   "source": "Container News",
+   "date": "2026-12-17T12:00:04+00:00"
+  },
+  {
+   "title": "TSMC Plans $22.6B Texas Chip Plant, Bringing More than 2,000 Jobs",
+   "link": "https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581978/tsmc-plans-226b-texas-chip-plant-bringing-more-than-2000-jobs",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-17T09:01:00+00:00"
+  },
+  {
+   "title": "World's first wind-assisted methanol dual-fuel ore carrier delivered",
+   "link": "https://www.seatrade-maritime.com/dry-bulk/world-s-first-wind-assisted-methanol-dual-fuel-ore-carrier-delivered",
    "source": "Seatrade Maritime",
-   "date": "2026-12-17T01:11:23+00:00"
+   "date": "2026-12-17T08:10:42+00:00"
   },
   {
    "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
@@ -174,52 +198,46 @@
    "date": "2026-12-16T22:05:23+00:00"
   },
   {
-   "title": "LA Import Surge in December Could Stretch Peak Into Q1",
-   "link": "https://www.freightwaves.com/news/la-import-surge-in-december-could-stretch-peak-into-q1",
-   "source": "FreightWaves",
-   "date": "2026-12-16T21:57:50+00:00"
-  },
-  {
    "title": "UniUni halts US pickups in thick of peak season",
    "link": "https://www.supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/",
    "source": "Supply Chain Dive",
    "date": "2026-12-16T21:30:22+00:00"
   },
   {
-   "title": "Trending Topics: Once worth $2.1bn, Berlin logistics unicorn Forto files for insolvency",
-   "link": "https://theloadstar.com/trending-topics-once-worth-2-1bn-berlin-logistics-unicorn-forto-files-for-insolvency/",
+   "title": "MSC port switch ends its direct UK-US box shipping connection",
+   "link": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/",
    "source": "The Loadstar",
-   "date": "2026-12-16T20:18:28+00:00"
+   "date": "2026-12-17T12:25:39+00:00"
   },
   {
-   "title": "Australia’s Woolworths’ Online Services Suspended Until 2027",
-   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581773/australias-woolworths-online-services-suspended-until-2027",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-16T19:30:00+00:00"
-  },
-  {
-   "title": "BP plots 30-well exploration campaign through 2029",
-   "link": "https://splash247.com/bp-plots-30-well-exploration-campaign-through-2029/",
-   "source": "Splash247",
-   "date": "2026-12-16T13:30:00+00:00"
-  },
-  {
-   "title": "Circle Group prepares Lithuanian expansion ahead of new electronic road toll system",
-   "link": "https://container-news.com/circle-group-prepares-lithuanian-expansion-ahead-of-new-electronic-road-toll-system/",
-   "source": "Container News",
-   "date": "2026-12-17T04:00:59+00:00"
-  },
-  {
-   "title": "Why Daily Weather Forecasts Are Failing Truckers",
-   "link": "https://www.freightwaves.com/news/why-daily-weather-forecasts-are-failing-truckers",
+   "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
+   "link": "https://www.freightwaves.com/news/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-drivers-in-the-country-illegally",
    "source": "FreightWaves",
-   "date": "2026-12-16T21:57:06+00:00"
+   "date": "2026-12-17T12:15:00+00:00"
   },
   {
-   "title": "Tanker boom leads surge in ship values in 2026",
-   "link": "https://www.seatrade-maritime.com/tankers/tanker-boom-leads-surge-in-ship-values-in-2026",
+   "title": "Wood secures fresh work on three Irish Sea gas fields",
+   "link": "https://splash247.com/wood-secures-fresh-work-on-three-irish-sea-gas-fields/",
+   "source": "Splash247",
+   "date": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "title": "Konecranes appoints Mikko Lepistö as new President of Port Solutions",
+   "link": "https://container-news.com/konecranes-appoints-mikko-lepisto-as-new-president-of-port-solutions/",
+   "source": "Container News",
+   "date": "2026-12-17T11:00:02+00:00"
+  },
+  {
+   "title": "U.K. Serious Fraud Office Arrest Two for Fraud Against Delivery Drivers",
+   "link": "https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16581806/uk-serious-fraud-office-arrest-two-for-fraud-against-delivery-drivers",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-17T08:23:00+00:00"
+  },
+  {
+   "title": "Global container volumes on course to top 200m teu",
+   "link": "https://www.seatrade-maritime.com/containers/global-container-volumes-on-course-to-top-200m-teu",
    "source": "Seatrade Maritime",
-   "date": "2026-12-16T20:49:15+00:00"
+   "date": "2026-12-17T07:32:20+00:00"
   },
   {
    "title": "Air cargo spot rates spike 32% YoY in November",
@@ -234,52 +252,34 @@
    "date": "2026-12-16T19:09:37+00:00"
   },
   {
-   "title": "Dave’s ‘Killer’ Bread Pulled from Shelves",
-   "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16581731/daves-killer-bread-pulled-from-shelves",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-16T17:27:10+00:00"
-  },
-  {
-   "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
-   "link": "https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target/",
+   "title": "Triple holiday overlap may spark new year air cargo capacity squeeze",
+   "link": "https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze/",
    "source": "The Loadstar",
-   "date": "2026-12-16T13:34:25+00:00"
+   "date": "2026-12-17T12:21:37+00:00"
   },
   {
-   "title": "Paratus taps former Edda Wind executive for top job",
-   "link": "https://splash247.com/paratus-taps-former-edda-wind-executive-for-top-job/",
-   "source": "Splash247",
-   "date": "2026-12-16T12:30:00+00:00"
-  },
-  {
-   "title": "Port of Leith moves closer to commercial-scale green hydrogen and e-methanol production",
-   "link": "https://container-news.com/port-of-leith-moves-closer-to-commercial-scale-green-hydrogen-and-e-methanol-production/",
-   "source": "Container News",
-   "date": "2026-12-17T02:00:57+00:00"
-  },
-  {
-   "title": "Railcar Shortage Ahead? 200,000 Old Cars Face Replacement",
-   "link": "https://www.freightwaves.com/news/railcar-shortage-ahead-200000-old-cars-face-replacement",
+   "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
+   "link": "https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency",
    "source": "FreightWaves",
-   "date": "2026-12-16T21:55:46+00:00"
+   "date": "2026-12-17T12:00:00+00:00"
   },
   {
-   "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
-   "link": "https://gcaptain.com/uk-vows-to-keep-smyrtos-detained-to-raise-cost-of-russian-oil-trade/",
-   "source": "gCaptain",
-   "date": "2026-12-16T18:46:02+00:00"
+   "title": "Eastern Pacific linked to Wallenius Wilhelmsen’s six-ship deal",
+   "link": "https://splash247.com/eastern-pacific-linked-to-wallenius-wilhelmsens-six-ship-deal/",
+   "source": "Splash247",
+   "date": "2026-12-17T11:26:00+00:00"
   },
   {
-   "title": "Stellantis reveals plans to periodically idle 11 North America plants in Q1",
-   "link": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-16T15:45:00+00:00"
+   "title": "Explainer: Why the long way round is closing",
+   "link": "https://container-news.com/explainer-why-the-long-way-round-is-closing/",
+   "source": "Container News",
+   "date": "2026-12-17T10:00:56+00:00"
   },
   {
-   "title": "Taiwan Says It Has Signed Economic Framework Agreement With Japan",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581683/taiwan-says-it-has-signed-economic-framework-agreement-with-japan",
+   "title": "2027 Could Be a Year of Reckoning for Global Supply Chains",
+   "link": "https://www.supplychainbrain.com/scb-feature/article/16581721/2027-could-be-a-year-of-reckoning-for-global-supply-chains",
    "source": "SupplyChainBrain",
-   "date": "2026-12-16T15:30:20+00:00"
+   "date": "2026-12-17T08:00:00+00:00"
   }
  ]
 }
