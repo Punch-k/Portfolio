@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:04+00:00",
+ "updated": "2026-12-17T05:51+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,34 @@
  ],
  "news": [
   {
-   "title": "Air cargo spot rates spike 32% YoY in November",
-   "link": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
+   "title": "DP World adds four methanol dual-fuel vessels",
+   "link": "https://container-news.com/dp-world-adds-four-methanol-dual-fuel-vessels/",
+   "source": "Container News",
+   "date": "2026-12-17T05:30:00+00:00"
+  },
+  {
+   "title": "Saudi operated tanker sunk in attack off Djibouti",
+   "link": "https://www.seatrade-maritime.com/security/saudi-operated-tanker-sunk-in-attack-off-djibouti",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-17T01:11:23+00:00"
+  },
+  {
+   "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
+   "link": "https://gcaptain.com/maersk-upgrades-u-s-flag-fleet-with-larger-newer-ships/",
+   "source": "gCaptain",
+   "date": "2026-12-16T22:05:23+00:00"
+  },
+  {
+   "title": "LA Import Surge in December Could Stretch Peak Into Q1",
+   "link": "https://www.freightwaves.com/news/la-import-surge-in-december-could-stretch-peak-into-q1",
+   "source": "FreightWaves",
+   "date": "2026-12-16T21:57:50+00:00"
+  },
+  {
+   "title": "UniUni halts US pickups in thick of peak season",
+   "link": "https://www.supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/",
    "source": "Supply Chain Dive",
-   "date": "2026-12-16T20:49:00+00:00"
+   "date": "2026-12-16T21:30:22+00:00"
   },
   {
    "title": "Trending Topics: Once worth $2.1bn, Berlin logistics unicorn Forto files for insolvency",
@@ -168,28 +192,10 @@
    "date": "2026-12-16T20:18:28+00:00"
   },
   {
-   "title": "HHLA appoints Jelena Veljic as new Chief Financial Officer",
-   "link": "https://container-news.com/hhla-appoints-jelena-veljic-as-new-chief-financial-officer/",
-   "source": "Container News",
-   "date": "2026-12-16T20:00:30+00:00"
-  },
-  {
-   "title": "Shipper flags Ohio-bound load veering to LA, triggering $1M computer parts cargo theft bust",
-   "link": "https://www.freightwaves.com/news/shipper-flags-ohio-bound-load-veering-to-la-triggering-1m-computer-parts-cargo-theft-bust",
-   "source": "FreightWaves",
-   "date": "2026-12-16T19:55:33+00:00"
-  },
-  {
    "title": "Australia’s Woolworths’ Online Services Suspended Until 2027",
    "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581773/australias-woolworths-online-services-suspended-until-2027",
    "source": "SupplyChainBrain",
    "date": "2026-12-16T19:30:00+00:00"
-  },
-  {
-   "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
-   "link": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/",
-   "source": "gCaptain",
-   "date": "2026-12-16T19:09:37+00:00"
   },
   {
    "title": "BP plots 30-well exploration campaign through 2029",
@@ -198,40 +204,40 @@
    "date": "2026-12-16T13:30:00+00:00"
   },
   {
-   "title": "Three crew missing in attack on VLCC, drone hits tanker off Basrah",
-   "link": "https://www.seatrade-maritime.com/security/drone-hits-tanker-off-basrah-iraq",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-16T08:59:07+00:00"
-  },
-  {
-   "title": "2026 SONAR Wrapped",
-   "link": "https://www.freightwaves.com/news/2026-sonar-wrapped",
-   "source": "FreightWaves",
-   "date": "2026-12-16T19:48:11+00:00"
-  },
-  {
-   "title": "Port Houston plans the next Ship Channel upgrade",
-   "link": "https://container-news.com/port-houston-plans-the-next-ship-channel-upgrade/",
+   "title": "Circle Group prepares Lithuanian expansion ahead of new electronic road toll system",
+   "link": "https://container-news.com/circle-group-prepares-lithuanian-expansion-ahead-of-new-electronic-road-toll-system/",
    "source": "Container News",
-   "date": "2026-12-16T19:00:29+00:00"
+   "date": "2026-12-17T04:00:59+00:00"
   },
   {
-   "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
-   "link": "https://gcaptain.com/uk-vows-to-keep-smyrtos-detained-to-raise-cost-of-russian-oil-trade/",
+   "title": "Why Daily Weather Forecasts Are Failing Truckers",
+   "link": "https://www.freightwaves.com/news/why-daily-weather-forecasts-are-failing-truckers",
+   "source": "FreightWaves",
+   "date": "2026-12-16T21:57:06+00:00"
+  },
+  {
+   "title": "Tanker boom leads surge in ship values in 2026",
+   "link": "https://www.seatrade-maritime.com/tankers/tanker-boom-leads-surge-in-ship-values-in-2026",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-16T20:49:15+00:00"
+  },
+  {
+   "title": "Air cargo spot rates spike 32% YoY in November",
+   "link": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-16T20:49:00+00:00"
+  },
+  {
+   "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
+   "link": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/",
    "source": "gCaptain",
-   "date": "2026-12-16T18:46:02+00:00"
+   "date": "2026-12-16T19:09:37+00:00"
   },
   {
    "title": "Dave’s ‘Killer’ Bread Pulled from Shelves",
    "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16581731/daves-killer-bread-pulled-from-shelves",
    "source": "SupplyChainBrain",
    "date": "2026-12-16T17:27:10+00:00"
-  },
-  {
-   "title": "Stellantis reveals plans to periodically idle 11 North America plants in Q1",
-   "link": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-16T15:45:00+00:00"
   },
   {
    "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
@@ -246,40 +252,34 @@
    "date": "2026-12-16T12:30:00+00:00"
   },
   {
-   "title": "IMO calls on seafarers to share experiences of harassment at sea",
-   "link": "https://www.seatrade-maritime.com/crewing/imo-calls-on-seafarers-to-share-experiences-of-harassment-at-sea",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-16T08:01:22+00:00"
-  },
-  {
-   "title": "Florida truck broker sentenced to prison for $1M no-show USPS jobs",
-   "link": "https://www.freightwaves.com/news/florida-truck-broker-sentenced-to-prison-for-1m-no-show-usps-jobs",
-   "source": "FreightWaves",
-   "date": "2026-12-16T19:10:30+00:00"
-  },
-  {
-   "title": "U.S. Center for Maritime Innovation Convenes Regulators and Stakeholders to Derisk Approval Pathways for Maritime Advanced Nuclear Applications",
-   "link": "https://gcaptain.com/u-s-center-for-maritime-innovation-convenes-regulators-and-stakeholders-to-derisk-approval-pathways-for-maritime-advanced-nuclear-applications/",
-   "source": "gCaptain",
-   "date": "2026-12-16T18:18:49+00:00"
-  },
-  {
-   "title": "ONE clarifies cargo release procedures in Ghana",
-   "link": "https://container-news.com/one-clarifies-cargo-release-procedures-in-ghana/",
+   "title": "Port of Leith moves closer to commercial-scale green hydrogen and e-methanol production",
+   "link": "https://container-news.com/port-of-leith-moves-closer-to-commercial-scale-green-hydrogen-and-e-methanol-production/",
    "source": "Container News",
-   "date": "2026-12-16T18:00:25+00:00"
+   "date": "2026-12-17T02:00:57+00:00"
+  },
+  {
+   "title": "Railcar Shortage Ahead? 200,000 Old Cars Face Replacement",
+   "link": "https://www.freightwaves.com/news/railcar-shortage-ahead-200000-old-cars-face-replacement",
+   "source": "FreightWaves",
+   "date": "2026-12-16T21:55:46+00:00"
+  },
+  {
+   "title": "UK Vows to Keep Smyrtos Detained to Raise Cost of Russian Oil Trade",
+   "link": "https://gcaptain.com/uk-vows-to-keep-smyrtos-detained-to-raise-cost-of-russian-oil-trade/",
+   "source": "gCaptain",
+   "date": "2026-12-16T18:46:02+00:00"
+  },
+  {
+   "title": "Stellantis reveals plans to periodically idle 11 North America plants in Q1",
+   "link": "https://www.supplychaindive.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/886016/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-16T15:45:00+00:00"
   },
   {
    "title": "Taiwan Says It Has Signed Economic Framework Agreement With Japan",
    "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581683/taiwan-says-it-has-signed-economic-framework-agreement-with-japan",
    "source": "SupplyChainBrain",
    "date": "2026-12-16T15:30:20+00:00"
-  },
-  {
-   "title": "FedEx’s peak season operations receive a helping hand from robots",
-   "link": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-16T15:27:00+00:00"
   }
  ]
 }
