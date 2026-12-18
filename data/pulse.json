@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:44+00:00",
+ "updated": "2026-12-18T21:59+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,16 +156,46 @@
  ],
  "news": [
   {
-   "title": "DSV: road network fixes, leaks, earlier tech shift and value",
-   "link": "https://theloadstar.com/dsv-road-network-fixes-leaks-earlier-tech-shift-and-value/",
-   "source": "The Loadstar",
-   "date": "2026-12-18T12:13:48+00:00"
+   "title": "Deciphering Maersk’s positioning",
+   "link": "https://container-news.com/deciphering-maersks-positioning/",
+   "source": "Container News",
+   "date": "2026-12-18T21:00:44+00:00"
   },
   {
-   "title": "Maersk reintroduces temporary adjustments to Qilin service",
-   "link": "https://container-news.com/maersk-reintroduces-temporary-adjustments-to-qilin-service/",
-   "source": "Container News",
-   "date": "2026-12-18T12:00:03+00:00"
+   "title": "Insider fuel theft costs rise for fleets amid record diesel prices , Relay Payments says",
+   "link": "https://www.freightwaves.com/news/relay-payments-pulse-insider-fuel-theft",
+   "source": "FreightWaves",
+   "date": "2026-12-18T20:52:02+00:00"
+  },
+  {
+   "title": "COSCO Approves Construction of Nine Giant Car Carriers",
+   "link": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers/",
+   "source": "gCaptain",
+   "date": "2026-12-18T19:04:22+00:00"
+  },
+  {
+   "title": "New York Passes Law Improving Status of Amazon Delivery Drivers",
+   "link": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582369/new-york-passes-law-improving-status-of-amazon-delivery-drivers",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-18T18:39:25+00:00"
+  },
+  {
+   "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
+   "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-18T16:35:25+00:00"
+  },
+  {
+   "title": "Greek operator fined $2m over concealed oily-waste discharges",
+   "link": "https://www.seatrade-maritime.com/regulations/greek-operator-fined-2m-over-concealed-oily-waste-discharges",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-18T15:53:53+00:00"
+  },
+  {
+   "title": "Ocean freight rates ex-India set to rise as export volumes grow",
+   "link": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/",
+   "source": "The Loadstar",
+   "date": "2026-12-18T15:00:13+00:00"
   },
   {
    "title": "2026: The year shipping monetised mayhem",
@@ -174,46 +204,40 @@
    "date": "2026-12-18T09:55:00+00:00"
   },
   {
-   "title": "Mawani adds Red Sea express service at Jeddah Islamic Port",
-   "link": "https://www.seatrade-maritime.com/ports-logistics/mawani-adds-red-sea-express-service-at-jeddah-islamic-port",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-18T08:06:35+00:00"
-  },
-  {
-   "title": "State Dept. Cable Details 'Systemic' Operation to Divert Chips to China",
-   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16582138/state-dept-cable-details-systemic-operation-to-divert-chips-to-china",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-18T08:00:00+00:00"
-  },
-  {
-   "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
-   "link": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
-   "source": "FreightWaves",
-   "date": "2026-12-18T02:19:31+00:00"
-  },
-  {
-   "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
-   "link": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/",
-   "source": "gCaptain",
-   "date": "2026-12-17T21:32:50+00:00"
-  },
-  {
-   "title": "New York City passes bill tightening oversight on Amazon delivery model",
-   "link": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-17T21:29:00+00:00"
-  },
-  {
-   "title": "Carriers launch more intra-Asia services as rates hold pre-CNY",
-   "link": "https://theloadstar.com/carriers-launch-more-intra-asia-services-as-rates-hold-pre-cny/",
-   "source": "The Loadstar",
-   "date": "2026-12-18T12:09:08+00:00"
-  },
-  {
-   "title": "CMC expands reefer services in Dallas as US cold chain investments accelerate",
-   "link": "https://container-news.com/cmc-expands-reefer-services-in-dallas-as-us-cold-chain-investments-accelerate/",
+   "title": "CEVA Logistics expands Latin American vehicle logistics network with three acquisitions in Chile",
+   "link": "https://container-news.com/ceva-logistics-expands-latin-american-vehicle-logistics-network-with-three-acquisitions-in-chile/",
    "source": "Container News",
-   "date": "2026-12-18T11:00:01+00:00"
+   "date": "2026-12-18T20:00:43+00:00"
+  },
+  {
+   "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+   "link": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/",
+   "source": "gCaptain",
+   "date": "2026-12-18T18:59:29+00:00"
+  },
+  {
+   "title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected",
+   "link": "https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected",
+   "source": "FreightWaves",
+   "date": "2026-12-18T18:58:01+00:00"
+  },
+  {
+   "title": "GM Decelerates Effort to Pull Supply Chains from China, Sources Say",
+   "link": "https://www.supplychainbrain.com/industries/automotive/article/16582347/gm-decelerates-effort-to-pull-supply-chains-from-china-sources-say",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-18T16:38:38+00:00"
+  },
+  {
+   "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+   "link": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-18T15:41:33+00:00"
+  },
+  {
+   "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
+   "link": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/",
+   "source": "The Loadstar",
+   "date": "2026-12-18T13:24:09+00:00"
   },
   {
    "title": "Avenir LNG returns to China for bunker newbuild brace",
@@ -222,64 +246,40 @@
    "date": "2026-12-18T09:54:16+00:00"
   },
   {
-   "title": "Report: Agencies Downplayed Risk of PFAS in U.S. Food Supply for Decades",
-   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582203/report-agencies-downplayed-risk-of-pfas-in-us-food-supply-for-decades",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-18T08:00:00+00:00"
-  },
-  {
-   "title": "Container fires dominate safety forum meeting",
-   "link": "https://www.seatrade-maritime.com/containers/container-fires-dominate-safety-forum-meeting",
+   "title": "Mawani adds Red Sea express service at Jeddah Islamic Port",
+   "link": "https://www.seatrade-maritime.com/ports-logistics/mawani-adds-red-sea-express-service-at-jeddah-islamic-port",
    "source": "Seatrade Maritime",
-   "date": "2026-12-18T07:25:40+00:00"
+   "date": "2026-12-18T08:06:35+00:00"
   },
   {
-   "title": "Lytx launches AI suite that lets fleets build custom video safety detections",
-   "link": "https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections",
-   "source": "FreightWaves",
-   "date": "2026-12-17T21:20:13+00:00"
-  },
-  {
-   "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
-   "link": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/",
-   "source": "gCaptain",
-   "date": "2026-12-17T21:17:05+00:00"
-  },
-  {
-   "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
-   "link": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-17T14:41:41+00:00"
-  },
-  {
-   "title": "Schmidt bags Freja’s better-margin network to make K+N Road matter",
-   "link": "https://theloadstar.com/schmidt-bags-frejas-better-margin-network-to-make-kn-road-matter/",
-   "source": "The Loadstar",
-   "date": "2026-12-18T11:43:14+00:00"
-  },
-  {
-   "title": "CMA CGM and Fenix Marine Services unveil major expansion plans at Port of Los Angeles",
-   "link": "https://container-news.com/cma-cgm-and-fenix-marine-services-unveil-major-expansion-plans-at-port-of-los-angeles/",
+   "title": "IAG Cargo doubles Australian services with new daily Melbourne route",
+   "link": "https://container-news.com/iag-cargo-doubles-australian-services-with-new-daily-melbourne-route/",
    "source": "Container News",
-   "date": "2026-12-18T10:00:00+00:00"
+   "date": "2026-12-18T19:00:54+00:00"
   },
   {
-   "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
-   "link": "https://splash247.com/mixed-fortunes-for-orsted-on-two-irish-sea-wind-farms/",
-   "source": "Splash247",
-   "date": "2026-12-18T09:40:00+00:00"
+   "title": "Rheinmetall Eyes Tampa Frigate Shipyard, Contingent on U.S. Navy Selection",
+   "link": "https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/",
+   "source": "gCaptain",
+   "date": "2026-12-18T18:49:19+00:00"
   },
   {
-   "title": "The Secret Payoff of Connecting Your Supply Chain Data",
-   "link": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16579625/the-secret-payoff-of-connecting-your-supply-chain-data",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-18T08:00:00+00:00"
+   "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
+   "link": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength",
+   "source": "FreightWaves",
+   "date": "2026-12-18T18:46:01+00:00"
   },
   {
-   "title": "Are we becoming accustomed to the deaths of civilian seafarers?",
-   "link": "https://www.seatrade-maritime.com/crewing/are-we-becoming-accustomed-to-the-deaths-of-civilian-seafarers-",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-18T04:24:20+00:00"
+   "title": "Fears a pre-CNY shipping rush could increase port congestion",
+   "link": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/",
+   "source": "The Loadstar",
+   "date": "2026-12-18T13:12:17+00:00"
+  },
+  {
+   "title": "Campbell’s freight costs pushed higher by truck driver shortage",
+   "link": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-18T12:35:00+00:00"
   }
  ]
 }
