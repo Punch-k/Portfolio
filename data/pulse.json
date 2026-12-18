@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:21+00:00",
+ "updated": "2026-12-18T12:44+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,28 +156,40 @@
  ],
  "news": [
   {
-   "title": "Kuehne+Nagel to acquire FREJA to strengthen Nordic logistics network",
-   "link": "https://container-news.com/kuehnenagel-to-acquire-freja-to-strengthen-nordic-logistics-network/",
-   "source": "Container News",
-   "date": "2026-12-18T04:24:49+00:00"
+   "title": "DSV: road network fixes, leaks, earlier tech shift and value",
+   "link": "https://theloadstar.com/dsv-road-network-fixes-leaks-earlier-tech-shift-and-value/",
+   "source": "The Loadstar",
+   "date": "2026-12-18T12:13:48+00:00"
   },
   {
-   "title": "Are we becoming accustomed to the deaths of civilian seafarers?",
-   "link": "https://www.seatrade-maritime.com/crewing/are-we-becoming-accustomed-to-the-deaths-of-civilian-seafarers-",
+   "title": "Maersk reintroduces temporary adjustments to Qilin service",
+   "link": "https://container-news.com/maersk-reintroduces-temporary-adjustments-to-qilin-service/",
+   "source": "Container News",
+   "date": "2026-12-18T12:00:03+00:00"
+  },
+  {
+   "title": "2026: The year shipping monetised mayhem",
+   "link": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
+   "source": "Splash247",
+   "date": "2026-12-18T09:55:00+00:00"
+  },
+  {
+   "title": "Mawani adds Red Sea express service at Jeddah Islamic Port",
+   "link": "https://www.seatrade-maritime.com/ports-logistics/mawani-adds-red-sea-express-service-at-jeddah-islamic-port",
    "source": "Seatrade Maritime",
-   "date": "2026-12-18T04:24:20+00:00"
+   "date": "2026-12-18T08:06:35+00:00"
+  },
+  {
+   "title": "State Dept. Cable Details 'Systemic' Operation to Divert Chips to China",
+   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16582138/state-dept-cable-details-systemic-operation-to-divert-chips-to-china",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-18T08:00:00+00:00"
   },
   {
    "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
    "link": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
    "source": "FreightWaves",
    "date": "2026-12-18T02:19:31+00:00"
-  },
-  {
-   "title": "Marcus Evans Announces the Supply Chain Europe Summit in Montreux",
-   "link": "https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16582257/marcus-evans-announces-the-supply-chain-europe-summit-in-montreux",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-18T00:52:16+00:00"
   },
   {
    "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
@@ -192,34 +204,34 @@
    "date": "2026-12-17T21:29:00+00:00"
   },
   {
-   "title": "2026: The year shipping monetised mayhem",
-   "link": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
-   "source": "Splash247",
-   "date": "2026-12-17T21:00:00+00:00"
-  },
-  {
-   "title": "Citadel: What do LLMs remember about the markets?",
-   "link": "https://theloadstar.com/citadel-what-do-llms-remember-about-the-markets/",
+   "title": "Carriers launch more intra-Asia services as rates hold pre-CNY",
+   "link": "https://theloadstar.com/carriers-launch-more-intra-asia-services-as-rates-hold-pre-cny/",
    "source": "The Loadstar",
-   "date": "2026-12-17T18:59:29+00:00"
+   "date": "2026-12-18T12:09:08+00:00"
   },
   {
-   "title": "CMA CGM and Fenix Marine plan $500m Port of LA terminal upgrade",
-   "link": "https://www.seatrade-maritime.com/ports-logistics/cma-cgm-and-fenix-marine-plan-500m-port-of-la-terminal-upgrade",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-18T03:31:10+00:00"
-  },
-  {
-   "title": "GEODIS and sennder launch electric freight corridor between Belgium and Germany",
-   "link": "https://container-news.com/geodis-and-sennder-launch-electric-freight-corridor-between-belgium-and-germany/",
+   "title": "CMC expands reefer services in Dallas as US cold chain investments accelerate",
+   "link": "https://container-news.com/cmc-expands-reefer-services-in-dallas-as-us-cold-chain-investments-accelerate/",
    "source": "Container News",
-   "date": "2026-12-18T02:00:43+00:00"
+   "date": "2026-12-18T11:00:01+00:00"
   },
   {
-   "title": "Marcus Evans Announces the Supply Chain & Logistics Summit in Las Vegas",
-   "link": "https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16582256/marcus-evans-announces-the-supply-chain-logistics-summit-in-las-vegas",
+   "title": "Avenir LNG returns to China for bunker newbuild brace",
+   "link": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/",
+   "source": "Splash247",
+   "date": "2026-12-18T09:54:16+00:00"
+  },
+  {
+   "title": "Report: Agencies Downplayed Risk of PFAS in U.S. Food Supply for Decades",
+   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582203/report-agencies-downplayed-risk-of-pfas-in-us-food-supply-for-decades",
    "source": "SupplyChainBrain",
-   "date": "2026-12-18T00:48:12+00:00"
+   "date": "2026-12-18T08:00:00+00:00"
+  },
+  {
+   "title": "Container fires dominate safety forum meeting",
+   "link": "https://www.seatrade-maritime.com/containers/container-fires-dominate-safety-forum-meeting",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-18T07:25:40+00:00"
   },
   {
    "title": "Lytx launches AI suite that lets fleets build custom video safety detections",
@@ -234,52 +246,40 @@
    "date": "2026-12-17T21:17:05+00:00"
   },
   {
-   "title": "Precious Shipping ramps up tanker push",
-   "link": "https://splash247.com/precious-shipping-ramps-up-tanker-push/",
-   "source": "Splash247",
-   "date": "2026-12-17T20:40:00+00:00"
-  },
-  {
-   "title": "Peter Tirschwell: Fixed rates fade into the sunset",
-   "link": "https://theloadstar.com/peter-tirschwell-fixed-rates-fade-into-the-sunset/",
-   "source": "The Loadstar",
-   "date": "2026-12-17T18:30:05+00:00"
-  },
-  {
    "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
    "link": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
    "source": "Supply Chain Dive",
    "date": "2026-12-17T14:41:41+00:00"
   },
   {
-   "title": "Tariff turmoil and cyber risks cloud 2027 transpacific outlook",
-   "link": "https://www.seatrade-maritime.com/ports-logistics/tariff-turmoil-and-cyber-risks-cloud-2027-transpacific-outlook",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-18T01:58:50+00:00"
+   "title": "Schmidt bags Freja’s better-margin network to make K+N Road matter",
+   "link": "https://theloadstar.com/schmidt-bags-frejas-better-margin-network-to-make-kn-road-matter/",
+   "source": "The Loadstar",
+   "date": "2026-12-18T11:43:14+00:00"
   },
   {
-   "title": "Chief Procurement Officer Summit to Convene Senior Procurement Leaders in Las Vegas",
-   "link": "https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16582254/chief-procurement-officer-summit-to-convene-senior-procurement-leaders-in-las-vegas",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-18T00:43:06+00:00"
-  },
-  {
-   "title": "Port of Amsterdam’s transition fund awards for biogas facility improvement",
-   "link": "https://container-news.com/port-of-amsterdams-transition-fund-awards-for-biogas-facility-improvement/",
+   "title": "CMA CGM and Fenix Marine Services unveil major expansion plans at Port of Los Angeles",
+   "link": "https://container-news.com/cma-cgm-and-fenix-marine-services-unveil-major-expansion-plans-at-port-of-los-angeles/",
    "source": "Container News",
-   "date": "2026-12-18T00:23:42+00:00"
+   "date": "2026-12-18T10:00:00+00:00"
   },
   {
-   "title": "Sysco closes $29B deal following 8-month FTC probe",
-   "link": "https://www.freightwaves.com/news/sysco-closes-29b-deal-following-8-month-ftc-probe",
-   "source": "FreightWaves",
-   "date": "2026-12-17T20:20:06+00:00"
-  },
-  {
-   "title": "BW LPG moves to buy chartered-in VLGC",
-   "link": "https://splash247.com/bw-lpg-moves-to-buy-chartered-in-vlgc/",
+   "title": "Mixed fortunes for Ørsted on two Irish Sea wind farms",
+   "link": "https://splash247.com/mixed-fortunes-for-orsted-on-two-irish-sea-wind-farms/",
    "source": "Splash247",
-   "date": "2026-12-17T20:20:00+00:00"
+   "date": "2026-12-18T09:40:00+00:00"
+  },
+  {
+   "title": "The Secret Payoff of Connecting Your Supply Chain Data",
+   "link": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16579625/the-secret-payoff-of-connecting-your-supply-chain-data",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-18T08:00:00+00:00"
+  },
+  {
+   "title": "Are we becoming accustomed to the deaths of civilian seafarers?",
+   "link": "https://www.seatrade-maritime.com/crewing/are-we-becoming-accustomed-to-the-deaths-of-civilian-seafarers-",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-18T04:24:20+00:00"
   }
  ]
 }
