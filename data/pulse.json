@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:58+00:00",
+ "updated": "2026-12-20T12:13+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,22 +156,22 @@
  ],
  "news": [
   {
-   "title": "CMA CGM adds Port Said and revises EPIC service rotation",
-   "link": "https://container-news.com/cma-cgm-adds-port-said-and-revises-epic-service-rotation/",
+   "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist",
+   "source": "FreightWaves",
+   "date": "2026-12-20T12:00:00+00:00"
+  },
+  {
+   "title": "European Commission approves first Indian ship recycling facilities",
+   "link": "https://container-news.com/european-commission-approves-first-indian-ship-recycling-facilities/",
    "source": "Container News",
-   "date": "2026-12-20T04:23:51+00:00"
+   "date": "2026-12-20T10:04:06+00:00"
   },
   {
    "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
    "link": "https://gcaptain.com/three-people-survive-us-strike-on-suspected-drug-smuggling-boat/",
    "source": "gCaptain",
    "date": "2026-12-20T02:58:37+00:00"
-  },
-  {
-   "title": "Why truckload capacity didn’t recover in 2026",
-   "link": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
-   "source": "FreightWaves",
-   "date": "2026-12-20T01:30:00+00:00"
   },
   {
    "title": "New York Passes Law Improving Status of Amazon Delivery Drivers",
@@ -204,22 +204,22 @@
    "date": "2026-12-18T09:55:00+00:00"
   },
   {
+   "title": "ZIM adds Phuoc An port call to Z7S service",
+   "link": "https://container-news.com/zim-adds-phuoc-an-port-call-to-z7s-service/",
+   "source": "Container News",
+   "date": "2026-12-20T08:34:14+00:00"
+  },
+  {
    "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
    "link": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
    "source": "gCaptain",
    "date": "2026-12-20T02:39:09+00:00"
   },
   {
-   "title": "Greek shipowner Alberta Shipmanagement expands containership orderbook",
-   "link": "https://container-news.com/greek-shipowner-alberta-shipmanagement-expands-containership-orderbook/",
-   "source": "Container News",
-   "date": "2026-12-20T02:00:48+00:00"
-  },
-  {
-   "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
-   "link": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers",
+   "title": "Why truckload capacity didn’t recover in 2026",
+   "link": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
    "source": "FreightWaves",
-   "date": "2026-12-19T18:33:38+00:00"
+   "date": "2026-12-20T01:30:00+00:00"
   },
   {
    "title": "GM Decelerates Effort to Pull Supply Chains from China, Sources Say",
@@ -252,10 +252,10 @@
    "date": "2026-12-18T08:06:35+00:00"
   },
   {
-   "title": "Port of Los Angeles sets record cargo handling in November",
-   "link": "https://container-news.com/port-of-los-angeles-sets-record-cargo-handling-in-november/",
+   "title": "Yang Ming expands China–Red Sea coverage through slot agreement",
+   "link": "https://container-news.com/yang-ming-expands-china-red-sea-coverage-through-slot-agreement/",
    "source": "Container News",
-   "date": "2026-12-19T23:45:08+00:00"
+   "date": "2026-12-20T06:30:52+00:00"
   },
   {
    "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
@@ -264,10 +264,10 @@
    "date": "2026-12-19T18:55:49+00:00"
   },
   {
-   "title": "Changes in EPA ‘27 going through with earlier proposals",
-   "link": "https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals",
+   "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
+   "link": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers",
    "source": "FreightWaves",
-   "date": "2026-12-18T23:41:02+00:00"
+   "date": "2026-12-19T18:33:38+00:00"
   },
   {
    "title": "Fears a pre-CNY shipping rush could increase port congestion",
