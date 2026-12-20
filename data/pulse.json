@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:21+00:00",
+ "updated": "2026-12-20T21:36+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,16 @@
  ],
  "news": [
   {
-   "title": "Northern Sea Route container traffic grows but Asia–Europe trade remains limited",
-   "link": "https://container-news.com/northern-sea-route-container-traffic-grows-but-asia-europe-trade-remains-limited/",
+   "title": "COSCO moves to pool multipurpose fleets",
+   "link": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/",
+   "source": "Splash247",
+   "date": "2026-12-20T20:14:48+00:00"
+  },
+  {
+   "title": "Melbourne Intermodal Terminal expands biosecurity services",
+   "link": "https://container-news.com/melbourne-intermodal-terminal-expands-biosecurity-services/",
    "source": "Container News",
-   "date": "2026-12-20T16:00:56+00:00"
+   "date": "2026-12-20T20:00:00+00:00"
   },
   {
    "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
@@ -198,22 +204,22 @@
    "date": "2026-12-18T15:00:13+00:00"
   },
   {
-   "title": "2026: The year shipping monetised mayhem",
-   "link": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/",
+   "title": "Ernst Russ triples bulker fleet with Cargill-backed double",
+   "link": "https://splash247.com/ernst-russ-triples-bulker-fleet-with-cargill-backed-double/",
    "source": "Splash247",
-   "date": "2026-12-18T09:55:00+00:00"
+   "date": "2026-12-20T20:12:49+00:00"
+  },
+  {
+   "title": "The Gateway Doctrine: How CMA CGM is buying the end of the journey",
+   "link": "https://container-news.com/the-gateway-doctrine-how-cma-cgm-is-buying-the-end-of-the-journey/",
+   "source": "Container News",
+   "date": "2026-12-20T18:00:28+00:00"
   },
   {
    "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
    "link": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
    "source": "gCaptain",
    "date": "2026-12-20T15:13:55+00:00"
-  },
-  {
-   "title": "Yang Ming and KMTC adjust intra-Asia slot arrangements",
-   "link": "https://container-news.com/yang-ming-and-kmtc-adjust-intra-asia-slot-arrangements/",
-   "source": "Container News",
-   "date": "2026-12-20T14:01:31+00:00"
   },
   {
    "title": "Why truckload capacity didn’t recover in 2026",
@@ -240,22 +246,22 @@
    "date": "2026-12-18T13:24:09+00:00"
   },
   {
-   "title": "Avenir LNG returns to China for bunker newbuild brace",
-   "link": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/",
-   "source": "Splash247",
-   "date": "2026-12-18T09:54:16+00:00"
-  },
-  {
    "title": "Mawani adds Red Sea express service at Jeddah Islamic Port",
    "link": "https://www.seatrade-maritime.com/ports-logistics/mawani-adds-red-sea-express-service-at-jeddah-islamic-port",
    "source": "Seatrade Maritime",
    "date": "2026-12-18T08:06:35+00:00"
   },
   {
-   "title": "Maersk’s Aliança expands Brazilian cabotage network through Norcoast",
-   "link": "https://container-news.com/maersks-alianca-expands-brazilian-cabotage-network-through-norcoast/",
+   "title": "Karpowership lands two-vessel deal in Venezuela",
+   "link": "https://splash247.com/karpowership-lands-two-vessel-deal-in-venezuela/",
+   "source": "Splash247",
+   "date": "2026-12-20T20:09:09+00:00"
+  },
+  {
+   "title": "Northern Sea Route container traffic grows but Asia–Europe trade remains limited",
+   "link": "https://container-news.com/northern-sea-route-container-traffic-grows-but-asia-europe-trade-remains-limited/",
    "source": "Container News",
-   "date": "2026-12-20T12:12:29+00:00"
+   "date": "2026-12-20T16:00:56+00:00"
   },
   {
    "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
@@ -274,12 +280,6 @@
    "link": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/",
    "source": "The Loadstar",
    "date": "2026-12-18T13:12:17+00:00"
-  },
-  {
-   "title": "Campbell’s freight costs pushed higher by truck driver shortage",
-   "link": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-18T12:35:00+00:00"
   }
  ]
 }
