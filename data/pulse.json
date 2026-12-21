@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:38+00:00",
+ "updated": "2026-12-21T15:16+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,22 +156,40 @@
  ],
  "news": [
   {
-   "title": "MSC replaces Felixstowe with Le Havre on Mexico Gulf Express",
-   "link": "https://container-news.com/msc-replaces-felixstowe-with-le-havre-on-mexico-gulf-express/",
+   "title": "U.S. Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case",
+   "link": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582521/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-21T14:57:34+00:00"
+  },
+  {
+   "title": "UniUni on brink of full US shutdown, Christmas parcel deliveries stranded",
+   "link": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+   "source": "FreightWaves",
+   "date": "2026-12-21T14:42:10+00:00"
+  },
+  {
+   "title": "Emirates SkyCargo expands global freighter network to 68 destinations",
+   "link": "https://container-news.com/emirates-skycargo-expands-global-freighter-network-to-68-destinations/",
    "source": "Container News",
-   "date": "2026-12-21T04:12:48+00:00"
+   "date": "2026-12-21T14:00:39+00:00"
   },
   {
-   "title": "Four vessels struck off Iraq and in Strait of Hormuz",
-   "link": "https://www.seatrade-maritime.com/security/four-vessels-struck-off-iraq-and-in-strait-of-hormuz",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-21T03:38:41+00:00"
-  },
-  {
-   "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
-   "link": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
+   "title": "China’s ‘Liaoning’ Carrier Returns After Record Two-month Combat Training Mission",
+   "link": "https://gcaptain.com/chinas-liaoning-carrier-returns-after-record-two-month-combat-training-mission/",
    "source": "gCaptain",
-   "date": "2026-12-21T03:03:56+00:00"
+   "date": "2026-12-21T13:33:36+00:00"
+  },
+  {
+   "title": "Containership reinsurance costs to jump 24% in 2027",
+   "link": "https://www.seatrade-maritime.com/insurance/containership-reinsurance-costs-to-jump-24-in-2027",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-21T13:28:18+00:00"
+  },
+  {
+   "title": "Extended box ship charters show carrier confidence for 2027",
+   "link": "https://theloadstar.com/extended-box-ship-charters-show-carrier-confidence-for-2027/",
+   "source": "The Loadstar",
+   "date": "2026-12-21T13:12:37+00:00"
   },
   {
    "title": "COSCO moves to pool multipurpose fleets",
@@ -180,40 +198,46 @@
    "date": "2026-12-20T20:14:48+00:00"
   },
   {
-   "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
-   "link": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist",
-   "source": "FreightWaves",
-   "date": "2026-12-20T12:00:00+00:00"
-  },
-  {
-   "title": "New York Passes Law Improving Status of Amazon Delivery Drivers",
-   "link": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582369/new-york-passes-law-improving-status-of-amazon-delivery-drivers",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-18T18:39:25+00:00"
-  },
-  {
    "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
    "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
    "source": "Supply Chain Dive",
    "date": "2026-12-18T16:35:25+00:00"
   },
   {
-   "title": "Ocean freight rates ex-India set to rise as export volumes grow",
-   "link": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/",
-   "source": "The Loadstar",
-   "date": "2026-12-18T15:00:13+00:00"
+   "title": "Bulk Logistics Is Ripe for AI, but Execution Still Wins",
+   "link": "https://www.freightwaves.com/news/bulk-logistics-is-ripe-for-ai-but-execution-still-wins",
+   "source": "FreightWaves",
+   "date": "2026-12-21T14:39:39+00:00"
   },
   {
-   "title": "DynaLiners Shares Index falls as maritime stocks come under renewed pressure",
-   "link": "https://container-news.com/dynaliners-shares-index-falls-as-maritime-stocks-come-under-renewed-pressure/",
+   "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
+   "link": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/",
+   "source": "gCaptain",
+   "date": "2026-12-21T13:30:57+00:00"
+  },
+  {
+   "title": "Yusen Logistics expands German operations with new 30,000 sqm facility",
+   "link": "https://container-news.com/yusen-logistics-expands-german-operations-with-new-30000-sqm-facility/",
    "source": "Container News",
-   "date": "2026-12-21T02:00:47+00:00"
+   "date": "2026-12-21T13:00:37+00:00"
   },
   {
-   "title": "HD Hyundai inks shipbuilding MoU with Peru shipyard",
-   "link": "https://www.seatrade-maritime.com/shipyards/hd-hyundai-inks-shipbuilding-mou-with-peru-shipyard",
+   "title": "Setback for UP-NS rail merger as support statements are withdrawn",
+   "link": "https://theloadstar.com/setback-for-up-ns-rail-merger-as-support-statements-are-withdrawn/",
+   "source": "The Loadstar",
+   "date": "2026-12-21T12:52:29+00:00"
+  },
+  {
+   "title": "BW LPG cashes in on strong VLGC values with fleet renewal",
+   "link": "https://www.seatrade-maritime.com/tankers/bw-lpg-cashes-in-on-strong-vlgc-values-with-fleet-renewal",
    "source": "Seatrade Maritime",
-   "date": "2026-12-21T01:35:24+00:00"
+   "date": "2026-12-21T11:50:40+00:00"
+  },
+  {
+   "title": "Mexican Waterways Choked with Waste from Booming Tequila Industry",
+   "link": "https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16582498/mexican-waterways-choked-with-waste-from-booming-tequila-industry",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-21T11:18:00+00:00"
   },
   {
    "title": "Ernst Russ triples bulker fleet with Cargill-backed double",
@@ -222,64 +246,40 @@
    "date": "2026-12-20T20:12:49+00:00"
   },
   {
-   "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
-   "link": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder/",
-   "source": "gCaptain",
-   "date": "2026-12-20T15:34:06+00:00"
-  },
-  {
-   "title": "Why truckload capacity didn’t recover in 2026",
-   "link": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
-   "source": "FreightWaves",
-   "date": "2026-12-20T01:30:00+00:00"
-  },
-  {
-   "title": "GM Decelerates Effort to Pull Supply Chains from China, Sources Say",
-   "link": "https://www.supplychainbrain.com/industries/automotive/article/16582347/gm-decelerates-effort-to-pull-supply-chains-from-china-sources-say",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-18T16:38:38+00:00"
-  },
-  {
    "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
    "link": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
    "source": "Supply Chain Dive",
    "date": "2026-12-18T15:41:33+00:00"
   },
   {
-   "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
-   "link": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/",
-   "source": "The Loadstar",
-   "date": "2026-12-18T13:24:09+00:00"
-  },
-  {
-   "title": "Dalian automated container terminal slashes stowage planning to 5 minutes",
-   "link": "https://www.seatrade-maritime.com/ports-logistics/dalian-automated-container-terminal-slashes-stowage-planning-to-5-minutes",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-21T01:22:11+00:00"
-  },
-  {
-   "title": "Nord Gas Solutions secures LNG bunkering vessel equipment order",
-   "link": "https://container-news.com/nord-gas-solutions-secures-lng-bunkering-vessel-equipment-order/",
-   "source": "Container News",
-   "date": "2026-12-21T00:12:43+00:00"
-  },
-  {
-   "title": "Karpowership lands two-vessel deal in Venezuela",
-   "link": "https://splash247.com/karpowership-lands-two-vessel-deal-in-venezuela/",
-   "source": "Splash247",
-   "date": "2026-12-20T20:09:09+00:00"
-  },
-  {
-   "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
-   "link": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
-   "source": "gCaptain",
-   "date": "2026-12-20T15:13:55+00:00"
-  },
-  {
-   "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
-   "link": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers",
+   "title": "STB orders Union Pacific to complete probe into CEO’s retaliation threats",
+   "link": "https://www.freightwaves.com/news/stb-orders-union-pacific-to-complete-probe-into-ceos-retaliation-threats",
    "source": "FreightWaves",
-   "date": "2026-12-19T18:33:38+00:00"
+   "date": "2026-12-21T14:33:33+00:00"
+  },
+  {
+   "title": "After Forto: did venture capital get freight forwarding wrong?",
+   "link": "https://theloadstar.com/after-forto-did-venture-capital-get-freight-forwarding-wrong/",
+   "source": "The Loadstar",
+   "date": "2026-12-21T12:17:53+00:00"
+  },
+  {
+   "title": "Port Freeport welcomes Maersk’s Gulf Ocean Express Service",
+   "link": "https://container-news.com/port-freeport-welcomes-maersks-gulf-ocean-express-service/",
+   "source": "Container News",
+   "date": "2026-12-21T12:00:37+00:00"
+  },
+  {
+   "title": "Container shipping’s 7-Up still fizzing",
+   "link": "https://www.seatrade-maritime.com/containers/container-shipping-s-7-up-still-fizzing",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-21T11:10:37+00:00"
+  },
+  {
+   "title": "U.S. Retailers Must Identify Origins of Some Beef Under Farm Bill",
+   "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16582497/us-retailers-must-identify-origins-of-some-beef-under-farm-bill",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-21T11:06:00+00:00"
   }
  ]
 }
