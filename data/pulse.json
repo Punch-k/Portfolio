@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:36+00:00",
+ "updated": "2026-12-21T05:38+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,22 +156,28 @@
  ],
  "news": [
   {
+   "title": "MSC replaces Felixstowe with Le Havre on Mexico Gulf Express",
+   "link": "https://container-news.com/msc-replaces-felixstowe-with-le-havre-on-mexico-gulf-express/",
+   "source": "Container News",
+   "date": "2026-12-21T04:12:48+00:00"
+  },
+  {
+   "title": "Four vessels struck off Iraq and in Strait of Hormuz",
+   "link": "https://www.seatrade-maritime.com/security/four-vessels-struck-off-iraq-and-in-strait-of-hormuz",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-21T03:38:41+00:00"
+  },
+  {
+   "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
+   "link": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
+   "source": "gCaptain",
+   "date": "2026-12-21T03:03:56+00:00"
+  },
+  {
    "title": "COSCO moves to pool multipurpose fleets",
    "link": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/",
    "source": "Splash247",
    "date": "2026-12-20T20:14:48+00:00"
-  },
-  {
-   "title": "Melbourne Intermodal Terminal expands biosecurity services",
-   "link": "https://container-news.com/melbourne-intermodal-terminal-expands-biosecurity-services/",
-   "source": "Container News",
-   "date": "2026-12-20T20:00:00+00:00"
-  },
-  {
-   "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
-   "link": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder/",
-   "source": "gCaptain",
-   "date": "2026-12-20T15:34:06+00:00"
   },
   {
    "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
@@ -192,16 +198,22 @@
    "date": "2026-12-18T16:35:25+00:00"
   },
   {
-   "title": "Greek operator fined $2m over concealed oily-waste discharges",
-   "link": "https://www.seatrade-maritime.com/regulations/greek-operator-fined-2m-over-concealed-oily-waste-discharges",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-18T15:53:53+00:00"
-  },
-  {
    "title": "Ocean freight rates ex-India set to rise as export volumes grow",
    "link": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/",
    "source": "The Loadstar",
    "date": "2026-12-18T15:00:13+00:00"
+  },
+  {
+   "title": "DynaLiners Shares Index falls as maritime stocks come under renewed pressure",
+   "link": "https://container-news.com/dynaliners-shares-index-falls-as-maritime-stocks-come-under-renewed-pressure/",
+   "source": "Container News",
+   "date": "2026-12-21T02:00:47+00:00"
+  },
+  {
+   "title": "HD Hyundai inks shipbuilding MoU with Peru shipyard",
+   "link": "https://www.seatrade-maritime.com/shipyards/hd-hyundai-inks-shipbuilding-mou-with-peru-shipyard",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-21T01:35:24+00:00"
   },
   {
    "title": "Ernst Russ triples bulker fleet with Cargill-backed double",
@@ -210,16 +222,10 @@
    "date": "2026-12-20T20:12:49+00:00"
   },
   {
-   "title": "The Gateway Doctrine: How CMA CGM is buying the end of the journey",
-   "link": "https://container-news.com/the-gateway-doctrine-how-cma-cgm-is-buying-the-end-of-the-journey/",
-   "source": "Container News",
-   "date": "2026-12-20T18:00:28+00:00"
-  },
-  {
-   "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
-   "link": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+   "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
+   "link": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder/",
    "source": "gCaptain",
-   "date": "2026-12-20T15:13:55+00:00"
+   "date": "2026-12-20T15:34:06+00:00"
   },
   {
    "title": "Why truckload capacity didn’t recover in 2026",
@@ -246,10 +252,16 @@
    "date": "2026-12-18T13:24:09+00:00"
   },
   {
-   "title": "Mawani adds Red Sea express service at Jeddah Islamic Port",
-   "link": "https://www.seatrade-maritime.com/ports-logistics/mawani-adds-red-sea-express-service-at-jeddah-islamic-port",
+   "title": "Dalian automated container terminal slashes stowage planning to 5 minutes",
+   "link": "https://www.seatrade-maritime.com/ports-logistics/dalian-automated-container-terminal-slashes-stowage-planning-to-5-minutes",
    "source": "Seatrade Maritime",
-   "date": "2026-12-18T08:06:35+00:00"
+   "date": "2026-12-21T01:22:11+00:00"
+  },
+  {
+   "title": "Nord Gas Solutions secures LNG bunkering vessel equipment order",
+   "link": "https://container-news.com/nord-gas-solutions-secures-lng-bunkering-vessel-equipment-order/",
+   "source": "Container News",
+   "date": "2026-12-21T00:12:43+00:00"
   },
   {
    "title": "Karpowership lands two-vessel deal in Venezuela",
@@ -258,28 +270,16 @@
    "date": "2026-12-20T20:09:09+00:00"
   },
   {
-   "title": "Northern Sea Route container traffic grows but Asia–Europe trade remains limited",
-   "link": "https://container-news.com/northern-sea-route-container-traffic-grows-but-asia-europe-trade-remains-limited/",
-   "source": "Container News",
-   "date": "2026-12-20T16:00:56+00:00"
-  },
-  {
-   "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
-   "link": "https://gcaptain.com/three-people-survive-us-strike-on-suspected-drug-smuggling-boat/",
+   "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+   "link": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
    "source": "gCaptain",
-   "date": "2026-12-20T02:58:37+00:00"
+   "date": "2026-12-20T15:13:55+00:00"
   },
   {
    "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
    "link": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers",
    "source": "FreightWaves",
    "date": "2026-12-19T18:33:38+00:00"
-  },
-  {
-   "title": "Fears a pre-CNY shipping rush could increase port congestion",
-   "link": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/",
-   "source": "The Loadstar",
-   "date": "2026-12-18T13:12:17+00:00"
   }
  ]
 }
