@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:16+00:00",
+ "updated": "2026-12-22T00:34+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,28 +156,46 @@
  ],
  "news": [
   {
-   "title": "U.S. Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case",
-   "link": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582521/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-21T14:57:34+00:00"
-  },
-  {
-   "title": "UniUni on brink of full US shutdown, Christmas parcel deliveries stranded",
-   "link": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
-   "source": "FreightWaves",
-   "date": "2026-12-21T14:42:10+00:00"
-  },
-  {
-   "title": "Emirates SkyCargo expands global freighter network to 68 destinations",
-   "link": "https://container-news.com/emirates-skycargo-expands-global-freighter-network-to-68-destinations/",
+   "title": "KTZ Express targets 800 container trains on Middle Corridor and explores Maersk cooperation",
+   "link": "https://container-news.com/ktz-express-targets-800-container-trains-on-middle-corridor-and-explores-maersk-cooperation/",
    "source": "Container News",
-   "date": "2026-12-21T14:00:39+00:00"
+   "date": "2026-12-22T00:30:25+00:00"
   },
   {
-   "title": "China’s ‘Liaoning’ Carrier Returns After Record Two-month Combat Training Mission",
-   "link": "https://gcaptain.com/chinas-liaoning-carrier-returns-after-record-two-month-combat-training-mission/",
+   "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
+   "link": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners/",
    "source": "gCaptain",
-   "date": "2026-12-21T13:33:36+00:00"
+   "date": "2026-12-21T21:56:24+00:00"
+  },
+  {
+   "title": "PIMCO: 11 charts worth a thousand words",
+   "link": "https://theloadstar.com/pimco-11-charts-worth-a-thousand-words/",
+   "source": "The Loadstar",
+   "date": "2026-12-21T21:47:28+00:00"
+  },
+  {
+   "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
+   "link": "https://www.freightwaves.com/news/tow-crew-spots-package-after-illinois-truck-crash-leading-police-to-110-pounds-of-suspected-drugs",
+   "source": "FreightWaves",
+   "date": "2026-12-21T21:43:12+00:00"
+  },
+  {
+   "title": "Bahrain’s ASRY expands into Oman with shipyard deal",
+   "link": "https://splash247.com/bahrains-asry-expands-into-oman-with-shipyard-deal/",
+   "source": "Splash247",
+   "date": "2026-12-21T20:46:43+00:00"
+  },
+  {
+   "title": "Strait of Hormuz Shipping Attacks Hit Record Highs",
+   "link": "https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16582566/strait-of-hormuz-shipping-attacks-hit-record-highs",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-21T20:19:19+00:00"
+  },
+  {
+   "title": "Chipotle deploys AI forecast tool, creates AI exec role",
+   "link": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-21T16:05:20+00:00"
   },
   {
    "title": "Containership reinsurance costs to jump 24% in 2027",
@@ -186,46 +204,46 @@
    "date": "2026-12-21T13:28:18+00:00"
   },
   {
-   "title": "Extended box ship charters show carrier confidence for 2027",
-   "link": "https://theloadstar.com/extended-box-ship-charters-show-carrier-confidence-for-2027/",
-   "source": "The Loadstar",
-   "date": "2026-12-21T13:12:37+00:00"
-  },
-  {
-   "title": "COSCO moves to pool multipurpose fleets",
-   "link": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/",
-   "source": "Splash247",
-   "date": "2026-12-20T20:14:48+00:00"
-  },
-  {
-   "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
-   "link": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-18T16:35:25+00:00"
-  },
-  {
-   "title": "Bulk Logistics Is Ripe for AI, but Execution Still Wins",
-   "link": "https://www.freightwaves.com/news/bulk-logistics-is-ripe-for-ai-but-execution-still-wins",
-   "source": "FreightWaves",
-   "date": "2026-12-21T14:39:39+00:00"
-  },
-  {
-   "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
-   "link": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/",
-   "source": "gCaptain",
-   "date": "2026-12-21T13:30:57+00:00"
-  },
-  {
-   "title": "Yusen Logistics expands German operations with new 30,000 sqm facility",
-   "link": "https://container-news.com/yusen-logistics-expands-german-operations-with-new-30000-sqm-facility/",
+   "title": "Global container shipping stocks report 2026",
+   "link": "https://container-news.com/global-container-shipping-stocks-report-2026/",
    "source": "Container News",
-   "date": "2026-12-21T13:00:37+00:00"
+   "date": "2026-12-21T22:49:41+00:00"
   },
   {
-   "title": "Setback for UP-NS rail merger as support statements are withdrawn",
-   "link": "https://theloadstar.com/setback-for-up-ns-rail-merger-as-support-statements-are-withdrawn/",
+   "title": "NLRB complaint, again, says Amazon is joint employer with its DSPs",
+   "link": "https://www.freightwaves.com/news/nlrb-complaint-again-says-amazon-is-joint-employer-with-its-dsps",
+   "source": "FreightWaves",
+   "date": "2026-12-21T21:13:14+00:00"
+  },
+  {
+   "title": "Langh Ship returns to China for MPP trio",
+   "link": "https://splash247.com/langh-ship-returns-to-china-for-mpp-trio/",
+   "source": "Splash247",
+   "date": "2026-12-21T20:23:21+00:00"
+  },
+  {
+   "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
+   "link": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case/",
+   "source": "gCaptain",
+   "date": "2026-12-21T20:04:24+00:00"
+  },
+  {
+   "title": "U.S. Senate Approves Bill to Tighten Control of Chip Exports",
+   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16582558/us-senate-approves-bill-to-tighten-control-of-chip-exports",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-21T19:07:07+00:00"
+  },
+  {
+   "title": "Union Pacific’s transcontinental railroad is being picked apart before it exists",
+   "link": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists/",
    "source": "The Loadstar",
-   "date": "2026-12-21T12:52:29+00:00"
+   "date": "2026-12-21T18:12:19+00:00"
+  },
+  {
+   "title": "UNFI brings full-case automation online at Illinois site",
+   "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-21T15:15:31+00:00"
   },
   {
    "title": "BW LPG cashes in on strong VLGC values with fleet renewal",
@@ -234,52 +252,34 @@
    "date": "2026-12-21T11:50:40+00:00"
   },
   {
-   "title": "Mexican Waterways Choked with Waste from Booming Tequila Industry",
-   "link": "https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16582498/mexican-waterways-choked-with-waste-from-booming-tequila-industry",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-21T11:18:00+00:00"
-  },
-  {
-   "title": "Ernst Russ triples bulker fleet with Cargill-backed double",
-   "link": "https://splash247.com/ernst-russ-triples-bulker-fleet-with-cargill-backed-double/",
-   "source": "Splash247",
-   "date": "2026-12-20T20:12:49+00:00"
-  },
-  {
-   "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
-   "link": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-18T15:41:33+00:00"
-  },
-  {
-   "title": "STB orders Union Pacific to complete probe into CEO’s retaliation threats",
-   "link": "https://www.freightwaves.com/news/stb-orders-union-pacific-to-complete-probe-into-ceos-retaliation-threats",
-   "source": "FreightWaves",
-   "date": "2026-12-21T14:33:33+00:00"
-  },
-  {
-   "title": "After Forto: did venture capital get freight forwarding wrong?",
-   "link": "https://theloadstar.com/after-forto-did-venture-capital-get-freight-forwarding-wrong/",
-   "source": "The Loadstar",
-   "date": "2026-12-21T12:17:53+00:00"
-  },
-  {
-   "title": "Port Freeport welcomes Maersk’s Gulf Ocean Express Service",
-   "link": "https://container-news.com/port-freeport-welcomes-maersks-gulf-ocean-express-service/",
+   "title": "Cavotec secures cable protection orders for US container terminals",
+   "link": "https://container-news.com/cavotec-secures-cable-protection-orders-for-us-container-terminals/",
    "source": "Container News",
-   "date": "2026-12-21T12:00:37+00:00"
+   "date": "2026-12-21T22:30:23+00:00"
   },
   {
-   "title": "Container shipping’s 7-Up still fizzing",
-   "link": "https://www.seatrade-maritime.com/containers/container-shipping-s-7-up-still-fizzing",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-21T11:10:37+00:00"
+   "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
+   "link": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady",
+   "source": "FreightWaves",
+   "date": "2026-12-21T20:32:45+00:00"
   },
   {
-   "title": "U.S. Retailers Must Identify Origins of Some Beef Under Farm Bill",
-   "link": "https://www.supplychainbrain.com/industries/food-beverage/article/16582497/us-retailers-must-identify-origins-of-some-beef-under-farm-bill",
+   "title": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
+   "link": "https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032/",
+   "source": "gCaptain",
+   "date": "2026-12-21T18:10:41+00:00"
+  },
+  {
+   "title": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
+   "link": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/",
+   "source": "Splash247",
+   "date": "2026-12-21T18:08:31+00:00"
+  },
+  {
+   "title": "U.S. Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case",
+   "link": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582521/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case",
    "source": "SupplyChainBrain",
-   "date": "2026-12-21T11:06:00+00:00"
+   "date": "2026-12-21T14:57:34+00:00"
   }
  ]
 }
