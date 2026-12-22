@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:34+00:00",
+ "updated": "2026-12-22T13:59+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,22 +156,34 @@
  ],
  "news": [
   {
-   "title": "KTZ Express targets 800 container trains on Middle Corridor and explores Maersk cooperation",
-   "link": "https://container-news.com/ktz-express-targets-800-container-trains-on-middle-corridor-and-explores-maersk-cooperation/",
-   "source": "Container News",
-   "date": "2026-12-22T00:30:25+00:00"
-  },
-  {
-   "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
-   "link": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners/",
-   "source": "gCaptain",
-   "date": "2026-12-21T21:56:24+00:00"
-  },
-  {
-   "title": "PIMCO: 11 charts worth a thousand words",
-   "link": "https://theloadstar.com/pimco-11-charts-worth-a-thousand-words/",
+   "title": "MSC’s Zephyr service to become Asia-Europe-West Africa string",
+   "link": "https://theloadstar.com/mscs-zephyr-service-to-become-asia-europe-west-africa-string/",
    "source": "The Loadstar",
-   "date": "2026-12-21T21:47:28+00:00"
+   "date": "2026-12-22T13:20:27+00:00"
+  },
+  {
+   "title": "Lack of co-ordination is damaging seafarer Ali Albokhari’s case",
+   "link": "https://www.seatrade-maritime.com/crewing/lack-of-co-ordination-is-damaging-seafarer-ali-albokhari-s-case",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-22T12:49:59+00:00"
+  },
+  {
+   "title": "Container shipping cybersecurity in 2026: Lessons for 2027",
+   "link": "https://container-news.com/container-shipping-cybersecurity-in-2026-lessons-for-2027/",
+   "source": "Container News",
+   "date": "2026-12-22T11:30:56+00:00"
+  },
+  {
+   "title": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
+   "link": "https://gcaptain.com/coast-guard-adds-60-million-to-kodiak-pier-upgrade-for-arctic-security-cutters/",
+   "source": "gCaptain",
+   "date": "2026-12-22T11:26:02+00:00"
+  },
+  {
+   "title": "Costco to Funnel Tariff Refund into Price Cuts for Customers",
+   "link": "https://www.supplychainbrain.com/industries/retail/article/16582609/costco-to-funnel-tariff-refund-into-price-cuts-for-customers",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-22T08:00:00+00:00"
   },
   {
    "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
@@ -186,28 +198,40 @@
    "date": "2026-12-21T20:46:43+00:00"
   },
   {
-   "title": "Strait of Hormuz Shipping Attacks Hit Record Highs",
-   "link": "https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16582566/strait-of-hormuz-shipping-attacks-hit-record-highs",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-21T20:19:19+00:00"
-  },
-  {
    "title": "Chipotle deploys AI forecast tool, creates AI exec role",
    "link": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
    "source": "Supply Chain Dive",
    "date": "2026-12-21T16:05:20+00:00"
   },
   {
-   "title": "Containership reinsurance costs to jump 24% in 2027",
-   "link": "https://www.seatrade-maritime.com/insurance/containership-reinsurance-costs-to-jump-24-in-2027",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-21T13:28:18+00:00"
+   "title": "EXCLUSIVE: Swissport absorbs global cargo chief role as Steven Polmans exits",
+   "link": "https://theloadstar.com/swissport-absorbs-global-cargo-chief-role-as-steven-polmans-quits/",
+   "source": "The Loadstar",
+   "date": "2026-12-22T13:07:31+00:00"
   },
   {
-   "title": "Global container shipping stocks report 2026",
-   "link": "https://container-news.com/global-container-shipping-stocks-report-2026/",
+   "title": "Gaslog LNG carrier among ships hit across the Gulf",
+   "link": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-22T12:12:39+00:00"
+  },
+  {
+   "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+   "link": "https://gcaptain.com/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade/",
+   "source": "gCaptain",
+   "date": "2026-12-22T11:10:32+00:00"
+  },
+  {
+   "title": "Container News launches the Global Container Shipping Stocks Report 2026",
+   "link": "https://container-news.com/container-news-launches-the-global-container-shipping-stocks-report-2026/",
    "source": "Container News",
-   "date": "2026-12-21T22:49:41+00:00"
+   "date": "2026-12-22T10:00:07+00:00"
+  },
+  {
+   "title": "Making the First Hire: Who Leads a Foreign Company's New U.S. Operation?",
+   "link": "https://www.supplychainbrain.com/general-scm/education-professional-development/article/16579964/making-the-first-hire-who-leads-a-foreign-companys-new-us-operation",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-22T08:00:00+00:00"
   },
   {
    "title": "NLRB complaint, again, says Amazon is joint employer with its DSPs",
@@ -222,64 +246,40 @@
    "date": "2026-12-21T20:23:21+00:00"
   },
   {
-   "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
-   "link": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case/",
-   "source": "gCaptain",
-   "date": "2026-12-21T20:04:24+00:00"
-  },
-  {
-   "title": "U.S. Senate Approves Bill to Tighten Control of Chip Exports",
-   "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16582558/us-senate-approves-bill-to-tighten-control-of-chip-exports",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-21T19:07:07+00:00"
-  },
-  {
-   "title": "Union Pacific’s transcontinental railroad is being picked apart before it exists",
-   "link": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists/",
-   "source": "The Loadstar",
-   "date": "2026-12-21T18:12:19+00:00"
-  },
-  {
    "title": "UNFI brings full-case automation online at Illinois site",
    "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
    "source": "Supply Chain Dive",
    "date": "2026-12-21T15:15:31+00:00"
   },
   {
-   "title": "BW LPG cashes in on strong VLGC values with fleet renewal",
-   "link": "https://www.seatrade-maritime.com/tankers/bw-lpg-cashes-in-on-strong-vlgc-values-with-fleet-renewal",
-   "source": "Seatrade Maritime",
-   "date": "2026-12-21T11:50:40+00:00"
+   "title": "Concern grows that low water on the Rhine is making barges unviable",
+   "link": "https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/",
+   "source": "The Loadstar",
+   "date": "2026-12-22T13:05:19+00:00"
   },
   {
-   "title": "Cavotec secures cable protection orders for US container terminals",
-   "link": "https://container-news.com/cavotec-secures-cable-protection-orders-for-us-container-terminals/",
-   "source": "Container News",
-   "date": "2026-12-21T22:30:23+00:00"
-  },
-  {
-   "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
-   "link": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady",
-   "source": "FreightWaves",
-   "date": "2026-12-21T20:32:45+00:00"
-  },
-  {
-   "title": "IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032",
-   "link": "https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032/",
+   "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup",
+   "link": "https://gcaptain.com/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
    "source": "gCaptain",
-   "date": "2026-12-21T18:10:41+00:00"
+   "date": "2026-12-22T11:05:26+00:00"
   },
   {
-   "title": "Knutsen NYK sweetens bid to take KNOT Offshore Partners private",
-   "link": "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/",
-   "source": "Splash247",
-   "date": "2026-12-21T18:08:31+00:00"
+   "title": "Ming Wah building seven bulkers at Zhoushan Changhong International",
+   "link": "https://www.seatrade-maritime.com/dry-bulk/ming-wah-building-seven-bulkers-at-zhoushan-changhong-international",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-22T09:06:26+00:00"
   },
   {
-   "title": "U.S. Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case",
-   "link": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582521/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case",
+   "title": "Etihad Cargo expands freighter fleet with Airbus A330-200P2F",
+   "link": "https://container-news.com/etihad-cargo-expands-freighter-fleet-with-airbus-a330-200p2f/",
+   "source": "Container News",
+   "date": "2026-12-22T09:00:12+00:00"
+  },
+  {
+   "title": "Parcel Carrier Rates Fell 3.3%. Operators Paid 0.6% Less.",
+   "link": "https://www.supplychainbrain.com/blogs/think-tank/article/16581092/parcel-carrier-rates-fell-33-operators-paid-06-less",
    "source": "SupplyChainBrain",
-   "date": "2026-12-21T14:57:34+00:00"
+   "date": "2026-12-22T08:00:00+00:00"
   }
  ]
 }
