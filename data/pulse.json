@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:06+00:00",
+ "updated": "2026-12-23T05:59+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,16 @@
  ],
  "news": [
   {
-   "title": "Hunan Ocean orders two LNG-powered vessels for Yueyang–Shanghai corridor",
-   "link": "https://container-news.com/hunan-ocean-orders-two-lng-powered-vessels-for-yueyang-shanghai-corridor/",
+   "title": "Protecting the people who keep global shipping moving",
+   "link": "https://www.seatrade-maritime.com/crewing/protecting-the-people-who-keep-global-shipping-moving",
+   "source": "Seatrade Maritime",
+   "date": "2026-12-23T04:55:49+00:00"
+  },
+  {
+   "title": "Explainer: Saudi ports under new operational status",
+   "link": "https://container-news.com/explainer-saudi-ports-under-new-operational-status/",
    "source": "Container News",
-   "date": "2026-12-22T22:30:08+00:00"
+   "date": "2026-12-23T04:00:03+00:00"
   },
   {
    "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
@@ -180,6 +186,12 @@
    "date": "2026-12-22T20:52:00+00:00"
   },
   {
+   "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
+   "link": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/",
+   "source": "Splash247",
+   "date": "2026-12-22T20:00:00+00:00"
+  },
+  {
    "title": "China and EU Threaten Retaliation Over U.S. Chip Export Controls",
    "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582703/china-and-eu-threaten-retaliation-over-us-chip-export-controls",
    "source": "SupplyChainBrain",
@@ -192,16 +204,16 @@
    "date": "2026-12-22T13:20:27+00:00"
   },
   {
-   "title": "Lack of co-ordination is damaging seafarer Ali Albokhari’s case",
-   "link": "https://www.seatrade-maritime.com/crewing/lack-of-co-ordination-is-damaging-seafarer-ali-albokhari-s-case",
+   "title": "Fuel cell study identifies possible applications and potential benefits",
+   "link": "https://www.seatrade-maritime.com/sustainability/fuel-cell-study-identifies-possible-applications-and-potential-benefits",
    "source": "Seatrade Maritime",
-   "date": "2026-12-22T12:49:59+00:00"
+   "date": "2026-12-23T03:42:41+00:00"
   },
   {
-   "title": "Bahrain’s ASRY expands into Oman with shipyard deal",
-   "link": "https://splash247.com/bahrains-asry-expands-into-oman-with-shipyard-deal/",
-   "source": "Splash247",
-   "date": "2026-12-21T20:46:43+00:00"
+   "title": "Ernst Russ sells feeder containership and expands bulker fleet",
+   "link": "https://container-news.com/ernst-russ-sells-feeder-containership-and-expands-bulker-fleet/",
+   "source": "Container News",
+   "date": "2026-12-23T01:10:11+00:00"
   },
   {
    "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
@@ -210,16 +222,16 @@
    "date": "2026-12-22T21:26:10+00:00"
   },
   {
-   "title": "Asia-Europe freight rates surge as global benchmarks extend gains",
-   "link": "https://container-news.com/asia-europe-freight-rates-surge-as-global-benchmarks-extend-gains/",
-   "source": "Container News",
-   "date": "2026-12-22T20:00:23+00:00"
-  },
-  {
    "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
    "link": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel",
    "source": "FreightWaves",
    "date": "2026-12-22T19:53:32+00:00"
+  },
+  {
+   "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
+   "link": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal/",
+   "source": "Splash247",
+   "date": "2026-12-22T19:34:00+00:00"
   },
   {
    "title": "UniUni placed in receivership as brands, 3PLs navigate US pickup halt",
@@ -240,16 +252,16 @@
    "date": "2026-12-22T13:07:31+00:00"
   },
   {
-   "title": "Gaslog LNG carrier among ships hit across the Gulf",
-   "link": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan",
+   "title": "DP World extends Chile’s San Antonio Port Concession to 2041",
+   "link": "https://www.seatrade-maritime.com/ports-logistics/dp-world-extends-chile-s-san-antonio-port-concession-to-2041",
    "source": "Seatrade Maritime",
-   "date": "2026-12-22T12:12:39+00:00"
+   "date": "2026-12-23T02:55:23+00:00"
   },
   {
-   "title": "Langh Ship returns to China for MPP trio",
-   "link": "https://splash247.com/langh-ship-returns-to-china-for-mpp-trio/",
-   "source": "Splash247",
-   "date": "2026-12-21T20:23:21+00:00"
+   "title": "Hunan Ocean orders two LNG-powered vessels for Yueyang–Shanghai corridor",
+   "link": "https://container-news.com/hunan-ocean-orders-two-lng-powered-vessels-for-yueyang-shanghai-corridor/",
+   "source": "Container News",
+   "date": "2026-12-22T22:30:08+00:00"
   },
   {
    "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
@@ -264,22 +276,10 @@
    "date": "2026-12-22T19:33:04+00:00"
   },
   {
-   "title": "Maersk lowers intermodal fuel fees in the UK and Ireland",
-   "link": "https://container-news.com/maersk-lowers-intermodal-fuel-fees-in-the-uk-and-ireland/",
-   "source": "Container News",
-   "date": "2026-12-22T18:00:49+00:00"
-  },
-  {
-   "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
-   "link": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-22T15:49:37+00:00"
-  },
-  {
-   "title": "U.S., Colombia Tie up Trade Deal Easing Tariffs on Key Exports",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582659/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-22T14:44:03+00:00"
+   "title": "Allseas lands $260m pipelayer in Saipem merger fallout",
+   "link": "https://splash247.com/allseas-lands-260m-pipelayer-in-saipem-merger-fallout/",
+   "source": "Splash247",
+   "date": "2026-12-22T19:00:00+00:00"
   }
  ]
 }
