@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:51+00:00",
+ "updated": "2026-12-24T22:53+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,28 @@
  ],
  "news": [
   {
-   "title": "Maersk’s Qilin service: The challenge of maintaining premium connectivity",
-   "link": "https://container-news.com/maersks-qilin-service-the-challenge-of-maintaining-premium-connectivity/",
+   "title": "Freightos Weekly Update: Transpac ocean rates rebounding on possible frontloading",
+   "link": "https://container-news.com/freightos-weekly-update-transpac-ocean-rates-rebounding-on-possible-frontloading/",
    "source": "Container News",
-   "date": "2026-12-24T13:00:23+00:00"
+   "date": "2026-12-24T21:54:33+00:00"
+  },
+  {
+   "title": "Iran Claims More Tankers Ablaze in Strait of Hormuz",
+   "link": "https://www.supplychainbrain.com/logistics/ocean-transportation/article/16582910/iran-claims-more-tankers-ablaze-in-strait-of-hormuz",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-24T18:20:00+00:00"
+  },
+  {
+   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+   "link": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+   "source": "Splash247",
+   "date": "2026-12-24T15:44:18+00:00"
+  },
+  {
+   "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+   "link": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+   "source": "gCaptain",
+   "date": "2026-12-24T13:14:33+00:00"
   },
   {
    "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
@@ -174,28 +192,10 @@
    "date": "2026-12-24T10:00:06+00:00"
   },
   {
-   "title": "Why LTL Freight Rates Are Becoming Harder to Predict",
-   "link": "https://www.supplychainbrain.com/logistics/ltl-truckload-services/article/16581693/why-ltl-freight-rates-are-becoming-harder-to-predict",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-24T09:02:00+00:00"
-  },
-  {
    "title": "US, China extend trade truce by six months as talks continue",
    "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
    "source": "Supply Chain Dive",
    "date": "2026-12-23T21:19:00+00:00"
-  },
-  {
-   "title": "Yantian breaks 17m teu barrier amid inland cargo surge",
-   "link": "https://splash247.com/yantian-breaks-17m-teu-barrier-amid-inland-cargo-surge/",
-   "source": "Splash247",
-   "date": "2026-12-23T21:09:13+00:00"
-  },
-  {
-   "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
-   "link": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
-   "source": "gCaptain",
-   "date": "2026-12-23T18:36:43+00:00"
   },
   {
    "title": "Two ships hit off Basra within two hours",
@@ -204,10 +204,28 @@
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "Port Everglades and Royal Caribbean Group extend their partnership through 2030",
-   "link": "https://container-news.com/port-everglades-and-royal-caribbean-group-extend-their-partnership-through-2030/",
+   "title": "Emirates SkyCargo renews humanitarian logistics partnership with Dubai Humanitarian",
+   "link": "https://container-news.com/emirates-skycargo-renews-humanitarian-logistics-partnership-with-dubai-humanitarian/",
    "source": "Container News",
-   "date": "2026-12-24T11:00:20+00:00"
+   "date": "2026-12-24T19:30:32+00:00"
+  },
+  {
+   "title": "Eldorado Drilling strikes deal for SFL semisub",
+   "link": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+   "source": "Splash247",
+   "date": "2026-12-24T15:40:11+00:00"
+  },
+  {
+   "title": "U.S., China Agree to Extend Trade Truce for Six Months Despite Chip Tensions",
+   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582909/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-24T15:00:43+00:00"
+  },
+  {
+   "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+   "link": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
+   "source": "gCaptain",
+   "date": "2026-12-24T13:12:07+00:00"
   },
   {
    "title": "How to keep freight moving in an outage: lessons from Expeditors",
@@ -216,22 +234,10 @@
    "date": "2026-12-24T09:30:18+00:00"
   },
   {
-   "title": "Two Years After Deadly Potomac Plane Crash, Congress Passes Major Air Safety Bill",
-   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582850/two-years-after-deadly-potomac-plane-crash-congress-passes-major-air-safety-bill",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-24T08:55:00+00:00"
-  },
-  {
    "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
    "link": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty",
    "source": "FreightWaves",
    "date": "2026-12-24T00:42:44+00:00"
-  },
-  {
-   "title": "Sanctions now cover a fifth of global crude tanker capacity",
-   "link": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
-   "source": "Splash247",
-   "date": "2026-12-23T20:54:21+00:00"
   },
   {
    "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
@@ -240,22 +246,22 @@
    "date": "2026-12-23T18:56:00+00:00"
   },
   {
-   "title": "Five Stories That Shook the Maritime World in 2026",
-   "link": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
-   "source": "gCaptain",
-   "date": "2026-12-23T17:02:34+00:00"
-  },
-  {
    "title": "Season's Greetings from the Seatrade Maritime News Team",
    "link": "https://www.seatrade-maritime.com/event-news/season-s-greetings-from-the-seatrade-maritime-news-team",
    "source": "Seatrade Maritime",
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
-   "title": "WiseTech Global introduces digital US Certificates of Origin through CargoWise",
-   "link": "https://container-news.com/wisetech-global-introduces-digital-us-certificates-of-origin-through-cargowise/",
+   "title": "Port Houston posts record November container volumes",
+   "link": "https://container-news.com/port-houston-posts-record-november-container-volumes/",
    "source": "Container News",
-   "date": "2026-12-24T10:35:56+00:00"
+   "date": "2026-12-24T17:00:56+00:00"
+  },
+  {
+   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+   "link": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
+   "source": "Splash247",
+   "date": "2026-12-24T15:34:37+00:00"
   },
   {
    "title": "The Loadstar Christmas Quiz 2026",
@@ -264,22 +270,16 @@
    "date": "2026-12-24T09:30:02+00:00"
   },
   {
-   "title": "U.S. Judge Blocks New York City Delivery Driver Protection Law in Win for Amazon, Uber",
-   "link": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582847/us-judge-blocks-new-york-city-delivery-driver-protection-law-in-win-for-amazon-uber",
+   "title": "Why LTL Freight Rates Are Becoming Harder to Predict",
+   "link": "https://www.supplychainbrain.com/logistics/ltl-truckload-services/article/16581693/why-ltl-freight-rates-are-becoming-harder-to-predict",
    "source": "SupplyChainBrain",
-   "date": "2026-12-24T08:24:00+00:00"
+   "date": "2026-12-24T09:02:00+00:00"
   },
   {
    "title": "US Rail Traffic Up 11.3%: Coal and Intermodal Surprises",
    "link": "https://www.freightwaves.com/news/us-rail-traffic-up-11-3-coal-and-intermodal-surprises",
    "source": "FreightWaves",
    "date": "2026-12-23T22:52:51+00:00"
-  },
-  {
-   "title": "Cuba-bound shipping faces mounting US enforcement risks",
-   "link": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/",
-   "source": "Splash247",
-   "date": "2026-12-23T20:40:17+00:00"
   }
  ]
 }
