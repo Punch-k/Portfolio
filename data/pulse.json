@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:59+00:00",
+ "updated": "2026-12-25T13:45+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,16 +156,22 @@
  ],
  "news": [
   {
-   "title": "Swire Shipping raises terminal handling charges at Port Klang",
-   "link": "https://container-news.com/swire-shipping-raises-terminal-handling-charges-at-port-klang/",
+   "title": "MSC and CMA CGM: The rise of Morocco’s next container hub",
+   "link": "https://container-news.com/msc-and-cma-cgm-the-rise-of-moroccos-next-container-hub/",
    "source": "Container News",
-   "date": "2026-12-25T04:00:26+00:00"
+   "date": "2026-12-25T13:00:41+00:00"
   },
   {
-   "title": "Iran Claims More Tankers Ablaze in Strait of Hormuz",
-   "link": "https://www.supplychainbrain.com/logistics/ocean-transportation/article/16582910/iran-claims-more-tankers-ablaze-in-strait-of-hormuz",
+   "title": "NYK Line: new CEO named",
+   "link": "https://theloadstar.com/nyk-line-new-ceo-named/",
+   "source": "The Loadstar",
+   "date": "2026-12-25T08:55:00+00:00"
+  },
+  {
+   "title": "Gina Hinojosa Responds to Deadly Warehouse Collapse in South Texas",
+   "link": "https://www.supplychainbrain.com/warehousing/article/16583014/gina-hinojosa-responds-to-deadly-warehouse-collapse-in-south-texas",
    "source": "SupplyChainBrain",
-   "date": "2026-12-24T18:20:00+00:00"
+   "date": "2026-12-25T08:49:00+00:00"
   },
   {
    "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
@@ -186,12 +192,6 @@
    "date": "2026-12-24T12:00:00+00:00"
   },
   {
-   "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
-   "link": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/",
-   "source": "The Loadstar",
-   "date": "2026-12-24T10:00:06+00:00"
-  },
-  {
    "title": "US, China extend trade truce by six months as talks continue",
    "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
    "source": "Supply Chain Dive",
@@ -204,10 +204,22 @@
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "Trustline Cargo Alliance launches digital freight marketplace",
-   "link": "https://container-news.com/trustline-cargo-alliance-launches-digital-freight-marketplace/",
+   "title": "MSC warns of unauthorized cargo release risks in Ghana",
+   "link": "https://container-news.com/msc-warns-of-unauthorized-cargo-release-risks-in-ghana/",
    "source": "Container News",
-   "date": "2026-12-25T01:00:16+00:00"
+   "date": "2026-12-25T11:20:30+00:00"
+  },
+  {
+   "title": "Scan Global: The freight market paradox heading into 2027",
+   "link": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/",
+   "source": "The Loadstar",
+   "date": "2026-12-25T08:20:37+00:00"
+  },
+  {
+   "title": "Iran Claims More Tankers Ablaze in Strait of Hormuz",
+   "link": "https://www.supplychainbrain.com/logistics/ocean-transportation/article/16582910/iran-claims-more-tankers-ablaze-in-strait-of-hormuz",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-24T18:20:00+00:00"
   },
   {
    "title": "Eldorado Drilling strikes deal for SFL semisub",
@@ -216,22 +228,10 @@
    "date": "2026-12-24T15:40:11+00:00"
   },
   {
-   "title": "U.S., China Agree to Extend Trade Truce for Six Months Despite Chip Tensions",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582909/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-24T15:00:43+00:00"
-  },
-  {
    "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
    "link": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
    "source": "gCaptain",
    "date": "2026-12-24T13:12:07+00:00"
-  },
-  {
-   "title": "How to keep freight moving in an outage: lessons from Expeditors",
-   "link": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/",
-   "source": "The Loadstar",
-   "date": "2026-12-24T09:30:18+00:00"
   },
   {
    "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
@@ -252,10 +252,10 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
-   "title": "Freightos Weekly Update: Transpac ocean rates rebounding on possible frontloading",
-   "link": "https://container-news.com/freightos-weekly-update-transpac-ocean-rates-rebounding-on-possible-frontloading/",
+   "title": "Maersk revises Rhine low water surcharges amid renewed barge transport concerns",
+   "link": "https://container-news.com/maersk-revises-rhine-low-water-surcharges-amid-renewed-barge-transport-concerns/",
    "source": "Container News",
-   "date": "2026-12-24T21:54:33+00:00"
+   "date": "2026-12-25T09:15:28+00:00"
   },
   {
    "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
@@ -264,16 +264,16 @@
    "date": "2026-12-24T15:34:37+00:00"
   },
   {
-   "title": "The Loadstar Christmas Quiz 2026",
-   "link": "https://theloadstar.com/the-loadstar-christmas-quiz-2026/",
-   "source": "The Loadstar",
-   "date": "2026-12-24T09:30:02+00:00"
+   "title": "U.S., China Agree to Extend Trade Truce for Six Months Despite Chip Tensions",
+   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582909/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-24T15:00:43+00:00"
   },
   {
-   "title": "Why LTL Freight Rates Are Becoming Harder to Predict",
-   "link": "https://www.supplychainbrain.com/logistics/ltl-truckload-services/article/16581693/why-ltl-freight-rates-are-becoming-harder-to-predict",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-24T09:02:00+00:00"
+   "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
+   "link": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/",
+   "source": "The Loadstar",
+   "date": "2026-12-24T10:00:06+00:00"
   },
   {
    "title": "US Rail Traffic Up 11.3%: Coal and Intermodal Surprises",
