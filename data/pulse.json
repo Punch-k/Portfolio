@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:01+00:00",
+ "updated": "2026-12-26T21:49+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,16 @@
  ],
  "news": [
   {
-   "title": "DHL Express doubles sustainable aviation fuel commitment with SAF One",
-   "link": "https://container-news.com/dhl-express-doubles-sustainable-aviation-fuel-commitment-with-saf-one/",
+   "title": "cargo-partner joins CTL network to expand European road freight connectivity",
+   "link": "https://container-news.com/cargo-partner-joins-ctl-network-to-expand-european-road-freight-connectivity/",
    "source": "Container News",
-   "date": "2026-12-26T10:30:03+00:00"
+   "date": "2026-12-26T21:00:52+00:00"
+  },
+  {
+   "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
+   "link": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+   "source": "FreightWaves",
+   "date": "2026-12-26T18:37:53+00:00"
   },
   {
    "title": "NYK Line: new CEO named",
@@ -186,12 +192,6 @@
    "date": "2026-12-24T13:14:33+00:00"
   },
   {
-   "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
-   "link": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
-   "source": "FreightWaves",
-   "date": "2026-12-24T12:00:00+00:00"
-  },
-  {
    "title": "US, China extend trade truce by six months as talks continue",
    "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
    "source": "Supply Chain Dive",
@@ -204,10 +204,10 @@
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "Port Authority of NY/NJ replaces deteriorated berth at Port Newark",
-   "link": "https://container-news.com/port-authority-of-ny-nj-replaces-deteriorated-berth-at-port-newark/",
+   "title": "Boluda Towage enters Black Sea market with acquisition of Ukrainian operator LBSH",
+   "link": "https://container-news.com/boluda-towage-enters-black-sea-market-with-acquisition-of-ukrainian-operator-lbsh/",
    "source": "Container News",
-   "date": "2026-12-26T08:00:02+00:00"
+   "date": "2026-12-26T18:30:49+00:00"
   },
   {
    "title": "Scan Global: The freight market paradox heading into 2027",
@@ -234,10 +234,10 @@
    "date": "2026-12-24T13:12:07+00:00"
   },
   {
-   "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
-   "link": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty",
+   "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
+   "link": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
    "source": "FreightWaves",
-   "date": "2026-12-24T00:42:44+00:00"
+   "date": "2026-12-24T12:00:00+00:00"
   },
   {
    "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
@@ -252,10 +252,10 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
-   "title": "Port of Tauranga appoints new member to its board",
-   "link": "https://container-news.com/port-of-tauranga-appoints-new-member-to-its-board/",
+   "title": "SOGESTER reports up to 15% cargo turnover growth after terminal digitalisation",
+   "link": "https://container-news.com/sogester-reports-up-to-15-cargo-turnover-growth-after-terminal-digitalisation/",
    "source": "Container News",
-   "date": "2026-12-26T05:30:08+00:00"
+   "date": "2026-12-26T16:00:54+00:00"
   },
   {
    "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
@@ -276,10 +276,10 @@
    "date": "2026-12-24T10:00:06+00:00"
   },
   {
-   "title": "US Rail Traffic Up 11.3%: Coal and Intermodal Surprises",
-   "link": "https://www.freightwaves.com/news/us-rail-traffic-up-11-3-coal-and-intermodal-surprises",
+   "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
+   "link": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty",
    "source": "FreightWaves",
-   "date": "2026-12-23T22:52:51+00:00"
+   "date": "2026-12-24T00:42:44+00:00"
   }
  ]
 }
