@@ -680,8 +680,9 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 /* ─── FOOTER ──────────────────────────────────────────────── */
 .site-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; padding: 1.5rem 2rem; border-top: 1px solid var(--line); background: var(--bg); }
 .footer-left { display: flex; flex-direction: column; gap: .5rem; }
-.ft-logo { font-size: 1rem; letter-spacing: .1em; color: rgba(237,233,224,.4); }   /* credentials line in normal capitalisation: "Supply Chain MBA | PMP | AI Engineer" */
-@media (max-width: 600px) { .ft-logo { font-size: .9rem; letter-spacing: .06em; white-space: nowrap; } }   /* phones: the credentials stay on one line down to 320px */
+.ft-logo { font-size: .82rem; letter-spacing: .1em; color: rgba(237,233,224,.4); }   /* credentials line ("Supply Chain MBA | PMP | Engineer"), same size as the footer ticker */
+@media (max-width: 900px) { .ft-logo { font-size: .78rem; } }   /* the ticker steps down to .78rem here too */
+@media (max-width: 600px) { .ft-logo { letter-spacing: .06em; white-space: nowrap; } }   /* phones: the credentials stay on one line down to 320px */
 @media (max-width: 380px) { .ft-logo { font-size: .78rem; letter-spacing: .03em; } }
 .footer-links { font-size: 1rem; display: flex; gap: clamp(1rem, 3vw, 2.5rem); align-items: center; flex-wrap: wrap; }
 .ft-link { color: var(--muted); text-decoration: none; font-size: .63rem; letter-spacing: .1em; transition: color .2s; }

@@ -24,6 +24,6 @@ footer.site-footer.has-trends .pulse-wire-tag, footer.site-footer.has-trends .pu
 footer.site-footer.has-trends .ft-logo { line-height: 1.25; }
 footer.site-footer.has-trends .ft-legal { flex: 0 0 100%; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: .66rem; letter-spacing: .06em; line-height: 1.3; color: rgba(237,233,224,.34); }
 footer.site-footer.has-trends .ft-legal small { font-size: inherit; }
-footer.site-footer.has-trends .ft-trends { color: rgba(201,168,76,.65); text-transform: uppercase; letter-spacing: .16em; white-space: nowrap; }
+footer.site-footer.has-trends .ft-trends { color: rgba(201,168,76,.65); white-space: nowrap; }
 @media (max-width: 768px) { footer.site-footer.has-trends .pulse-wire, footer.site-footer.has-trends .ft-trends { display: none; } footer.site-footer.has-trends .ft-legal { flex: none; justify-content: center; } }
 @media (max-width: 600px) { footer.site-footer.has-trends { row-gap: .1rem; padding-top: .55rem; padding-bottom: .6rem; } footer.site-footer.has-trends .ft-legal { font-size: .62rem; letter-spacing: .03em; } }
