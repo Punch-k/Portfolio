@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:49+00:00",
+ "updated": "2026-12-27T05:44+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,16 @@
  ],
  "news": [
   {
-   "title": "cargo-partner joins CTL network to expand European road freight connectivity",
-   "link": "https://container-news.com/cargo-partner-joins-ctl-network-to-expand-european-road-freight-connectivity/",
+   "title": "Western Australia confirms funding for the Kwinana bulk terminal redevelopment",
+   "link": "https://container-news.com/western-australia-confirms-funding-for-the-kwinana-bulk-terminal-redevelopment/",
    "source": "Container News",
-   "date": "2026-12-26T21:00:52+00:00"
+   "date": "2026-12-27T03:30:19+00:00"
+  },
+  {
+   "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+   "link": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+   "source": "gCaptain",
+   "date": "2026-12-27T01:25:47+00:00"
   },
   {
    "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
@@ -186,12 +192,6 @@
    "date": "2026-12-24T15:44:18+00:00"
   },
   {
-   "title": "Two Tankers Attacked Off Oman, UKMTO Says",
-   "link": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
-   "source": "gCaptain",
-   "date": "2026-12-24T13:14:33+00:00"
-  },
-  {
    "title": "US, China extend trade truce by six months as talks continue",
    "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
    "source": "Supply Chain Dive",
@@ -204,10 +204,16 @@
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "Boluda Towage enters Black Sea market with acquisition of Ukrainian operator LBSH",
-   "link": "https://container-news.com/boluda-towage-enters-black-sea-market-with-acquisition-of-ukrainian-operator-lbsh/",
+   "title": "Hapag-Lloyd updates “No Manifest, No Load” requirements in Malaysia",
+   "link": "https://container-news.com/hapag-lloyd-updates-no-manifest-no-load-requirements-in-malaysia/",
    "source": "Container News",
-   "date": "2026-12-26T18:30:49+00:00"
+   "date": "2026-12-27T00:45:17+00:00"
+  },
+  {
+   "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
+   "link": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
+   "source": "gCaptain",
+   "date": "2026-12-26T22:27:35+00:00"
   },
   {
    "title": "Scan Global: The freight market paradox heading into 2027",
@@ -228,12 +234,6 @@
    "date": "2026-12-24T15:40:11+00:00"
   },
   {
-   "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
-   "link": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
-   "source": "gCaptain",
-   "date": "2026-12-24T13:12:07+00:00"
-  },
-  {
    "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
    "link": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
    "source": "FreightWaves",
@@ -252,10 +252,16 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
-   "title": "SOGESTER reports up to 15% cargo turnover growth after terminal digitalisation",
-   "link": "https://container-news.com/sogester-reports-up-to-15-cargo-turnover-growth-after-terminal-digitalisation/",
+   "title": "Iran Designates Australian Navy As ‘Terrorist Organization’",
+   "link": "https://gcaptain.com/iran-designates-australian-navy-as-terrorist-organization/",
+   "source": "gCaptain",
+   "date": "2026-12-26T22:00:49+00:00"
+  },
+  {
+   "title": "cargo-partner joins CTL network to expand European road freight connectivity",
+   "link": "https://container-news.com/cargo-partner-joins-ctl-network-to-expand-european-road-freight-connectivity/",
    "source": "Container News",
-   "date": "2026-12-26T16:00:54+00:00"
+   "date": "2026-12-26T21:00:52+00:00"
   },
   {
    "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
@@ -274,12 +280,6 @@
    "link": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/",
    "source": "The Loadstar",
    "date": "2026-12-24T10:00:06+00:00"
-  },
-  {
-   "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
-   "link": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty",
-   "source": "FreightWaves",
-   "date": "2026-12-24T00:42:44+00:00"
   }
  ]
 }
