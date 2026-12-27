@@ -206,16 +206,14 @@
     .proj-tile:hover .proj-logo img, .proj-tile:focus-visible .proj-logo img { filter: none; }
     .proj-tile:hover .proj-logo, .proj-tile:focus-visible .proj-logo { transform: rotate(0) scale(1.1); box-shadow: 0 0 0 1px rgba(201,168,76,.8), 0 0 22px rgba(201,168,76,.45), 0 12px 26px rgba(0,0,0,.5); }
     .hero-hl .hl-x { text-transform: none; color: var(--gold); font-size: .62em; vertical-align: .18em; }   /* "Product x Project" */
-    /* Certification badges above the projects: one frosted tile, the badges crossfade every 3.5 s (paused on hover) */
-    .cert-tile { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 1rem .95rem .85rem; margin-bottom: 1.5rem; position: relative; }
-    .cert-stage { position: relative; flex: none; width: 150px; height: 150px; }
-    @media (max-height: 740px) { .cert-stage { width: 120px; height: 120px; } }   /* short laptop screens: the stack still fits under the header */
+    /* Certification badges above the projects: no box, the badges crossfade every 3.5 s (paused on hover) with a light gold glow */
+    .cert-tile { display: flex; justify-content: center; margin: 0 0 1.4rem; text-decoration: none; }
+    .cert-stage { position: relative; flex: none; width: 190px; height: 190px; }
+    @media (max-height: 740px) { .cert-stage { width: 150px; height: 150px; } }   /* short laptop screens: the stack still fits under the header */
     .cert-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transform: scale(.9) rotate(-5deg);
-      transition: opacity .6s, transform .6s var(--ease); filter: drop-shadow(0 10px 20px rgba(0,0,0,.5)); }
+      transition: opacity .6s, transform .6s var(--ease), filter .4s; filter: drop-shadow(0 0 16px rgba(201,168,76,.32)) drop-shadow(0 0 3px rgba(201,168,76,.25)); }
     .cert-img.on { opacity: 1; transform: none; }
-    .cert-dots { display: flex; gap: .3rem; }
-    .cert-dots i { width: 5px; height: 5px; border-radius: 3px; background: rgba(237,233,224,.25); transition: background .3s, width .3s; }
-    .cert-dots i.on { width: 12px; background: var(--gold); }
+    .cert-tile:hover .cert-img, .cert-tile:focus-visible .cert-img { filter: drop-shadow(0 0 22px rgba(201,168,76,.5)) drop-shadow(0 0 4px rgba(201,168,76,.35)); }
     @media (prefers-reduced-motion: reduce) { .cert-img { transition: none; } }
     .pulse-tile.skel .pulse-val { color: transparent; background: rgba(255,255,255,.06); border-radius: 4px; width: 60%; }
     /* Wire: Supply Trends marquee in the footer, after the degree line */
@@ -645,15 +643,13 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   <!-- SUPPLY CHAIN PULSE: live global indicators (frosted cards beside the portrait) + headline wire.
        Data: data/pulse.json, refreshed every 6h by .github/workflows/pulse.yml (scripts/fetch_pulse.py). -->
   <aside class="hero-pulse" id="pulse" aria-label="Certifications and projects">
-    <span class="pulse-upd proj-head">Certifications</span>
-    <a class="pulse-tile cert-tile" href="#work" data-wk-open="cert" aria-label="Certifications: PMP, IBM Data Analysis with Python, IBM Data Visualization with Python, Lean Six Sigma. Opens the certifications list">
+    <a class="cert-tile" href="#work" data-wk-open="cert" aria-label="Certifications: PMP, IBM Python for Data Science and AI, Lean Six Sigma, IBM Data Visualization with Python. Opens the certifications list">
       <span class="cert-stage" aria-hidden="true">
-        <img class="cert-img on" src="assets/img/certs/badge-pmp.webp" alt="" width="150" height="150">
-        <img class="cert-img" src="assets/img/certs/badge-ibm-data-analysis-python.webp" alt="" width="150" height="150">
-        <img class="cert-img" src="assets/img/certs/badge-ibm-data-visualization-python.webp" alt="" width="150" height="150">
-        <img class="cert-img" src="assets/img/certs/badge-iassc.webp" alt="" width="150" height="150">
+        <img class="cert-img on" src="assets/img/certs/badge-pmp.webp" alt="" width="190" height="190">
+        <img class="cert-img" src="assets/img/certs/badge-ibm-python-data-science-ai.webp" alt="" width="190" height="190">
+        <img class="cert-img" src="assets/img/certs/badge-iassc.webp" alt="" width="190" height="190">
+        <img class="cert-img" src="assets/img/certs/badge-ibm-data-visualization-python.webp" alt="" width="190" height="190">
       </span>
-      <span class="cert-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
     </a>
     <span class="pulse-upd proj-head">Projects</span>
     <div class="pulse-grid" id="pulse-grid" role="list" data-static="1">
@@ -1869,22 +1865,23 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 })();
 </script>
 <script>
-/* Certifications + projects stack: its bottom lines up with the bottom of "Scroll to Explore", and the headline's
-   top lines up with the top of the certification badge (the hero block is bottom-anchored, so extra space under the
-   headline lifts it while the paragraph stays on the View My Work row). */
+/* Certifications + projects stack: the first project title (SCOPSim) lines up with the top of "Value Creation". */
 (function () {
-  var sec = document.getElementById('section-intro'), ps = document.getElementById('pulse'), hl = document.getElementById('h-hl'),
-      hint = sec && sec.querySelector('.scroll-hint'), stage = ps && ps.querySelector('.cert-stage');
-  if (!sec || !ps || !hl || !hint) return;
+  var sec = document.getElementById('section-intro'), ps = document.getElementById('pulse'), hl = document.getElementById('h-hl');
+  var vc = hl && (hl.querySelector('em .line-mask') || hl), name = ps && ps.querySelector('.proj-tile .proj-name');
+  if (!sec || !ps || !hl || !name) return;
   function top(el, root) { var y = 0; while (el && el !== root) { y += el.offsetTop; el = el.offsetParent; } return y; }   /* offsets ignore entrance transforms */
+  var ctx = document.createElement('canvas').getContext('2d');
+  function cap(el) {   /* gap between an element's box top and the top of its capitals (the two fonts have different leading) */
+    var cs = getComputedStyle(el); ctx.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+    var m = ctx.measureText('H'), fa = m.fontBoundingBoxAscent, fd = m.fontBoundingBoxDescent, lh = parseFloat(cs.lineHeight);
+    if (!fa || !m.actualBoundingBoxAscent) return 0;
+    return (isNaN(lh) ? 0 : (lh - fa - fd) / 2) + fa - m.actualBoundingBoxAscent + (parseFloat(cs.paddingTop) || 0);
+  }
   function align() {
-    hl.style.marginBottom = '';
     if (window.innerWidth <= 900) { ps.style.top = ''; ps.style.bottom = ''; return; }
-    var y = top(hint, sec) + hint.offsetHeight, t = Math.max(96, y - ps.offsetHeight);   /* never under the header on short screens */
-    ps.style.bottom = 'auto'; ps.style.top = t + 'px';
-    if (!stage) return;
-    var d = top(hl, sec) - (t + top(stage, ps));
-    if (d > 0) hl.style.marginBottom = (parseFloat(getComputedStyle(hl).marginBottom) + d) + 'px';
+    var t = top(vc, sec) + cap(vc) - top(name, ps) - cap(name);
+    ps.style.bottom = 'auto'; ps.style.top = Math.max(96, Math.round(t)) + 'px';   /* never under the header on short screens */
   }
   align(); window.addEventListener('resize', align); window.addEventListener('load', align);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(align);
@@ -1898,7 +1895,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 /* Certification tile: the badges cycle every 3.5 s; paused on hover/focus, off-screen tab and reduced motion */
 (function () {
   var t = document.querySelector('.cert-tile'); if (!t) return;
-  var sets = [t.querySelectorAll('.cert-img'), t.querySelectorAll('.cert-dots i')], i = 0, n = sets[0].length, timer = null;
+  var sets = [t.querySelectorAll('.cert-img')], i = 0, n = sets[0].length, timer = null;
   function show(k) { sets.forEach(function (l) { l.forEach(function (e, j) { e.classList.toggle('on', j === k); }); }); i = k; }
   function start() { if (!timer && !document.hidden && !matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(function () { show((i + 1) % n); }, 3500); }
   function stop() { clearInterval(timer); timer = null; }
