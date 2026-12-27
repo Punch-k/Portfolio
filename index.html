@@ -238,19 +238,18 @@
     .cert-img.on + .cert-burst { opacity: 1; transform: none; }
     .cert-tile:hover .cert-burst, .cert-tile:focus-visible .cert-burst { filter: drop-shadow(0 0 5px rgba(240,234,214,.9)) drop-shadow(0 0 14px rgba(240,234,214,.55)); }
     @media (prefers-reduced-motion: reduce) { .cert-burst { transition: none; } }
-    /* Badge arrows: in the badge's lower corners, the left one above the P of "Projects", the right one mirrored; only the ones that lead somewhere show */
-    .cert-wrap { position: relative; }
-    .cert-arrow { position: absolute; bottom: 0; z-index: 3; padding: 6px; border: 0; background: none; color: var(--gold); opacity: .75; cursor: pointer; line-height: 0; transition: opacity .25s, transform .25s var(--ease); }
-    .cert-arrow svg { display: block; width: 9px; height: 16px; }
-    .cert-prev { left: calc(.95rem - 6px); }
-    .cert-next { right: calc(.95rem - 6px); }
+    /* Badge arrows: together at the bottom-right corner of the square the starburst sits in; the right arrow keeps its spot,
+       the left one appears beside it when there is a badge to go back to (a hidden arrow keeps its space so nothing shifts) */
+    .cert-wrap { position: relative; width: fit-content; margin: 0 auto; }   /* hugs the badge, so % offsets below follow the badge size */
+    .cert-nav { position: absolute; z-index: 3; right: calc(-10.5% - 10.5px); bottom: calc(-10% - 10.5px); display: flex; gap: 2px; }   /* = starburst box corner */
+    .cert-arrow { padding: 4px; border: 0; background: none; color: var(--gold); opacity: .75; cursor: pointer; line-height: 0; transition: opacity .25s, transform .25s var(--ease); }
+    .cert-arrow svg { display: block; width: 8px; height: 14px; }
     .cert-arrow:hover, .cert-arrow:focus-visible { opacity: 1; }
     .cert-prev:hover { transform: translateX(-2px); }
     .cert-next:hover { transform: translateX(2px); }
-    .cert-arrow[hidden] { display: none; }
+    .cert-arrow[hidden] { display: block; visibility: hidden; }
     /* About: only the first row (I. About + school logos) and the three focus buttons fade in slowly, and fade out again when scrolling back up */
-    [data-fade] { opacity: 0; transition: opacity 1.2s ease-in-out; }
-    [data-fade].in { opacity: 1; }
+    [data-fade] { opacity: 0; transition: opacity .6s ease-out; }   /* opacity follows the scroll position (script below); the short transition smooths wheel steps and jumps */
     @media (prefers-reduced-motion: reduce) { .cert-img { transition: none; } }
     .pulse-tile.skel .pulse-val { color: transparent; background: rgba(255,255,255,.06); border-radius: 4px; width: 60%; }
     /* Wire: Supply Trends marquee in the footer, after the degree line */
@@ -733,8 +732,10 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         <img class="cert-img" src="assets/img/certs/badge-ibm-data-visualization-python.webp" alt="" width="190" height="190"><span class="cert-burst"><i></i></span>
       </span>
     </a>
-      <button type="button" class="cert-arrow cert-prev" aria-label="Previous certification" hidden><svg viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 1 1 9l8 8"/></svg></button>
-      <button type="button" class="cert-arrow cert-next" aria-label="Next certification"><svg viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l8 8-8 8"/></svg></button>
+      <div class="cert-nav">
+        <button type="button" class="cert-arrow cert-prev" aria-label="Previous certification" hidden><svg viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 1 1 9l8 8"/></svg></button>
+        <button type="button" class="cert-arrow cert-next" aria-label="Next certification"><svg viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l8 8-8 8"/></svg></button>
+      </div>
     </div>
     <span class="pulse-upd proj-head">Projects</span>
     <div class="pulse-grid" id="pulse-grid" role="list" data-static="1">
@@ -2071,18 +2072,17 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   next.addEventListener('click', function () { show(i + 1); if (next.hidden) prev.focus(); });
   show(0);
 })();
-/* About: fade the first row and the focus areas in once they are well in view, and out again when they drop back below the fold (scrolling up) */
+/* About: the first row and the three focus buttons fade with the scroll position: invisible at the bottom edge of the screen,
+   fully visible once they have risen a quarter of the way up; scrolling back up fades them out the same way (no on/off switching, so no flicker) */
 (function () {
-  var els = document.querySelectorAll('[data-fade]'); if (!els.length) return;
-  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
-  var io = new IntersectionObserver(function (en) {
-    en.forEach(function (e) {
-      if (e.isIntersecting) e.target.classList.add('in');
-      else if (e.boundingClientRect.top > (e.rootBounds ? e.rootBounds.bottom : innerHeight)) e.target.classList.remove('in');   /* below the fold: hide */
-      else e.target.classList.add('in');   /* scrolled past above: stay visible */
-    });
-  }, { rootMargin: '0px 0px -12% 0px' });
-  els.forEach(function (e) { io.observe(e); });
+  var els = [].slice.call(document.querySelectorAll('[data-fade]')); if (!els.length) return;
+  var ticking = false;
+  function update() {
+    ticking = false; var vh = window.innerHeight;
+    els.forEach(function (e) { var t = (vh - e.getBoundingClientRect().top) / (vh * .25); e.style.opacity = Math.max(0, Math.min(1, t)).toFixed(3); });
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  window.addEventListener('resize', update); update();
 })();
 </script>
 <script>
