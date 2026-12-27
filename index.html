@@ -371,6 +371,14 @@
     .cc-q-num, .cc-q-ico { color: var(--gold); }
     .cc-q:not(.is-on):hover, .cc-q:not(.is-on):focus-visible { background: rgba(14,14,15,.96); }
     .cc-q:not(.is-on):hover .cc-q-ico, .cc-q:not(.is-on):focus-visible .cc-q-ico { color: #E4C873; }
+    /* Focus cards are as tall as the hero's SCOPSim box (its height is copied into --proj-tile-h by the hero script); numbers removed,
+       icon floats at the end of the label's first line so the longer second word keeps the full width */
+    .cc-q { justify-content: center; gap: 0; min-height: var(--proj-tile-h, 5.1rem); padding-top: .7rem; padding-bottom: .7rem; }
+    .cc-q-label { width: 100%; }
+    .cc-q-ico { float: right; width: 1.15em; height: 1.15em; margin: .05em 0 -.2em .35em; }   /* sized to the text: its box is one line tall, so it only narrows the first line */
+    @media (max-width: 600px) { .cc-q { min-height: 3.6rem; padding-top: .6rem; padding-bottom: .6rem; } .cc-q-ico { width: 1.15em; height: 1.15em; } }
+    @media (max-width: 380px) { .cc-q { font-size: .68rem; } }   /* "Development" stays on one line on the narrowest phones */
+    @media (max-width: 340px) { .cc-quick { gap: .3rem; } .cc-q { font-size: .62rem; padding-left: .4rem; padding-right: .4rem; } }
     #scrub-text { transition: opacity .2s ease; }   /* crossfade when a focus card swaps the statement */
     #scrub-text.is-swapping { opacity: 0; }
     /* About: education and certification badges beside the "I. About" label */
@@ -723,9 +731,9 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     <!-- CORE COMPETENCIES (dropdown accordion) -->
     <div class="core-comp" data-a="up" data-delay="200">
       <div class="cc-quick" role="tablist" aria-label="Focus areas">
-        <button type="button" class="cc-q is-on" role="tab" id="cc-q-supply" aria-selected="true" aria-controls="cc-acc-supply" data-set="supply"><span class="cc-q-top"><span class="cc-q-num" aria-hidden="true">01</span><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg></span><span class="cc-q-label">Supply Planning</span></button>
-        <button type="button" class="cc-q" role="tab" id="cc-q-vendor" aria-selected="false" aria-controls="cc-acc-vendor" data-set="vendor"><span class="cc-q-top"><span class="cc-q-num" aria-hidden="true">02</span><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.2 6h9.6"/><path d="M6.2 7.9l4.6 8.2"/><path d="M17.8 7.9l-4.6 8.2"/></svg></span><span class="cc-q-label">Vendor Management</span></button>
-        <button type="button" class="cc-q" role="tab" id="cc-q-product" aria-selected="false" aria-controls="cc-acc-product" data-set="product"><span class="cc-q-top"><span class="cc-q-num" aria-hidden="true">03</span><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg></span><span class="cc-q-label">Product Development</span></button>
+        <button type="button" class="cc-q is-on" role="tab" id="cc-q-supply" aria-selected="true" aria-controls="cc-acc-supply" data-set="supply"><span class="cc-q-label"><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg>Supply Planning</span></button>
+        <button type="button" class="cc-q" role="tab" id="cc-q-vendor" aria-selected="false" aria-controls="cc-acc-vendor" data-set="vendor"><span class="cc-q-label"><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.2 6h9.6"/><path d="M6.2 7.9l4.6 8.2"/><path d="M17.8 7.9l-4.6 8.2"/></svg>Vendor Management</span></button>
+        <button type="button" class="cc-q" role="tab" id="cc-q-product" aria-selected="false" aria-controls="cc-acc-product" data-set="product"><span class="cc-q-label"><svg class="cc-q-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg>Product Development</span></button>
       </div>
       <div class="cc-acc" id="cc-acc-supply" role="tabpanel" aria-labelledby="cc-q-supply" data-set="supply">
         
@@ -1952,7 +1960,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   function align() {
     if (content) content.style.marginBottom = '';
     if (sub) sub.style.marginTop = '';
-    if (window.innerWidth <= 900) { ps.style.top = ''; ps.style.bottom = ''; if (stage) stage.style.width = stage.style.height = ''; return; }
+    if (window.innerWidth <= 900) { ps.style.top = ''; ps.style.bottom = ''; if (stage) stage.style.width = stage.style.height = ''; document.documentElement.style.removeProperty('--proj-tile-h'); return; }
     if (bg && content) {
       var lift = top(first, sec) + cap(first) - Math.max(96, headTop());
       if (lift > 0) content.style.marginBottom = Math.round(lift) + 'px';
@@ -1965,6 +1973,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       stage.style.width = stage.style.height = size + 'px';
     }
     ps.style.bottom = 'auto'; ps.style.top = Math.max(96, Math.round(capTop - (stage ? top(stage, ps) : 0))) + 'px';
+    if (tile) document.documentElement.style.setProperty('--proj-tile-h', tile.offsetHeight + 'px');   /* focus cards in About match this height */
     if (sub && tile && content) {   /* push the lower block down by adding space above the paragraph and the same amount less below the block */
       var extra = Math.round(top(tile, sec) - (top(sub, sec) + cap(sub)));
       if (extra > 0) {
