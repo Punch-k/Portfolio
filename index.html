@@ -371,8 +371,10 @@
     /* Focus cards look like the hero's project boxes (SCOPSim, FinSTR render as rgb(21,21,21) over the photo); the selected card still turns gold and glows */
     .cc-q { opacity: 1; background: rgba(21,21,22,.92); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); border: 0; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.25); color: var(--fg, #EDE9E0); transition: transform .28s ease, box-shadow .28s ease, background .3s; }
     .cc-q-num, .cc-q-ico { color: var(--gold); }
-    .cc-q:hover, .cc-q:focus-visible { background: rgba(14,14,15,.96); }
-    .cc-q:hover .cc-q-ico, .cc-q:focus-visible .cc-q-ico { color: #E4C873; }
+    .cc-q:not(.is-on):hover, .cc-q:not(.is-on):focus-visible { background: rgba(14,14,15,.96); }
+    .cc-q:not(.is-on):hover .cc-q-ico, .cc-q:not(.is-on):focus-visible .cc-q-ico { color: #E4C873; }
+    #scrub-text { transition: opacity .2s ease; }   /* crossfade when a focus card swaps the statement */
+    #scrub-text.is-swapping { opacity: 0; }
     /* About: education and certification badges beside the "I. About" label */
     .about-head-row { position: relative; z-index: 5; display: flex; align-items: center; flex-wrap: wrap; gap: .9rem 1.4rem; margin-bottom: 2.8rem; }
     .about-head-row .sec-num { margin-bottom: 0; }
@@ -709,8 +711,8 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         <li><a class="edu-badge" tabindex="0" aria-label="Lean Six Sigma, IASSC, Jun 2026"><img src="assets/img/logos/iassc.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Lean Six Sigma</strong><em>IASSC</em><span class="edu-date">Jun 2026</span></span></a></li>
       </ul>
       </div>
-     <p class="body-xl scrub-text" id="scrub-text" data-a="up" data-delay="100">
-       I bring capacity planning, fulfillment operations, process standardization and performance management together, so growing companies in high-volume categories scale on time and on budget, without the chaos.
+     <p class="body-xl scrub-text" id="scrub-text" data-a="up" data-delay="100" aria-live="polite">
+       Leverage historical data and forward-looking projections to anticipate demand accurately, identify vulnerabilities early, and prevent disruption before it reaches your operations.
      </p>
      <ul class="proof-row" aria-label="Key achievements" data-a="up" data-delay="150">
        <li><b><span data-count="3" data-sfx="MM">0</span></b>Overhead reduced<em>Enterprise Performance</em></li>
@@ -1567,6 +1569,56 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     });
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.edu-badge')) badges.forEach(function (o) { o.classList.remove('tip-open'); }); });
+})();
+/* Focus cards also swap the About statement on the left. The word-by-word gold scrub keeps working: the shared
+   script.js lights the words it split at load, so after a swap this script lights the new words the same way. */
+(function () {
+  var el = document.getElementById('scrub-text'), sec = document.getElementById('scrub-section');
+  var cards = document.querySelectorAll('.core-comp .cc-q[data-set]');
+  if (!el || !sec || !cards.length) return;
+  var TEXT = {
+    supply: 'Leverage historical data and forward-looking projections to anticipate demand accurately, identify vulnerabilities early, and prevent disruption before it reaches your operations.',
+    vendor: 'Develop resilient sourcing strategies, evaluate and vet the right suppliers, and forge long-term partnerships engineered to withstand volatility in even the most unpredictable global markets.',
+    product: 'Build stronger collaboration between project and product professionals to enhance delivery effectiveness and alignment.'
+  };
+  var swapped = false, timer = null;
+  function wordsOf() { return el.querySelectorAll('.scrub-word'); }
+  function build(text, ratio) {
+    var parts = text.split(' '), lit = Math.round(ratio * parts.length), frag = document.createDocumentFragment();
+    parts.forEach(function (w, i) { var s = document.createElement('span'); s.className = 'scrub-word' + (i < lit ? ' lit' : ''); s.textContent = w + ' '; frag.appendChild(s); });
+    el.replaceChildren(frag);
+  }
+  function light() {   /* same rule as script.js: light words in step with scrolling through the section */
+    if (!swapped) return;
+    var ws = wordsOf(), r = sec.getBoundingClientRect(), start = innerHeight * .8, end = innerHeight * .2;
+    if (r.top < start) { var n = Math.floor(Math.max(0, Math.min(1, (start - r.top) / (start - end))) * ws.length); ws.forEach(function (w, i) { w.classList.toggle('lit', i < n); }); }
+    else ws.forEach(function (w) { w.classList.remove('lit'); });
+  }
+  window.addEventListener('scroll', light, { passive: true });
+  new IntersectionObserver(function (en) {   /* and, like script.js, light everything after 2.5 s in view */
+    en.forEach(function (e) { clearTimeout(timer); if (e.isIntersecting && swapped) timer = setTimeout(function () { wordsOf().forEach(function (w) { w.classList.add('lit'); }); }, 2500); });
+  }, { threshold: .3 }).observe(sec);
+  function reserve() {   /* keep the height of the longest statement so the page does not jump on a swap */
+    el.style.minHeight = '';
+    if (!el.offsetHeight) return;   /* hidden on phones */
+    var keep = Array.prototype.slice.call(el.childNodes), max = 0;
+    Object.keys(TEXT).forEach(function (k) { el.textContent = TEXT[k]; max = Math.max(max, el.offsetHeight); });
+    el.replaceChildren.apply(el, keep);   /* the same nodes go back, so script.js keeps lighting them */
+    el.style.minHeight = max + 'px';
+  }
+  reserve(); window.addEventListener('resize', reserve); window.addEventListener('load', reserve);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(reserve);
+  cards.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var text = TEXT[c.getAttribute('data-set')];
+      if (!text || el.getAttribute('data-set') === c.getAttribute('data-set')) return;
+      el.setAttribute('data-set', c.getAttribute('data-set'));
+      var ws = wordsOf(), ratio = ws.length ? el.querySelectorAll('.scrub-word.lit').length / ws.length : 1;
+      el.classList.add('is-swapping');
+      setTimeout(function () { swapped = true; build(text, ratio); el.classList.remove('is-swapping'); }, 200);
+    });
+  });
+  el.setAttribute('data-set', 'supply');
 })();
 /* Core competencies tabs */
 (function () {
