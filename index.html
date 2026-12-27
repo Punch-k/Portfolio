@@ -253,6 +253,8 @@
     @media (max-width: 600px) { #scrub-text { display: none; } }
     /* Hero copy + buttons share the About section's left edge (set by script below) */
     #section-intro { padding-left: var(--about-x, clamp(1.5rem, 5vw, 3rem)); }
+    /* The name in the header shares that same left edge (homepage; other pages keep the shared header padding) */
+    #mainnav, #mainnav.stk { padding-left: var(--about-x, 3rem); }
     #pulse-wire .pulse-wire-tag { padding: .8rem .9rem .8rem 0; }
     footer.site-footer { flex-wrap: nowrap; justify-content: flex-start; gap: .9rem; padding-left: var(--ft-x, 2rem); padding-right: var(--ft-x, 2rem); }
     footer.site-footer .footer-left { flex: none; }
@@ -264,7 +266,7 @@
     .proof-row li + li { padding-left: .9rem; border-left: 1px solid var(--line); }
     .proof-row b { font-family: var(--display); font-weight: 400; font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: .02em; color: var(--gold); line-height: 1; }
     .proof-row em { font-family: 'EB Garamond', serif; font-size: .82rem; letter-spacing: 0; text-transform: none; color: rgba(237,233,224,.55); }
-    @media (max-width: 600px) { .proof-row { grid-template-columns: 1fr 1fr; } .proof-row li:nth-child(3) { padding-left: 0; border-left: 0; } .proof-row li:nth-child(-n+2) { border-bottom: 1px solid var(--line); } }
+    @media (max-width: 600px) { .proof-row { display: none; } }   /* achievements row is desktop/tablet only (was a 2x2 grid on phones) */
 
     .contact-display-heading { margin-bottom: 1.4rem; }
     .contact-icons { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
@@ -366,6 +368,11 @@
     @media (max-width: 420px) { .cc-q { font-size: .72rem; letter-spacing: 0; padding-left: .5rem; padding-right: .5rem; } .cc-q-label { hyphens: auto; overflow-wrap: break-word; } }
     @media (prefers-reduced-motion: reduce) { .cc-q, .cc-q:hover, .cc-q:focus-visible { transition: none; transform: none; } }
     .cc-q.is-on { background: linear-gradient(160deg, #E4C873 0%, #C9A84C 100%); border-color: var(--gold); color: #14130F; transform: translateY(-4px); box-shadow: 0 10px 26px rgba(201,168,76,.38), 0 0 0 1px rgba(201,168,76,.7); opacity: 1; }
+    /* Focus cards look like the hero's project boxes (SCOPSim, FinSTR render as rgb(21,21,21) over the photo); the selected card still turns gold and glows */
+    .cc-q { opacity: 1; background: rgba(21,21,22,.92); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); border: 0; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.25); color: var(--fg, #EDE9E0); transition: transform .28s ease, box-shadow .28s ease, background .3s; }
+    .cc-q-num, .cc-q-ico { color: var(--gold); }
+    .cc-q:hover, .cc-q:focus-visible { background: rgba(14,14,15,.96); }
+    .cc-q:hover .cc-q-ico, .cc-q:focus-visible .cc-q-ico { color: #E4C873; }
     /* About: education and certification badges beside the "I. About" label */
     .about-head-row { position: relative; z-index: 5; display: flex; align-items: center; flex-wrap: wrap; gap: .9rem 1.4rem; margin-bottom: 2.8rem; }
     .about-head-row .sec-num { margin-bottom: 0; }
@@ -1870,8 +1877,9 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 </script>
 <script>
 /* Hero layout (desktop): the whole block (headline to Scroll to Explore) moves up so the headline's capitals start level
-   with the top of my head in the stadium photo; the certifications + projects stack is then framed by it: badge top on the
-   headline's capitals, last card's bottom on the bottom of "Scroll to Explore" (the badge size flexes to fill). */
+   with the top of my head in the stadium photo. The certifications + projects stack follows it: badge top on the headline's
+   capitals, badge sized so "Projects" sits where the paragraph would naturally start; then the paragraph, buttons and
+   Scroll to Explore move down (headline fixed) so the paragraph's first line starts level with the top of the SCOPSim box. */
 (function () {
   var sec = document.getElementById('section-intro'), ps = document.getElementById('pulse'), hl = document.getElementById('h-hl');
   var bg = document.getElementById('hero-bg'), content = hl && hl.parentNode;
@@ -1885,21 +1893,40 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     if (!fa || !m.actualBoundingBoxAscent) return 0;
     return (isNaN(lh) ? 0 : (lh - fa - fd) / 2) + fa - m.actualBoundingBoxAscent + (parseFloat(cs.paddingTop) || 0);
   }
-  var stage = ps.querySelector('.cert-stage'), hint = sec.querySelector('.scroll-hint'), first = hl.querySelector('.line-mask') || hl;
+  var stage = ps.querySelector('.cert-stage'), first = hl.querySelector('.line-mask') || hl,
+      sub = document.getElementById('h-sub'), label = ps.querySelector('.proj-head'), tile = ps.querySelector('.proj-tile');
   function headTop() {   /* top of the head in section coordinates, before any scroll parallax */
     var W = bg.offsetWidth, H = bg.offsetHeight, k = Math.max(W, H) / IMG, y = (H - IMG * k) / 2 + HEAD_Y * k;
     return bg.offsetTop + H / 2 + ZOOM * (y - H / 2);
   }
   function align() {
     if (content) content.style.marginBottom = '';
+    if (sub) sub.style.marginTop = '';
     if (window.innerWidth <= 900) { ps.style.top = ''; ps.style.bottom = ''; if (stage) stage.style.width = stage.style.height = ''; return; }
     if (bg && content) {
       var lift = top(first, sec) + cap(first) - Math.max(96, headTop());
       if (lift > 0) content.style.marginBottom = Math.round(lift) + 'px';
     }
-    var capTop = top(first, sec) + cap(first), bottom = top(hint, sec) + hint.offsetHeight;
-    if (stage) { var rest = ps.offsetHeight - stage.offsetHeight, size = Math.max(150, Math.min(230, Math.round(bottom - capTop - rest))); stage.style.width = stage.style.height = size + 'px'; }
+    var capTop = top(first, sec) + cap(first);
+    if (stage && sub && label) {   /* layout is linear in the badge size, so one correction lands it */
+      stage.style.width = stage.style.height = '';
+      var want = top(sub, sec) + cap(sub), now = capTop - top(stage, ps) + top(label, ps) + cap(label);
+      var size = Math.max(110, Math.min(240, Math.round(stage.offsetHeight + want - now)));
+      stage.style.width = stage.style.height = size + 'px';
+    }
     ps.style.bottom = 'auto'; ps.style.top = Math.max(96, Math.round(capTop - (stage ? top(stage, ps) : 0))) + 'px';
+    if (sub && tile && content) {   /* push the lower block down by adding space above the paragraph and the same amount less below the block */
+      var extra = Math.round(top(tile, sec) - (top(sub, sec) + cap(sub)));
+      if (extra > 0) {
+        var hl0 = top(first, sec), mb = parseFloat(content.style.marginBottom) || 0;
+        sub.style.marginTop = (parseFloat(getComputedStyle(sub).marginTop) + extra) + 'px';
+        content.style.marginBottom = (mb - extra) + 'px';
+        var drift = top(first, sec) - hl0;   /* margins collapse with the headline's, so measure and undo any headline movement */
+        if (drift) content.style.marginBottom = (mb - extra + drift) + 'px';
+        var miss = Math.round(top(tile, sec) - (top(sub, sec) + cap(sub)));
+        if (miss) sub.style.marginTop = (parseFloat(sub.style.marginTop) + miss) + 'px', content.style.marginBottom = (parseFloat(content.style.marginBottom) - miss) + 'px';
+      }
+    }
   }
   align(); window.addEventListener('resize', align); window.addEventListener('load', align);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(align);
