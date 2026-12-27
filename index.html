@@ -484,6 +484,10 @@
 .wk-li { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; color: var(--gold); border-left: 1px solid var(--line); border-radius: 0 999px 999px 0; margin-left: .15rem; }
 .wk-li svg { width: 13px; height: 13px; }
 .wk-li:hover { color: var(--bg); background: var(--gold); border-radius: 999px; }
+/* LinkedIn: just the icon, no button */
+.wk-li, .wk-li:hover { border-left: 0; border-radius: 50%; background: none; margin-left: .25rem; padding: .55rem; }
+.wk-li svg { width: 18px; height: 18px; }
+.wk-li:hover, .wk-li:focus-visible { color: var(--fg); }
 .wk-close { width: 42px; height: 42px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--fg); cursor: pointer; transition: border-color .25s, color .25s, transform .3s var(--ease); }
 .wk-close:hover { border-color: var(--gold); color: var(--gold); transform: rotate(90deg); }
 .wk-close svg { width: 16px; height: 16px; }
@@ -1812,7 +1816,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         <div class="wk-tabs" role="tablist" aria-label="Work sections">
           <button class="wk-tab" role="tab" id="wk-t-exp" aria-controls="wk-exp" aria-selected="true"><span class="wk-full">Experience &amp; Education</span><span class="wk-short">Timeline</span></button>
           <button class="wk-tab" role="tab" id="wk-t-cert" aria-controls="wk-cert" aria-selected="false" tabindex="-1">Certifications</button>
-          <a class="wk-tab wk-li" href="https://linkedin.com/in/prapanchkokkalemada/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg><span>LinkedIn</span></a>
+          <a class="wk-tab wk-li" href="https://linkedin.com/in/prapanchkokkalemada/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg></a>
         </div>
         <button class="wk-close" type="button" data-wk-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
@@ -1833,9 +1837,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
             <span class="wk-sub">Beyond the classroom</span>
             <ul class="wk-pts">
               <li><b>Secretary</b>, Graduate Supply Chain Management Association (GSCMA)</li>
-              <li><b>First Year Representative</b>, MBA Association</li>
-              <li><b>Member</b>, Broad Consulting Club (BCC)</li>
-              <li><b>Global Student Ambassador</b>: promoted and ran online events featuring MSU alumni across EMEA and APAC</li>
             </ul>
             <div class="wk-snaps" aria-label="Photos">
               <button type="button" class="wk-snap" style="--r:-5deg" data-full="assets/img/education/msu-ambassador-full.webp" data-cap="Day 1, Global Student Ambassador"><img src="assets/img/education/msu-ambassador.webp" alt="Day 1, Global Student Ambassador" loading="lazy" width="160" height="160"><span>Student Ambassador</span></button>
@@ -1846,7 +1847,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
             </div>
           </li>
           <li class="wk-item"><span class="wk-when"><b>2025</b><i>May – Nov</i></span><span class="wk-logo"><img src="assets/img/logos/six-flags.png" alt="Six Flags logo" width="64" height="64" loading="lazy"></span>
-            <h4 class="wk-role">MBA Associate, Supply Chain &amp; Operational Improvement</h4>
+            <h4 class="wk-role">MBA Associate, Compliance Audit &amp; Operational Improvement</h4>
             <span class="wk-org">Six Flags Entertainment Corp.</span>
             <span class="wk-meta">Sandusky, OH</span>
             <ul class="wk-pts">
@@ -1902,17 +1903,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
             <h4 class="wk-role">Bachelor of Engineering, Civil Engineering</h4>
             <span class="wk-org">The National Institute of Engineering (NIE)</span>
             <span class="wk-meta"><em class="wk-kind">Education</em>Mysuru, India</span>
-            <span class="wk-sub">Beyond the classroom</span>
-            <ul class="wk-pts">
-              <li><b>Led fundraising and outreach</b> for techNIEks, NIE's annual techno-cultural fest (2018–2020)</li>
-              <li><b>Varsity football</b>: VTU Mysuru Zone champions (2018) and runners-up at the Bettaiah Memorial inter-collegiate championship (2017)</li>
-            </ul>
-            <div class="wk-snaps" aria-label="Photos">
-              <button type="button" class="wk-snap" style="--r:-3deg" data-full="assets/img/education/nie-technieks-run-2018-full.webp" data-cap="techNIEks Run for vision 2018, NIE's annual fest (photo: Star of Mysore)"><img src="assets/img/education/nie-technieks-run-2018.webp" alt="Runners at the techNIEks Run for vision, 2018" loading="lazy" width="160" height="160"><span>techNIEks Run</span></button>
-              <button type="button" class="wk-snap" style="--r:4deg" data-full="assets/img/education/nie-vtu-football-2018-full.webp" data-cap="NIE, VTU Mysuru Zone football champions 2018 (photo: Star of Mysore)"><img src="assets/img/education/nie-vtu-football-2018.webp" alt="NIE football team, VTU Mysuru Zone champions 2018" loading="lazy" width="160" height="160"><span>VTU zone champions</span></button>
-              <button type="button" class="wk-snap" style="--r:-2deg" data-full="assets/img/education/nie-bettaiah-football-2017-full.webp" data-cap="NIE, Bettaiah Memorial football runners-up 2017 (photo: Star of Mysore)"><img src="assets/img/education/nie-bettaiah-football-2017.webp" alt="NIE football team, Bettaiah Memorial runners-up 2017" loading="lazy" width="160" height="160"><span>Bettaiah Memorial</span></button>
-            </div>
-            <p class="wk-press">As featured in Star of Mysore: <a href="https://starofmysore.com/1000-take-part-technieks-run-vision/" target="_blank" rel="noopener noreferrer">techNIEks Run, 2018 ↗</a> · <a href="https://starofmysore.com/winners-of-vtu-mysuru-zone-football/" target="_blank" rel="noopener noreferrer">VTU zone win, 2018 ↗</a> · <a href="https://starofmysore.com/runners-bettaiah-memorial-football-championship/" target="_blank" rel="noopener noreferrer">Bettaiah Memorial, 2017 ↗</a></p>
           </li>
         </ol>
       </section>
