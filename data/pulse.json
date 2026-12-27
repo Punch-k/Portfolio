@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:44+00:00",
+ "updated": "2026-12-27T13:14+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,22 +156,22 @@
  ],
  "news": [
   {
-   "title": "Western Australia confirms funding for the Kwinana bulk terminal redevelopment",
-   "link": "https://container-news.com/western-australia-confirms-funding-for-the-kwinana-bulk-terminal-redevelopment/",
+   "title": "VARD secures order for two fibre-optic cable-laying vessels from NCT Offshore",
+   "link": "https://container-news.com/vard-secures-order-for-two-fibre-optic-cable-laying-vessels-from-nct-offshore/",
    "source": "Container News",
-   "date": "2026-12-27T03:30:19+00:00"
+   "date": "2026-12-27T12:35:23+00:00"
+  },
+  {
+   "title": "Borderlands Mexico: US risks alienating key trade partners",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
+   "source": "FreightWaves",
+   "date": "2026-12-27T12:00:00+00:00"
   },
   {
    "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
    "link": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
    "source": "gCaptain",
    "date": "2026-12-27T01:25:47+00:00"
-  },
-  {
-   "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
-   "link": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
-   "source": "FreightWaves",
-   "date": "2026-12-26T18:37:53+00:00"
   },
   {
    "title": "NYK Line: new CEO named",
@@ -204,16 +204,22 @@
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "Hapag-Lloyd updates “No Manifest, No Load” requirements in Malaysia",
-   "link": "https://container-news.com/hapag-lloyd-updates-no-manifest-no-load-requirements-in-malaysia/",
+   "title": "Port of Long Beach to modernise its infrastructure by 2027",
+   "link": "https://container-news.com/port-of-long-beach-to-modernise-its-infrastructure-by-2027/",
    "source": "Container News",
-   "date": "2026-12-27T00:45:17+00:00"
+   "date": "2026-12-27T09:12:22+00:00"
   },
   {
    "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
    "link": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
    "source": "gCaptain",
    "date": "2026-12-26T22:27:35+00:00"
+  },
+  {
+   "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
+   "link": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+   "source": "FreightWaves",
+   "date": "2026-12-26T18:37:53+00:00"
   },
   {
    "title": "Scan Global: The freight market paradox heading into 2027",
@@ -234,12 +240,6 @@
    "date": "2026-12-24T15:40:11+00:00"
   },
   {
-   "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
-   "link": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
-   "source": "FreightWaves",
-   "date": "2026-12-24T12:00:00+00:00"
-  },
-  {
    "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
    "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
    "source": "Supply Chain Dive",
@@ -252,16 +252,16 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
+   "title": "MSC backs Hambantota’s container expansion",
+   "link": "https://container-news.com/msc-backs-hambantotas-container-expansion/",
+   "source": "Container News",
+   "date": "2026-12-27T06:10:20+00:00"
+  },
+  {
    "title": "Iran Designates Australian Navy As ‘Terrorist Organization’",
    "link": "https://gcaptain.com/iran-designates-australian-navy-as-terrorist-organization/",
    "source": "gCaptain",
    "date": "2026-12-26T22:00:49+00:00"
-  },
-  {
-   "title": "cargo-partner joins CTL network to expand European road freight connectivity",
-   "link": "https://container-news.com/cargo-partner-joins-ctl-network-to-expand-european-road-freight-connectivity/",
-   "source": "Container News",
-   "date": "2026-12-26T21:00:52+00:00"
   },
   {
    "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
@@ -276,10 +276,10 @@
    "date": "2026-12-24T15:00:43+00:00"
   },
   {
-   "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
-   "link": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/",
-   "source": "The Loadstar",
-   "date": "2026-12-24T10:00:06+00:00"
+   "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
+   "link": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
+   "source": "FreightWaves",
+   "date": "2026-12-24T12:00:00+00:00"
   }
  ]
 }
