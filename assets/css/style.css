@@ -159,6 +159,9 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 .nav-logo .nav-tag { display: block; margin-top: .2rem; font-family: var(--sans, 'DM Sans', sans-serif); font-size: .5rem; font-weight: 400; letter-spacing: .16em !important; color: rgba(201,168,76,.85); white-space: nowrap; text-align: left; }
 @media (max-width: 600px) { .nav-logo .nav-tag { font-size: .4rem; letter-spacing: .1em !important; margin-top: .2rem; } }
 .nav-logo:hover { opacity: .65; }
+/* Logo mark left of the name and tagline (all pages); sized in em so it scales with the name on phones */
+.nav-logo { position: relative; padding-left: 2.7em; }
+.nav-logo::before { content: ""; position: absolute; left: 0; top: 50%; width: 2.1em; height: 2.1em; transform: translateY(-50%); background: url('../img/site/logo-mark.webp') center/contain no-repeat; }
 .nav-links { display: flex; gap: 2.5rem; list-style: none; margin-left: auto; margin-right: 2.5rem; } /* links sit just left of Let's Connect */
 .nav-links a { font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(237,233,224,.35); text-decoration: none; transition: color .2s; position: relative; }
 .nav-links a::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 1px; background: var(--gold); transition: width .32s var(--ease); }
