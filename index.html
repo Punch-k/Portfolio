@@ -132,10 +132,10 @@
   </script>
   <style>
     .hero-sub { font-size: clamp(0.775rem, 2vw, 0.875rem); }
-    #h-sub { margin-bottom: 3.4rem; }
+    #h-sub { margin-bottom: .6rem; }   /* paragraph sits right on the View My Work row */
     /* About statement: one step smaller than .body-xl (40px -> 34px max), wraps without orphans */
     #scrub-text { font-size: clamp(1.1rem, 2.75vw, 2.125rem); text-wrap: pretty; }
-    @media (max-width: 900px) { #h-sub { margin-bottom: 2.4rem; } }
+    @media (max-width: 900px) { #h-sub { margin-bottom: .6rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
     .hero-hl { font-size: clamp(2.6rem, 7.2vw, 6.6rem); margin-bottom: 1.8rem; }
     #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
@@ -205,6 +205,22 @@
     .proj-logo img { width: 100%; height: 100%; display: block; object-fit: cover; filter: grayscale(1); transition: filter .35s; } /* black & white until hovered */
     .proj-tile:hover .proj-logo img, .proj-tile:focus-visible .proj-logo img { filter: none; }
     .proj-tile:hover .proj-logo, .proj-tile:focus-visible .proj-logo { transform: rotate(0) scale(1.1); box-shadow: 0 0 0 1px rgba(201,168,76,.8), 0 0 22px rgba(201,168,76,.45), 0 12px 26px rgba(0,0,0,.5); }
+    .hero-hl .hl-x { text-transform: none; color: var(--gold); font-size: .62em; vertical-align: .18em; }   /* "Product x Project" */
+    /* Certification badges above the projects: one frosted tile, badge + caption crossfade every 3.5 s (paused on hover) */
+    .cert-tile { display: flex; align-items: center; gap: .9rem; padding: .8rem .95rem 1.05rem; margin-bottom: 1.5rem; position: relative; }
+    .cert-stage { position: relative; flex: none; width: 84px; height: 84px; }
+    .cert-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transform: scale(.9) rotate(-5deg);
+      transition: opacity .6s, transform .6s var(--ease); filter: drop-shadow(0 8px 16px rgba(0,0,0,.45)); }
+    .cert-img.on { opacity: 1; transform: none; }
+    .cert-caps { position: relative; flex: 1; min-width: 0; align-self: stretch; }
+    .cert-cap { position: absolute; left: 0; right: 0; top: 50%; display: flex; flex-direction: column; gap: .3rem; opacity: 0; transform: translateY(-35%); transition: opacity .5s, transform .5s var(--ease); }
+    .cert-cap.on { opacity: 1; transform: translateY(-50%); }
+    .cert-cap .proj-name { font-size: clamp(1.05rem, 1.35vw, 1.3rem); white-space: normal; line-height: 1.05; }
+    .cert-cap .pulse-meta { font-size: .62rem; color: rgba(237,233,224,.62); line-height: 1.35; }
+    .cert-dots { position: absolute; right: .95rem; bottom: .55rem; display: flex; gap: .3rem; }
+    .cert-dots i { width: 5px; height: 5px; border-radius: 3px; background: rgba(237,233,224,.25); transition: background .3s, width .3s; }
+    .cert-dots i.on { width: 12px; background: var(--gold); }
+    @media (prefers-reduced-motion: reduce) { .cert-img, .cert-cap { transition: none; } }
     .pulse-tile.skel .pulse-val { color: transparent; background: rgba(255,255,255,.06); border-radius: 4px; width: 60%; }
     /* Wire: Supply Trends marquee in the footer, after the degree line */
     section#section-intro { padding-bottom: 4.4rem; } /* room for the wire pinned to the hero's bottom edge */
@@ -612,7 +628,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   <div class="hero-content">
     <h1 class="hero-hl" id="h-hl">
       <span class="line-mask">
-        <span class="word" style="transition-delay:.2s">Product</span>&nbsp;<span class="word" style="transition-delay:.4s">Process</span>
+        <span class="word" style="transition-delay:.2s">Product</span>&nbsp;<span class="word hl-x" style="transition-delay:.3s">x</span>&nbsp;<span class="word" style="transition-delay:.4s">Project</span>
       </span>
       <em><span class="line-mask">
         <span class="word" style="transition-delay:.5s">Value</span>&nbsp;<span class="word" style="transition-delay:.7s">Creation</span>
@@ -623,7 +639,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       Engineer and Supply Chain MBA with experience in automotive supplier/ vendor relations and account management, to align technical logistical operations with strategic business goals.
       </p>
     <div class="hero-actions" id="h-act">
-      <a class="btn-pri mag" href="#work" data-wk-open><span>View My Work ↗</span></a>
+      <a class="btn-pri mag" href="#work" data-wk-open="exp"><span>View My Work ↗</span></a>
       <a class="icon-link" href="https://linkedin.com/in/prapanchkokkalemada/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg></a>
       <button type="button" class="icon-link" data-req="email" aria-label="Get my email address" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></button>
       <a class="icon-link" href="https://github.com/Punch-k" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
@@ -632,7 +648,23 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   </div>
   <!-- SUPPLY CHAIN PULSE: live global indicators (frosted cards beside the portrait) + headline wire.
        Data: data/pulse.json, refreshed every 6h by .github/workflows/pulse.yml (scripts/fetch_pulse.py). -->
-  <aside class="hero-pulse" id="pulse" aria-label="Projects">
+  <aside class="hero-pulse" id="pulse" aria-label="Certifications and projects">
+    <span class="pulse-upd proj-head">Certifications</span>
+    <a class="pulse-tile cert-tile" href="#work" data-wk-open="cert" aria-label="Certifications: PMP, IBM Data Analysis with Python, IBM Data Visualization with Python, Lean Six Sigma. Opens the certifications list">
+      <span class="cert-stage" aria-hidden="true">
+        <img class="cert-img on" src="assets/img/certs/badge-pmp.webp" alt="" width="84" height="84">
+        <img class="cert-img" src="assets/img/certs/badge-ibm-data-analysis-python.webp" alt="" width="84" height="84">
+        <img class="cert-img" src="assets/img/certs/badge-ibm-data-visualization-python.webp" alt="" width="84" height="84">
+        <img class="cert-img" src="assets/img/certs/badge-iassc.webp" alt="" width="84" height="84">
+      </span>
+      <span class="cert-caps" aria-hidden="true">
+        <span class="cert-cap on"><span class="pulse-val proj-name">PMP</span><span class="pulse-meta">Project Management Professional, PMI</span></span>
+        <span class="cert-cap"><span class="pulse-val proj-name">Data Analysis</span><span class="pulse-meta">with Python, IBM</span></span>
+        <span class="cert-cap"><span class="pulse-val proj-name">Data Visualization</span><span class="pulse-meta">with Python, IBM</span></span>
+        <span class="cert-cap"><span class="pulse-val proj-name">Lean Six Sigma</span><span class="pulse-meta">Yellow Belt, IASSC</span></span>
+      </span>
+      <span class="cert-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>
+    </a>
     <span class="pulse-upd proj-head">Projects</span>
     <div class="pulse-grid" id="pulse-grid" role="list" data-static="1">
       <a class="pulse-tile proj-tile" role="listitem" href="https://punch-k.github.io/SCOPSim/"><span class="pulse-val proj-name">SCOPSim</span><span class="proj-logo"><img src="assets/img/logos/projects/scopsim.svg" alt="" width="46" height="46" loading="lazy"></span><span class="pulse-meta">Run a supply chain network for 12 weeks</span></a>
@@ -1809,6 +1841,8 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   }
   function open(e) {
     if (e) e.preventDefault();
+    var want = e && e.currentTarget && e.currentTarget.getAttribute ? e.currentTarget.getAttribute('data-wk-open') : '';
+    if (want === 'cert') select(tabs[1]); else if (want === 'exp') select(tabs[0]);   /* the certification badges open the Certifications tab */
     last = document.activeElement;
     wk.classList.add('open'); wk.setAttribute('aria-hidden', 'false');
     document.documentElement.classList.add('wk-lock');
@@ -1845,19 +1879,31 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 })();
 </script>
 <script>
-/* Projects stack: first card aligned with the hero headline; label sits just above it. */
+/* Certifications + projects stack: its bottom lines up with the bottom of "Scroll to Explore". */
 (function () {
-  var sec = document.getElementById('section-intro'), hl = document.getElementById('h-hl'), ps = document.getElementById('pulse');
-  if (!sec || !hl || !ps) return;
-  function align() {   /* first project card starts on the PROCESS-PRODUCT headline line */
+  var sec = document.getElementById('section-intro'), ps = document.getElementById('pulse'), hint = sec && sec.querySelector('.scroll-hint');
+  if (!sec || !ps || !hint) return;
+  function align() {
     if (window.innerWidth <= 900) { ps.style.top = ''; ps.style.bottom = ''; return; }
-    var y = hl.offsetTop, n = hl.offsetParent;
+    var y = hint.offsetTop + hint.offsetHeight, n = hint.offsetParent;
     while (n && n !== sec) { y += n.offsetTop; n = n.offsetParent; }   /* offsets ignore entrance transforms */
-    var first = ps.querySelector('.proj-tile'), lead = first ? first.offsetTop : 0;
-    ps.style.bottom = 'auto'; ps.style.top = (y - lead) + 'px';
+    ps.style.bottom = 'auto'; ps.style.top = Math.max(96, y - ps.offsetHeight) + 'px';   /* never under the header on short screens */
   }
   align(); window.addEventListener('resize', align); window.addEventListener('load', align);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(align);
+})();
+</script>
+<script>
+/* Certification tile: badge + caption cycle every 3.5 s; paused on hover/focus, off-screen tab and reduced motion */
+(function () {
+  var t = document.querySelector('.cert-tile'); if (!t) return;
+  var sets = [t.querySelectorAll('.cert-img'), t.querySelectorAll('.cert-cap'), t.querySelectorAll('.cert-dots i')], i = 0, n = sets[0].length, timer = null;
+  function show(k) { sets.forEach(function (l) { l.forEach(function (e, j) { e.classList.toggle('on', j === k); }); }); i = k; }
+  function start() { if (!timer && !document.hidden && !matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(function () { show((i + 1) % n); }, 3500); }
+  function stop() { clearInterval(timer); timer = null; }
+  t.addEventListener('mouseenter', stop); t.addEventListener('mouseleave', start); t.addEventListener('focus', stop); t.addEventListener('blur', start);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+  start();
 })();
 </script>
 <script>
