@@ -379,7 +379,8 @@
     .about-head-row { position: relative; z-index: 5; display: flex; align-items: center; flex-wrap: wrap; gap: .9rem 1.4rem; margin-bottom: 2.8rem; }
     .about-head-row .sec-num { margin-bottom: 0; }
     .about-head-row .sec-num::after { flex: 0 0 70px; width: 70px; }
-    .edu-badges { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; margin: 0; padding: 0; }
+    .edu-badges { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; margin: 0; padding: 0; }   /* same 16px spacing as the LinkedIn / email / GitHub circles */
+    @media (max-width: 900px) { .edu-badges { gap: 1.25rem; } }   /* tablets + phones: 20px, like those circles there */
     .edu-badges li { position: relative; }
     .edu-badge { display: block; width: 44px; height: 44px; border-radius: 50%; border: 2px solid #fff; background: #fff; overflow: visible; position: relative; box-shadow: 0 2px 8px rgba(0,0,0,.35); transition: transform .25s ease, box-shadow .25s ease; }
     .edu-badge img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: contain; }
@@ -707,8 +708,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         <li><a class="edu-badge" tabindex="0" aria-label="MicroMasters in Supply Chain Management, MITx, MIT Center for Transportation and Logistics, November 2024"><img src="assets/img/logos/mitx.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>MicroMasters, Supply Chain Management</strong><em>MITx · MIT CTL</em><span class="edu-date">Nov 2024</span></span></a></li>
         <li><a class="edu-badge" tabindex="0" aria-label="B.Eng. Civil Engineering, The National Institute of Engineering, May 2020"><img src="assets/img/logos/nie.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>B.Eng., Civil Engineering</strong><em>The National Institute of Engineering (NIE)</em><span class="edu-date">May 2020</span></span></a></li>
         <li><a class="edu-badge" tabindex="0" aria-label="Sales and Distribution Management, Symbiosis Centre for Distance Learning, January 2021"><img src="assets/img/logos/scdl.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Sales &amp; Distribution Management</strong><em>Symbiosis Centre for Distance Learning (SCDL)</em><span class="edu-date">Jan 2021</span></span></a></li>
-        <li><a class="edu-badge" tabindex="0" aria-label="IBM Data Analyst Professional Certificate, Coursera, August 2024"><img src="assets/img/logos/ibm.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>IBM Data Analyst</strong><em>Professional Certificate, Coursera</em><span class="edu-date">Aug 2024</span></span></a></li>
-        <li><a class="edu-badge" tabindex="0" aria-label="Lean Six Sigma, IASSC, Jun 2026"><img src="assets/img/logos/iassc.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Lean Six Sigma</strong><em>IASSC</em><span class="edu-date">Jun 2026</span></span></a></li>
       </ul>
       </div>
      <p class="body-xl scrub-text" id="scrub-text" data-a="up" data-delay="100" aria-live="polite">
