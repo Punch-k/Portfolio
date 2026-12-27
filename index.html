@@ -238,10 +238,11 @@
     .cert-img.on + .cert-burst { opacity: 1; transform: none; }
     .cert-tile:hover .cert-burst, .cert-tile:focus-visible .cert-burst { filter: drop-shadow(0 0 5px rgba(240,234,214,.9)) drop-shadow(0 0 14px rgba(240,234,214,.55)); }
     @media (prefers-reduced-motion: reduce) { .cert-burst { transition: none; } }
-    /* Badge arrows: together at the bottom-right corner of the square the starburst sits in; the right arrow keeps its spot,
-       the left one appears beside it when there is a badge to go back to (a hidden arrow keeps its space so nothing shifts) */
+    /* Badge arrows: left arrow in the bottom-left corner and right arrow in the bottom-right corner of the square the starburst sits in;
+       each shows only when there is a badge in that direction */
     .cert-wrap { position: relative; width: fit-content; margin: 0 auto; }   /* hugs the badge, so % offsets below follow the badge size */
-    .cert-nav { position: absolute; z-index: 3; right: calc(-10.5% - 10.5px); bottom: calc(-10% - 10.5px); display: flex; gap: 2px; }   /* = starburst box corner */
+    .cert-nav { position: absolute; z-index: 3; left: calc(-10.5% - 10.5px); right: calc(-10.5% - 10.5px); bottom: calc(-10% - 10.5px); display: flex; justify-content: space-between; pointer-events: none; }   /* = bottom edge of the starburst box */
+    .cert-nav .cert-arrow { pointer-events: auto; }
     .cert-arrow { padding: 4px; border: 0; background: none; color: var(--gold); opacity: .75; cursor: pointer; line-height: 0; transition: opacity .25s, transform .25s var(--ease); }
     .cert-arrow svg { display: block; width: 8px; height: 14px; }
     .cert-arrow:hover, .cert-arrow:focus-visible { opacity: 1; }
