@@ -157,6 +157,11 @@
     .ts-badge:hover { transform: translateY(-4px); border-color: var(--gold); }
     .ts-badge img { width: 26px; height: 26px; display: block; }
     @media (max-width: 600px) { .tech-stack { display: grid; grid-template-columns: repeat(6, minmax(0, 46px)); gap: .5rem; } .ts-badge { width: 100%; height: auto; aspect-ratio: 1; } .ts-badge img { width: 48%; height: auto; } }
+    /* Same spacing as the About badges and the LinkedIn / email / GitHub circles: 16px on desktop, 20px on tablets and phones.
+       Phones fit as many 46px icons per row as there is room for, so the icons keep their size. */
+    .tech-stack { gap: 1rem; }
+    @media (max-width: 900px) { .tech-stack { gap: 1.25rem; } }
+    @media (max-width: 600px) { .tech-stack { grid-template-columns: repeat(auto-fill, 46px); } }
     .cases-disclaimer { padding-bottom: 0; }
     /* Minimal icon links (LinkedIn, email, resume) */
     .icon-link { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(201,168,76,.55); background: transparent; color: var(--gold); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; transition: background .25s, color .25s, transform .25s; text-decoration: none; }
@@ -260,13 +265,6 @@
     footer.site-footer .footer-left { flex: none; }
     footer.site-footer .ft-sep { margin-left: .6rem; }
     @media (max-width: 600px) { footer.site-footer { flex-direction: column; align-items: stretch; } footer.site-footer .ft-sep { display: none; } }
-    /* ── About: achievement numbers (moved from the old stat strip) ── */
-    .proof-row { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 1.6rem 0 1.2rem; padding: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .proof-row li { display: flex; flex-direction: column; gap: .2rem; padding: .9rem .9rem .9rem 0; font-size: .58rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); line-height: 1.35; }
-    .proof-row li + li { padding-left: .9rem; border-left: 1px solid var(--line); }
-    .proof-row b { font-family: var(--display); font-weight: 400; font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: .02em; color: var(--gold); line-height: 1; }
-    .proof-row em { font-family: 'EB Garamond', serif; font-size: .82rem; letter-spacing: 0; text-transform: none; color: rgba(237,233,224,.55); }
-    @media (max-width: 600px) { .proof-row { display: none; } }   /* achievements row is desktop/tablet only (was a 2x2 grid on phones) */
 
     .contact-display-heading { margin-bottom: 1.4rem; }
     .contact-icons { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
@@ -681,7 +679,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   </aside>
   </section>
 
-<!-- Old achievement strip (numbers now live in About as .proof-row); restore by removing the comment markers.
+<!-- Old achievement strip (the numbers were removed from the page on 2026-12-27); restore by removing the comment markers.
  ── STAT STRIP ─────────────────────────────────────── 
 <div class="stat-strip" role="list" aria-label="Key achievements">
   <div class="stat-strip-item" role="listitem">
@@ -720,12 +718,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
      <p class="body-xl scrub-text" id="scrub-text" data-a="up" data-delay="100" aria-live="polite">
        Leverage historical data and forward-looking projections to anticipate demand accurately, identify vulnerabilities early, and prevent disruption before it reaches your operations.
      </p>
-     <ul class="proof-row" aria-label="Key achievements" data-a="up" data-delay="150">
-       <li><b><span data-count="3" data-sfx="MM">0</span></b>Overhead reduced<em>Enterprise Performance</em></li>
-       <li><b><span data-count="60" data-sfx="%">0</span></b>Faster reporting<em>Risk Assessment</em></li>
-       <li><b><span data-count="15" data-sfx="+">0</span></b>Dashboards built<em>Analytics Assets</em></li>
-       <li><b><span data-count="90" data-sfx=" Days">0</span></b>Time-to-market<em>New Product Strategy</em></li>
-     </ul>
    </div>
  
     <!-- CORE COMPETENCIES (dropdown accordion) -->
