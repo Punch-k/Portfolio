@@ -671,7 +671,7 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 /* ─── FOOTER ──────────────────────────────────────────────── */
 .site-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; padding: 1.5rem 2rem; border-top: 1px solid var(--line); background: var(--bg); }
 .footer-left { display: flex; flex-direction: column; gap: .5rem; }
-.ft-logo { font-size: 1rem; letter-spacing: .1em; color: rgba(237,233,224,.4); text-transform: uppercase; }
+.ft-logo { font-size: 1rem; letter-spacing: .1em; color: rgba(237,233,224,.4); }   /* credentials line in normal capitalisation: "Process Engineer | MBA | PMP" */
 .footer-links { font-size: 1rem; display: flex; gap: clamp(1rem, 3vw, 2.5rem); align-items: center; flex-wrap: wrap; }
 .ft-link { color: var(--muted); text-decoration: none; font-size: .63rem; letter-spacing: .1em; transition: color .2s; }
 .ft-link:hover { color: var(--gold); }
