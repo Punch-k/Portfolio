@@ -292,6 +292,19 @@
     footer.site-footer .footer-left { flex: none; }
     footer.site-footer .ft-sep { margin-left: .6rem; }
     @media (max-width: 600px) { footer.site-footer { flex-direction: column; align-items: stretch; } footer.site-footer .ft-sep { display: none; } }
+    /* Footer at about half its old height: tighter padding and a slimmer ticker row, then a small copyright line;
+       on desktop "Supply Chain Trends ↑" sits at that line's right end, under the ticker it labels */
+    footer.site-footer { row-gap: .15rem; padding-top: .35rem; padding-bottom: .4rem; }
+    @media (min-width: 769px) { footer.site-footer { flex-wrap: wrap; } }
+    footer.site-footer #pulse-wire .pulse-wire-tag { padding-top: .15rem; padding-bottom: .15rem; }   /* the id beats the older #pulse-wire rule */
+    footer.site-footer .pulse-item { padding-top: .15rem; padding-bottom: .15rem; line-height: 1.25; }
+    footer.site-footer .ft-logo { line-height: 1.25; }
+    footer.site-footer .ft-legal { flex: 0 0 100%; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: .66rem; letter-spacing: .06em; line-height: 1.3; color: rgba(237,233,224,.34); }
+    footer.site-footer .ft-legal small { font-size: inherit; }
+    footer.site-footer .ft-trends { color: rgba(201,168,76,.65); text-transform: uppercase; letter-spacing: .16em; white-space: nowrap; }
+    /* Phones and tablets: no ticker in the footer (desktop only), so no label for it either */
+    @media (max-width: 768px) { footer.site-footer .pulse-wire, footer.site-footer .ft-trends { display: none; } footer.site-footer .ft-legal { flex: none; justify-content: center; } }
+    @media (max-width: 600px) { footer.site-footer { row-gap: .1rem; padding-top: .55rem; padding-bottom: .6rem; } footer.site-footer .ft-legal { font-size: .62rem; letter-spacing: .03em; } }
 
     .contact-display-heading { margin-bottom: 1.4rem; }
     .contact-icons { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
@@ -1548,19 +1561,20 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 
 <footer class="site-footer" role="contentinfo">
   <div class="footer-left">
-    <span class="ft-logo">Supply Chain MBA | PMP | AI Engineer <span class="ft-sep" aria-hidden="true">|</span></span>
+    <span class="ft-logo">Supply Chain MBA | PMP | Engineer <span class="ft-sep" aria-hidden="true">|</span></span>
   </div>
   <!-- Supply Trends marquee (footer, after the degree line) -->
   <div class="pulse-wire" id="pulse-wire" aria-label="Supply trends: latest supply chain headlines">
     <span class="pulse-wire-tag"><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg></span>
     <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
   </div>
+  <div class="ft-legal"><small class="ft-copy">&copy; <span id="ft-year">2026</span>. All rights reserved.</small><small class="ft-trends" aria-hidden="true">Supply Chain Trends &uarr;</small></div>
 </footer>
 
 <!-- ── SCRIPTS ────────────────────────────────────────── -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="assets/js/script.js?v=3"></script>
+<script src="assets/js/script.js?v=4"></script>
 <script>
 /* Supply Chain Pulse: renders data/pulse.json (refreshed every 6h by a GitHub Action). Hides itself if the data is missing. */
 (function () {
@@ -2116,5 +2130,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   var t = setInterval(function () { if (last.classList.contains('show')) { clearInterval(t); setTimeout(free, 1800); } }, 200);   /* fallback, e.g. reduced motion */
 })();
 </script>
+<script>/* footer copyright year stays current */ (function () { var y = document.getElementById('ft-year'); if (y) y.textContent = new Date().getFullYear(); })();</script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 /* Supply Trends footer marquee for the case pages: fills #pulse-track from data/pulse.json (refreshed every 6h
    by the GitHub Action) and lines the footer text up with the Let's Connect block above it. Hides itself if the data fails. */
 (function () {
+  var yr = document.getElementById('ft-year'); if (yr) yr.textContent = new Date().getFullYear();   /* copyright year stays current */
   var wire = document.getElementById('pulse-wire'), track = document.getElementById('pulse-track');
   var ft = document.querySelector('footer.site-footer'), ref = document.querySelector('#section-get-in-touch .ct-content');
   if (!wire || !track) return;
