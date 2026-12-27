@@ -170,6 +170,7 @@
     .icon-link-lg { width: 58px; height: 58px; }
     .icon-link-lg svg { width: 24px; height: 24px; }
     .hero-actions .icon-link { margin-left: -.5rem; }
+    .hero-actions .icon-link { border-color: transparent; }   /* LinkedIn / email / GitHub: no gold ring (same size, so the spacing stays) */
     /* "Scroll to Explore" now sits in the hero block, right under the View My Work row (was pinned to the bottom edge) */
     .hero-actions { padding-top: 1.4rem; } /* buttons sit lower, right on top of the scroll line (padding: a margin would collapse into .hero-sub's) */
     .hero-content .scroll-hint { position: static; display: flex; margin-top: .5rem; opacity: 0; animation: hintIn .7s 1.4s var(--ease) forwards; }
@@ -425,12 +426,14 @@
     .edu-tip strong { display: block; font-size: .8rem; font-weight: 600; color: var(--gold); }
     .edu-tip em { display: block; font-style: normal; font-size: .72rem; color: rgba(237,233,224,.75); margin-top: .15rem; }
     .edu-tip .edu-date { display: block; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(237,233,224,.55); margin-top: .35rem; }
+    .edu-tip strong, .edu-tip em, .edu-tip .edu-date { white-space: nowrap; }   /* every tooltip is exactly three lines: title, school, date */
+    .edu-tip { max-width: none; }
     .edu-badge:hover .edu-tip, .edu-badge:focus-visible .edu-tip, .edu-badge.tip-open .edu-tip { opacity: 1; transform: translate(-50%, 0); }
     .edu-badges li:first-child .edu-tip { left: 0; transform: translate(0, -4px); }
     .edu-badges li:first-child .edu-badge:hover .edu-tip, .edu-badges li:first-child .edu-badge:focus-visible .edu-tip, .edu-badges li:first-child .edu-badge.tip-open .edu-tip { transform: translate(0, 0); }
     .edu-badges li:last-child .edu-tip { left: auto; right: 0; transform: translate(0, -4px); }
     .edu-badges li:last-child .edu-badge:hover .edu-tip, .edu-badges li:last-child .edu-badge:focus-visible .edu-tip, .edu-badges li:last-child .edu-badge.tip-open .edu-tip { transform: translate(0, 0); }
-    @media (max-width: 600px) { .edu-badge { width: 38px; height: 38px; } .edu-tip { max-width: 200px; } }
+    @media (max-width: 600px) { .edu-badge { width: 38px; height: 38px; } }
     /* Badges behave like the hero's project logos (SCOPSim, FinSTR): a dark black-and-white version until hovered or tapped,
        then full colour with the same gold ring + glow. The filter sits on the image only, so the tooltip keeps its colours. */
     .edu-badge { background: #1a1a1c; border-color: transparent; box-shadow: 0 0 0 1px rgba(201,168,76,.35), 0 10px 24px rgba(0,0,0,.5); transition: transform .45s var(--ease), box-shadow .45s, background .35s, border-color .35s; }
@@ -748,9 +751,9 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       <!-- Education and certification badges. Edit the title, school and date in each .edu-tip. To link a badge, add href="https://..." target="_blank" rel="noopener noreferrer" to its <a>. Images live in assets/img/logos/ (128px squares). -->
       <ul class="edu-badges" aria-label="Education and certifications" data-a="up">
         <li><a class="edu-badge" tabindex="0" aria-label="MBA, Supply Chain Management, Michigan State University Broad College of Business, May 2026"><img src="assets/img/logos/msu-broad.png?v=2" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>MBA, Supply Chain Management</strong><em>MSU Broad College of Business</em><span class="edu-date">May 2026</span></span></a></li>
-        <li><a class="edu-badge" tabindex="0" aria-label="MicroMasters in Supply Chain Management, MITx, MIT Center for Transportation and Logistics, November 2024"><img src="assets/img/logos/mitx.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>MicroMasters, Supply Chain Management</strong><em>MITx · MIT CTL</em><span class="edu-date">Nov 2024</span></span></a></li>
-        <li><a class="edu-badge" tabindex="0" aria-label="B.Eng. Civil Engineering, The National Institute of Engineering, May 2020"><img src="assets/img/logos/nie.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>B.Eng., Civil Engineering</strong><em>The National Institute of Engineering (NIE)</em><span class="edu-date">May 2020</span></span></a></li>
-        <li><a class="edu-badge" tabindex="0" aria-label="Sales and Distribution Management, Symbiosis Centre for Distance Learning, January 2021"><img src="assets/img/logos/scdl.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Sales &amp; Distribution Management</strong><em>Symbiosis Centre for Distance Learning (SCDL)</em><span class="edu-date">Jan 2021</span></span></a></li>
+        <li><a class="edu-badge" tabindex="0" aria-label="MicroMasters, Supply Dynamics, MITx, MIT Center for Transportation and Logistics, November 2024"><img src="assets/img/logos/mitx.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>MicroMasters, Supply Dynamics</strong><em>MITx · MIT CTL</em><span class="edu-date">Nov 2024</span></span></a></li>
+        <li><a class="edu-badge" tabindex="0" aria-label="B.Eng. Civil Engineering, The National Institute of Engineering, May 2020"><img src="assets/img/logos/nie.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>B.Eng., Civil Engineering</strong><em>National Institute</em><span class="edu-date">May 2020</span></span></a></li>
+        <li><a class="edu-badge" tabindex="0" aria-label="Sales and Distribution Management, Symbiosis Centre for Distance Learning, remote, January 2021"><img src="assets/img/logos/scdl.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Sales &amp; Distribution Management</strong><em>Symbiosis (SCDL - Remote)</em><span class="edu-date">Jan 2021</span></span></a></li>
       </ul>
       </div>
      <p class="body-xl scrub-text" id="scrub-text" data-a="up" data-delay="100" aria-live="polite">
