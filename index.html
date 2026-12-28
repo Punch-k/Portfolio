@@ -145,7 +145,7 @@
     .hero-hl { font-size: clamp(2.6rem, 7.2vw, 6.6rem); margin-bottom: 1.8rem; }
     #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
-    /* Skills staircase: five rows slide left to right with scroll and settle as a staircase */
+    /* Skills staircase: five rows slide left to right with scroll and settle as a staircase by mid-screen */
     .skills-stair { display: flex; flex-direction: column; gap: clamp(.4rem, 1vw, .9rem); margin-top: clamp(1.5rem, 4vw, 3rem); }
     .ss-row { overflow: hidden; }
     .ss-track { display: flex; align-items: baseline; gap: clamp(1rem, 2.2vw, 2.2rem); white-space: nowrap; width: max-content; will-change: transform; }
@@ -161,7 +161,9 @@
        Phones fit as many 46px icons per row as there is room for, so the icons keep their size. */
     .tech-stack { gap: 1rem; }
     @media (max-width: 900px) { .tech-stack { gap: 1.25rem; } }
-    @media (max-width: 600px) { .tech-stack { grid-template-columns: repeat(auto-fill, 46px); } }
+    /* Phones: 10 icons in two rows of 5 (Word and Google Sheets show on tablets and desktop only); icons shrink a little only where 5 x 46px will not fit */
+    @media (max-width: 600px) { .tech-stack { grid-template-columns: repeat(5, minmax(0, 46px)); } .tech-stack .ts-desk { display: none; } }
+    @media (max-width: 380px) { .tech-stack { column-gap: .75rem; } }
     .cases-disclaimer { padding-bottom: 0; }
     /* Minimal icon links (LinkedIn, email, resume) */
     .icon-link { width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(201,168,76,.55); background: transparent; color: var(--gold); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; transition: background .25s, color .25s, transform .25s; text-decoration: none; }
@@ -348,7 +350,7 @@
     .cc-tab::after { content: ""; position: absolute; right: 1.1rem; top: 50%; width: 8px; height: 8px; border-right: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: translateY(-70%) rotate(45deg); transition: transform .25s; }
     .cc-tab.is-active::after { transform: translateY(-30%) rotate(-135deg); border-color: var(--bg); }
     .cc-tab:hover { color: var(--fg); }
-    .cc-tab.is-active { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+    .cc-tab.is-active { background: #86847F; color: var(--bg); border-color: #86847F; }
     .cc-panel { list-style: disc; margin: 0; padding: .6rem 0 .8rem 2.2rem; color: rgba(237,233,224,.8); font-size: .95rem; line-height: 1.9; }
     .cc-panel li::marker { color: var(--gold); }
     @media (max-width: 600px) { .cc-tab { font-size: .9rem; } .cc-panel { font-size: .9rem; } }
@@ -356,8 +358,8 @@
     .cc-quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; width: 100%; margin: 0; }
     /* Focus cards act as tabs: the selected one is gold and lifted */
     .cc-q { opacity: .8; }
-    .cc-q.is-on { opacity: 1; transform: translateY(-4px); background: linear-gradient(160deg, #E4C873 0%, #C9A84C 100%); border-color: var(--gold); box-shadow: 0 10px 26px rgba(201,168,76,.38), 0 0 0 1px rgba(201,168,76,.7); color: #14130F; }
-    .cc-q.is-on .cc-q-num, .cc-q.is-on .cc-q-ico { color: #3A2D0C; }
+    .cc-q.is-on { opacity: 1; transform: translateY(-4px); background: #86847F; border-color: #86847F; box-shadow: 0 10px 26px rgba(0,0,0,.35), 0 0 0 1px rgba(237,233,224,.28); color: #14130F; }
+    .cc-q.is-on .cc-q-num, .cc-q.is-on .cc-q-ico, .cc-q.is-on:hover .cc-q-ico, .cc-q.is-on:focus-visible .cc-q-ico { color: #2B2A27; }
     .cc-q:hover { opacity: 1; }
     .cc-acc { animation: ccIn .35s ease; }
     @keyframes ccIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -407,8 +409,9 @@
     @media (prefers-reduced-motion: reduce) { .tw-swipe-arrow { animation: none; } }
     @media (max-width: 420px) { .cc-q { font-size: .72rem; letter-spacing: 0; padding-left: .5rem; padding-right: .5rem; } .cc-q-label { hyphens: auto; overflow-wrap: break-word; } }
     @media (prefers-reduced-motion: reduce) { .cc-q, .cc-q:hover, .cc-q:focus-visible { transition: none; transform: none; } }
-    .cc-q.is-on { background: linear-gradient(160deg, #E4C873 0%, #C9A84C 100%); border-color: var(--gold); color: #14130F; transform: translateY(-4px); box-shadow: 0 10px 26px rgba(201,168,76,.38), 0 0 0 1px rgba(201,168,76,.7); opacity: 1; }
-    /* Focus cards look like the hero's project boxes (SCOPSim, FinSTR render as rgb(21,21,21) over the photo); the selected card still turns gold and glows */
+    /* Selected focus card and open dropdown row: the grey of "Value Creation" in the hero (was gold) */
+    .cc-q.is-on { background: #86847F; border-color: #86847F; color: #14130F; transform: translateY(-4px); box-shadow: 0 10px 26px rgba(0,0,0,.35), 0 0 0 1px rgba(237,233,224,.28); opacity: 1; }
+    /* Focus cards look like the hero's project boxes (SCOPSim, FinSTR render as rgb(21,21,21) over the photo); the selected card turns grey and lifts */
     .cc-q { opacity: 1; background: rgba(21,21,22,.92); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); border: 0; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.25); color: var(--fg, #EDE9E0); transition: transform .28s ease, box-shadow .28s ease, background .3s; }
     .cc-q-num, .cc-q-ico { color: var(--gold); }
     .cc-q:not(.is-on):hover, .cc-q:not(.is-on):focus-visible { background: rgba(14,14,15,.96); }
@@ -1393,8 +1396,8 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         <ul class="tech-stack" aria-label="Tech stack: Excel, PowerPoint, Word, Google Sheets, Python, pandas, Jupyter, MySQL, Tableau, Power BI, HubSpot, GitHub">
           <li class="ts-badge" title="Excel"><img src="assets/icons/skills/excel.svg" alt="" width="26" height="26" loading="lazy"></li>
           <li class="ts-badge" title="PowerPoint"><img src="assets/icons/skills/powerpoint.svg" alt="" width="26" height="26" loading="lazy"></li>
-          <li class="ts-badge" title="Word"><img src="assets/icons/skills/word.svg" alt="" width="26" height="26" loading="lazy"></li>
-          <li class="ts-badge" title="Google Sheets"><img src="assets/icons/skills/googlesheets.svg" alt="" width="26" height="26" loading="lazy"></li>
+          <li class="ts-badge ts-desk" title="Word"><img src="assets/icons/skills/word.svg" alt="" width="26" height="26" loading="lazy"></li>
+          <li class="ts-badge ts-desk" title="Google Sheets"><img src="assets/icons/skills/googlesheets.svg" alt="" width="26" height="26" loading="lazy"></li>
           <li class="ts-badge" title="Python"><img src="assets/icons/skills/python.svg" alt="" width="26" height="26" loading="lazy"></li>
           <li class="ts-badge" title="pandas"><img src="assets/icons/skills/pandas.svg" alt="" width="26" height="26" loading="lazy"></li>
           <li class="ts-badge" title="Jupyter"><img src="assets/icons/skills/jupyter.svg" alt="" width="26" height="26" loading="lazy"></li>
@@ -1748,25 +1751,27 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 })();
 </script>
 <script>
-/* Skills staircase: each row starts showing its last skills, travels left to right while the
-   section scrolls in so every skill passes through view, then rests one step left of the row above (top right to bottom left). */
+/* Skills staircase: while the section scrolls up into view, each row slides left to right at about a third of its old speed (0.36-0.53 px per px scrolled)
+   (it used to run 1.2-1.6x the scroll speed) and comes to rest as a staircase, one step left of the row above, once the
+   section reaches the middle of the screen, so the resting staircase is actually seen. */
 (function () {
-  var rows = document.querySelectorAll('.skills-stair .ss-track');
-  if (!rows.length) return;
+  var rows = document.querySelectorAll('.skills-stair .ss-track'), stair = document.querySelector('.skills-stair');
+  if (!rows.length || !stair) return;
   function step() { return Math.min(Math.max(window.innerWidth * 0.06, 28), 110); }
-  function travel() { return window.innerWidth * 0.55; }
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined' || reduce) {
     rows.forEach(function (r, i) { r.style.transform = 'translateX(' + ((rows.length - 1 - i) * step()) + 'px)'; });
     return;
   }
   gsap.registerPlugin(ScrollTrigger);
-  var SPEED = 0.6; /* share of the original slide distance; lower = slower rows per scroll */
+  var PX = 0.36;   /* sideways px per px scrolled for the top row (0.36-0.53 down the rows); lower = slower */
+  function span() { return (window.innerHeight + stair.offsetHeight) / 2; }   /* scroll distance from 'top bottom' to 'center center' */
   rows.forEach(function (r, i) {
+    var rest = function () { return (rows.length - 1 - i) * step(); };
     gsap.fromTo(r,
-      { x: function () { return (rows.length - 1 - i) * step() - SPEED * (Math.max(r.scrollWidth - r.parentElement.clientWidth * 0.6, travel()) + i * travel() * 0.15); } },
-      { x: function () { return (rows.length - 1 - i) * step(); }, ease: 'none',
-        scrollTrigger: { trigger: '.skills-stair', start: 'top bottom', end: 'bottom top', scrub: 0.8, invalidateOnRefresh: true } });
+      { x: function () { return rest() - PX * span() * (1 + i * 0.12); } },   /* lower rows travel a little further, so the rows drift apart into the steps */
+      { x: rest, ease: 'none',
+        scrollTrigger: { trigger: stair, start: 'top bottom', end: 'center center', scrub: 0.8, invalidateOnRefresh: true } });
   });
   window.addEventListener('load', function () { ScrollTrigger.refresh(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { ScrollTrigger.refresh(); });
