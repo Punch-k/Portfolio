@@ -78,7 +78,7 @@ window.addEventListener('scroll', () => {
 
 // 4. PARALLAX HERO BG
 const heroBg = document.getElementById('hero-bg');
-window.addEventListener('scroll', () => {
+if (heroBg) window.addEventListener('scroll', () => {   // pages without a hero photo (Simulators) skip this
     if (window.scrollY < window.innerHeight * 1.4)
         heroBg.style.transform = `scale(1.1) translateY(${window.scrollY * .22}px)`;
 }, { passive: true });
@@ -150,15 +150,21 @@ document.querySelectorAll('[data-count]').forEach(el => cntObs.observe(el));
 // 8. NAV STICKY & ACTIVE
 const mainnav = document.getElementById('mainnav');
 const navAs = document.querySelectorAll('.nav-links a[href^="#"]'); // in-page links only, so a page's own active link (e.g. Simulators) keeps its highlight
-const secs = document.querySelectorAll('section[id],div[id="scrub-section"]');
+// Sections are measured by their place on the page (offsetTop counted from #scrub-section for the sections nested in it, so Case Studies lit up just past the hero).
+// The About block (#scrub-section) keeps About lit until Case Studies reaches the header; overlay panes are ignored.
+const secs = [...document.querySelectorAll('section[id],div[id="scrub-section"]')].filter(s => !s.closest('.wk-pane'));
 const dots = document.querySelectorAll('.sdot');
-window.addEventListener('scroll', () => {
+const navAlias = { 'scrub-section': 'section-intro' };
+function navSpy() {
     mainnav.classList.toggle('stk', window.scrollY > 55);
     let cur = '';
-    secs.forEach(s => { if (window.scrollY >= s.offsetTop - 240) cur = s.id; });
-    navAs.forEach(a => a.classList.toggle('act', a.getAttribute('href') === '#' + cur));
+    secs.forEach(s => { if (s.getClientRects().length && s.getBoundingClientRect().top <= 240) cur = s.id; });
+    const navCur = navAlias[cur] || cur;
+    navAs.forEach(a => a.classList.toggle('act', a.getAttribute('href') === '#' + navCur));
     dots.forEach(d => d.classList.toggle('act', d.dataset.target === cur));
-}, { passive: true });
+}
+window.addEventListener('scroll', navSpy, { passive: true });
+navSpy();
 dots.forEach(d => d.addEventListener('click', () => {
     const t = document.getElementById(d.dataset.target);
     if (t) t.scrollIntoView({ behavior: 'smooth' });
