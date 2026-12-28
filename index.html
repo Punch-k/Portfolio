@@ -119,9 +119,11 @@
    <!-- ── Stylesheet ────────────────────────────────────── -->
   <link rel="stylesheet" href="assets/css/style.css?v=20">
   <style>
-    /* Homepage gold matches the logo (#d3982a); hover uses the logo's lighter highlight. The header and phone menu keep the original gold. */
+    /* Homepage gold matches the logo (#d3982a); hover uses the logo's lighter highlight. */
     :root { --gold: #d3982a; --gold-hover: #e3a42d; }
-    #mainnav, #mobile-menu { --gold: #c9a84c; --gold-hover: #e0bb5a; }
+    /* header: name, section line and Let's Connect follow the logo amber via --gold; phone-menu lines and button border re-coloured here from style.css */
+    #mobile-menu a:not(.mob-cta)::after { background: linear-gradient(90deg, rgba(211,152,42,.45), rgba(211,152,42,0)); }
+    #mobile-menu .mob-cta { border-color: rgba(211,152,42,.5); }
     /* shared style.css rules that hard-code the old gold, re-coloured for the homepage only */
     #aura { background: radial-gradient(circle, rgba(211,152,42,.06) 0%, transparent 60%); }
     #sprog { box-shadow: 0 0 10px rgba(211,152,42,.7); }
