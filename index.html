@@ -26,14 +26,10 @@
       "alternateName": ["Punch Kokkalemada", "Punch K"],
       "givenName": "Prapanch",
       "familyName": "Kokkalemada",
-      "jobTitle": "Supply Chain, Procurement & S&OP Program Manager",
-      "description": "Engineer and Michigan State University Broad College of Business supply chain MBA, PMP, based in Atlanta, GA. S&OP and demand planning, strategic sourcing and procurement, and program management: case studies, dashboards and operations simulators.",
+      "jobTitle": "Supply Chain Program Manager",
+      "description": "Engineer and Michigan State University Broad College of Business supply chain MBA and PMP, open to relocation. S&OP and demand planning, strategic sourcing and procurement, and program management: case studies, dashboards and operations simulators.",
       "url": "https://punch-k.github.io/Portfolio/",
       "image": "https://punch-k.github.io/Portfolio/assets/img/site/professional.jpg",
-      "homeLocation": {
-        "@type": "Place",
-        "address": { "@type": "PostalAddress", "addressLocality": "Atlanta", "addressRegion": "GA", "addressCountry": "US" }
-      },
       "sameAs": [
         "https://www.linkedin.com/in/prapanchkokkalemada/",
         "https://github.com/Punch-k"
@@ -96,24 +92,24 @@
 <title>Prapanch Kokkalemada | Supply Chain &amp; Procurement Portfolio</title>
 
    <!-- ── SEO Meta ───────────────────────────────────────── -->
-  <meta name="description" content="Michigan State supply chain MBA and PMP in Atlanta, GA. Case studies in S&amp;OP, strategic sourcing, inventory and program management, with quantified results.">
+  <meta name="description" content="Michigan State supply chain MBA and PMP, open to relocation. Case studies in S&amp;OP, strategic sourcing, inventory and program management, with quantified results.">
   <link rel="canonical" href="https://punch-k.github.io/Portfolio/">
 
    <!-- ── Open Graph / LinkedIn / Twitter ───────────────── -->
   <meta property="og:title" content="Prapanch Kokkalemada | Supply Chain &amp; Procurement Portfolio">
-  <meta property="og:description" content="Michigan State supply chain MBA and PMP in Atlanta, GA. Case studies in S&amp;OP, strategic sourcing, inventory and program management, with quantified results.">
+  <meta property="og:description" content="Michigan State supply chain MBA and PMP, open to relocation. Case studies in S&amp;OP, strategic sourcing, inventory and program management, with quantified results.">
   <meta property="og:image" content="https://punch-k.github.io/Portfolio/assets/img/site/share-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Headshot beside the line Supply Chain, Procurement and S&amp;OP Program Manager; MBA, Michigan State; PMP; Lean Six Sigma; Atlanta, GA">
+  <meta property="og:image:alt" content="Headshot beside the line Supply Chain Program Manager, Procurement, S&amp;OP; MBA, Michigan State; PMP; Lean Six Sigma; open to relocation">
   <meta property="og:url" content="https://punch-k.github.io/Portfolio/">
   <meta property="og:type" content="website">
   
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Prapanch Kokkalemada | Supply Chain &amp; Procurement Portfolio">
-  <meta name="twitter:description" content="Michigan State supply chain MBA and PMP in Atlanta, GA. Case studies in S&amp;OP, strategic sourcing, inventory and program management, with quantified results.">
+  <meta name="twitter:description" content="Michigan State supply chain MBA and PMP, open to relocation. Case studies in S&amp;OP, strategic sourcing, inventory and program management, with quantified results.">
   <meta name="twitter:image" content="https://punch-k.github.io/Portfolio/assets/img/site/share-card.jpg">
-  <meta name="twitter:image:alt" content="Headshot beside the line Supply Chain, Procurement and S&amp;OP Program Manager; MBA, Michigan State; PMP; Lean Six Sigma; Atlanta, GA">
+  <meta name="twitter:image:alt" content="Headshot beside the line Supply Chain Program Manager, Procurement, S&amp;OP; MBA, Michigan State; PMP; Lean Six Sigma; open to relocation">
 
  
   <!-- ── Fonts: preconnect first, then stylesheet ───────── -->
@@ -139,14 +135,15 @@
     @media (max-width: 900px) { #h-sub { margin-bottom: .6rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
     .hero-hl { font-size: calc(3.543 * clamp(.8rem, 1.05vw, .98rem)); margin-bottom: 1.3rem; font-family: var(--display); }   /* PRODUCT x PROJECT is as long as the role line above it (3.543 x the role text size) */
-    .hero-role { font-family: var(--sans); font-size: clamp(.8rem, 1.05vw, .98rem); font-weight: 500; letter-spacing: .16em; text-transform: uppercase; line-height: 1.5; color: var(--gold); margin: 0 0 1rem; max-width: 36em; }   /* the h1: the role recruiters search for */
+    @media (min-width: 901px) { .hero-hl { font-size: calc(3.897 * clamp(.8rem, 1.05vw, .98rem)); } }   /* desktop: 10% bigger, so it runs 10% past the role line */
+    .hero-role { font-family: var(--sans); font-size: calc(1.0297 * clamp(.8rem, 1.05vw, .98rem)); font-weight: 500; letter-spacing: .16em; text-transform: uppercase; line-height: 1.5; color: var(--gold); margin: 0 0 1rem; max-width: 36em; }   /* the h1: the role recruiters search for */
     .hero-creds { font-family: var(--sans); font-size: .74rem; letter-spacing: .05em; line-height: 1.7; color: rgba(237,233,224,.62); max-width: 700px; margin: 0; opacity: 0; transform: translateY(14px); transition: opacity .7s .95s, transform .7s .95s var(--ease); }
     .hero-creds.show { opacity: 1; transform: none; }
     .hero-creds i { font-style: normal; color: rgba(201,168,76,.75); margin: 0 .1rem 0 .45rem; }
     @media (min-width: 901px) { .hero-role { max-width: none; } }
     .hero-creds > span { white-space: nowrap; }
     .role-br { display: none; }
-    @media (max-width: 600px) { .role-br { display: inline; } .hero-role { font-size: min(.72rem, calc((100vw - 72px) / 22.4)); letter-spacing: .12em; margin-bottom: .75rem; } .hero-creds { font-size: .68rem; } }
+    @media (max-width: 600px) { .role-br { display: inline; } .hero-role { font-size: calc(1.078 * min(.72rem, calc((100vw - 72px) / 22.4))); letter-spacing: .12em; margin-bottom: .75rem; } .hero-creds { font-size: .68rem; } }
     @media (prefers-reduced-motion: reduce) { .hero-hl .word, .hero-sub, .hero-creds, .hero-actions { transform: none; opacity: 1; transition: none; } }   /* EB Garamond, like the section headings */
     .hero-hl > .line-mask { text-transform: uppercase; }   /* PRODUCT x PROJECT in capitals; the gold x keeps text-transform: none (.hl-x) */
     .hero-hl em { font-size: clamp(2.6rem, 7.2vw, 6.6rem); }   /* Value Creation keeps the old headline size; only PRODUCT x PROJECT is halved */
@@ -746,7 +743,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <section id="section-intro" aria-label="Hero">
   <div id="hero-bg" role="img" aria-label="MSU Spartan Stadium"></div>
   <div class="hero-content">
-    <h1 class="hero-role" id="h-role">Supply Chain, Procurement &amp; S&amp;OP <br class="role-br">Program Manager</h1>
+    <h1 class="hero-role" id="h-role">Supply Chain Program Manager, <br class="role-br">Procurement, S&amp;OP</h1>
     <p class="hero-hl" id="h-hl">
       <span class="line-mask">
         <span class="word" style="transition-delay:.2s">Product</span>&nbsp;<span class="word hl-x" style="transition-delay:.3s">x</span>&nbsp;<span class="word" style="transition-delay:.4s">Project</span>
@@ -756,7 +753,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       </span></em>
     </p>
     <p class="hero-sub" id="h-sub">
-      I'm an engineer and Michigan State supply chain MBA, PMP-certified and based in Atlanta, GA. I drive cost reduction and steadier supply through S&amp;OP and demand planning, strategic sourcing and procurement, and cross-functional program management, built on automotive supplier relations and account management.
+      I'm an engineer and Michigan State supply chain MBA, PMP-certified and open to relocation. I drive cost reduction and steadier supply through S&amp;OP and demand planning, strategic sourcing and procurement, and cross-functional program management, built on automotive supplier relations and account management.
     </p>
     <p class="hero-creds" id="h-creds"><span>MBA, Michigan State (May 2026)</span><i aria-hidden="true">·</i> <span>PMP</span><i aria-hidden="true">·</i> <span>Lean Six Sigma</span></p>
     <div class="hero-actions" id="h-act">
