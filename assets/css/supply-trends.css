@@ -17,13 +17,13 @@ footer.site-footer.has-trends .ft-sep { margin-left: .6rem; }
 @media (prefers-reduced-motion: reduce) { .pulse-track { animation: none; } .pulse-wire-view { overflow-x: auto; } }
 @media (max-width: 900px) { .pulse-item { font-size: .78rem; padding: .75rem 1.1rem; } }
 @media (max-width: 600px) { footer.site-footer.has-trends { flex-direction: column; align-items: stretch; } footer.site-footer.has-trends .ft-sep { display: none; } }
-/* Footer at about half its old height, then a small copyright line; on desktop the "Supply Chain Trends" glass tag sits on the ticker's right end. Phones and tablets: no ticker. */
+/* Footer at about half its old height, then a small copyright line; on desktop "Supply Chain Trends" starts the ticker. Phones and tablets: no ticker. */
 footer.site-footer.has-trends { row-gap: .15rem; padding-top: .35rem; padding-bottom: .4rem; }
 @media (min-width: 769px) { footer.site-footer.has-trends { flex-wrap: wrap; } }
 footer.site-footer.has-trends .pulse-wire-tag, footer.site-footer.has-trends .pulse-item { padding-top: .15rem; padding-bottom: .15rem; line-height: 1.25; }
 footer.site-footer.has-trends .ft-logo { line-height: 1.25; }
 footer.site-footer.has-trends .ft-legal { flex: 0 0 100%; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: .66rem; letter-spacing: .06em; line-height: 1.3; color: rgba(237,233,224,.34); }
 footer.site-footer.has-trends .ft-legal small { font-size: inherit; }
-.pulse-wire-label { position: absolute; right: 0; top: 50%; transform: translateY(-50%); z-index: 1; padding: .22rem .75rem; border-radius: 999px; font-size: .62rem; letter-spacing: .08em; line-height: 1.3; white-space: nowrap; color: rgba(201,168,76,.85); background: rgba(10,11,13,.55); border: 1px solid rgba(237,233,224,.12); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); pointer-events: none; }   /* glass tag over the ticker's right end */
+.pulse-wire-name { font-size: .82rem; font-weight: 400; letter-spacing: .1em; color: rgba(201,168,76,.85); }   /* "Supply Chain Trends" starts the ticker, after the credentials divider */
 @media (max-width: 768px) { footer.site-footer.has-trends .pulse-wire { display: none; } footer.site-footer.has-trends .ft-legal { flex: none; justify-content: center; } }
 @media (max-width: 600px) { footer.site-footer.has-trends { row-gap: .1rem; padding-top: .55rem; padding-bottom: .6rem; } footer.site-footer.has-trends .ft-legal { font-size: .62rem; letter-spacing: .03em; } }

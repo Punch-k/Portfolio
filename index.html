@@ -138,23 +138,22 @@
     #scrub-text { font-size: clamp(1.1rem, 2.75vw, 2.125rem); text-wrap: pretty; }
     @media (max-width: 900px) { #h-sub { margin-bottom: .6rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
-    .hero-hl { font-size: clamp(1.4rem, 3.6vw, 3.3rem); margin-bottom: 1.3rem; font-family: var(--display); }   /* tagline: half the old headline size */
+    .hero-hl { font-size: calc(3.543 * clamp(.8rem, 1.05vw, .98rem)); margin-bottom: 1.3rem; font-family: var(--display); }   /* PRODUCT x PROJECT is as long as the role line above it (3.543 x the role text size) */
     .hero-role { font-family: var(--sans); font-size: clamp(.8rem, 1.05vw, .98rem); font-weight: 500; letter-spacing: .16em; text-transform: uppercase; line-height: 1.5; color: var(--gold); margin: 0 0 1rem; max-width: 36em; }   /* the h1: the role recruiters search for */
     .hero-creds { font-family: var(--sans); font-size: .74rem; letter-spacing: .05em; line-height: 1.7; color: rgba(237,233,224,.62); max-width: 700px; margin: 0; opacity: 0; transform: translateY(14px); transition: opacity .7s .95s, transform .7s .95s var(--ease); }
     .hero-creds.show { opacity: 1; transform: none; }
     .hero-creds i { font-style: normal; color: rgba(201,168,76,.75); margin: 0 .1rem 0 .45rem; }
     @media (min-width: 901px) { .hero-role { max-width: none; } }
     .hero-creds > span { white-space: nowrap; }
-    @media (max-width: 600px) { .hero-role { font-size: .72rem; letter-spacing: .12em; margin-bottom: .75rem; } .hero-creds { font-size: .68rem; } }
+    .role-br { display: none; }
+    @media (max-width: 600px) { .role-br { display: inline; } .hero-role { font-size: min(.72rem, calc((100vw - 72px) / 22.4)); letter-spacing: .12em; margin-bottom: .75rem; } .hero-creds { font-size: .68rem; } }
     @media (prefers-reduced-motion: reduce) { .hero-hl .word, .hero-sub, .hero-creds, .hero-actions { transform: none; opacity: 1; transition: none; } }   /* EB Garamond, like the section headings */
     .hero-hl > .line-mask { text-transform: uppercase; }   /* PRODUCT x PROJECT in capitals; the gold x keeps text-transform: none (.hl-x) */
     .hero-hl em { font-size: clamp(2.6rem, 7.2vw, 6.6rem); }   /* Value Creation keeps the old headline size; only PRODUCT x PROJECT is halved */
     @media (min-width: 901px) { .hero-hl em { font-size: clamp(2.6rem, 5.6vw, 6.6rem); } }
     @media (min-width: 1200px) { .hero-hl em { font-size: clamp(2.6rem, 6.1vw, 5.6rem); } }
     @media (max-width: 600px) { .hero-hl em { font-size: min(2.6rem, calc((100vw - 84px) / 10.7)); } }
-    @media (min-width: 901px) { .hero-hl { font-size: clamp(1.4rem, 2.8vw, 3.3rem); } }   /* capitals are wider: keep the line clear of the certification badge */
-    @media (min-width: 1200px) { .hero-hl { font-size: clamp(1.4rem, 3.05vw, 2.8rem); } }   /* 5.6rem cap: the text column stops at 980px */
-    @media (max-width: 600px) { .hero-hl { font-size: min(1.4rem, calc((100vw - 84px) / 10.7)); } }   /* the capitals line is 10.6em wide: shrink just enough to keep "PRODUCT x PROJECT" on one line on phones */
+    @media (max-width: 600px) { .hero-hl { font-size: calc(2.147 * min(.72rem, calc((100vw - 72px) / 22.4))); } }   /* phones: as long as the role's first line */   /* the capitals line is 10.6em wide: shrink just enough to keep "PRODUCT x PROJECT" on one line on phones */
     #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
     /* Skills rows: base sizes are the close-up; the pulled-back view scales the whole stack down, so type stays crisp */
@@ -312,7 +311,7 @@
     footer.site-footer .ft-sep { margin-left: .6rem; }
     @media (max-width: 600px) { footer.site-footer { flex-direction: column; align-items: stretch; } footer.site-footer .ft-sep { display: none; } }
     /* Footer at about half its old height: tighter padding and a slimmer ticker row, then a small copyright line;
-       on desktop the "Supply Chain Trends" glass tag sits on the ticker's right end */
+       on desktop "Supply Chain Trends" starts the ticker */
     footer.site-footer { row-gap: .15rem; padding-top: .35rem; padding-bottom: .4rem; }
     @media (min-width: 769px) { footer.site-footer { flex-wrap: wrap; } }
     footer.site-footer #pulse-wire .pulse-wire-tag { padding-top: .15rem; padding-bottom: .15rem; }   /* the id beats the older #pulse-wire rule */
@@ -320,8 +319,7 @@
     footer.site-footer .ft-logo { line-height: 1.25; }
     footer.site-footer .ft-legal { flex: 0 0 100%; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: .66rem; letter-spacing: .06em; line-height: 1.3; color: rgba(237,233,224,.34); }
     footer.site-footer .ft-legal small { font-size: inherit; }
-    .pulse-wire-label { position: absolute; right: 0; top: 50%; transform: translateY(-50%); z-index: 1; padding: .22rem .75rem; border-radius: 999px; font-size: .62rem; letter-spacing: .08em; line-height: 1.3; white-space: nowrap; color: rgba(201,168,76,.85);
-      background: rgba(10,11,13,.55); border: 1px solid rgba(237,233,224,.12); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); pointer-events: none; }   /* glass tag over the marquee's right end */
+    .pulse-wire-name { font-size: .82rem; font-weight: 400; letter-spacing: .1em; color: rgba(201,168,76,.85); }   /* "Supply Chain Trends" starts the ticker, after the credentials divider */
     /* Phones and tablets: no ticker in the footer (desktop only), so no label for it either */
     @media (max-width: 768px) { footer.site-footer .pulse-wire { display: none; } footer.site-footer .ft-legal { flex: none; justify-content: center; } }
     @media (max-width: 600px) { footer.site-footer { row-gap: .1rem; padding-top: .55rem; padding-bottom: .6rem; } footer.site-footer .ft-legal { font-size: .62rem; letter-spacing: .03em; } }
@@ -748,7 +746,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <section id="section-intro" aria-label="Hero">
   <div id="hero-bg" role="img" aria-label="MSU Spartan Stadium"></div>
   <div class="hero-content">
-    <h1 class="hero-role" id="h-role">Supply Chain, Procurement &amp; S&amp;OP Program Manager</h1>
+    <h1 class="hero-role" id="h-role">Supply Chain, Procurement &amp; S&amp;OP <br class="role-br">Program Manager</h1>
     <p class="hero-hl" id="h-hl">
       <span class="line-mask">
         <span class="word" style="transition-delay:.2s">Product</span>&nbsp;<span class="word hl-x" style="transition-delay:.3s">x</span>&nbsp;<span class="word" style="transition-delay:.4s">Project</span>
@@ -760,7 +758,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     <p class="hero-sub" id="h-sub">
       I'm an engineer and Michigan State supply chain MBA, PMP-certified and based in Atlanta, GA. I drive cost reduction and steadier supply through S&amp;OP and demand planning, strategic sourcing and procurement, and cross-functional program management, built on automotive supplier relations and account management.
     </p>
-    <p class="hero-creds" id="h-creds"><span>MBA, Michigan State (May 2026)</span><i aria-hidden="true">·</i> <span>PMP</span><i aria-hidden="true">·</i> <span>Lean Six Sigma</span><i aria-hidden="true">·</i> <span>MITx MicroMasters in Supply Chain Management</span></p>
+    <p class="hero-creds" id="h-creds"><span>MBA, Michigan State (May 2026)</span><i aria-hidden="true">·</i> <span>PMP</span><i aria-hidden="true">·</i> <span>Lean Six Sigma</span></p>
     <div class="hero-actions" id="h-act">
       <a class="btn-pri mag" href="#work" data-wk-open="exp"><span>View My Work ↗</span></a>
       <!-- Education and certification badges. Edit the title, school and date in each .edu-tip. To link a badge, add href="https://..." target="_blank" rel="noopener noreferrer" to its <a>. Images live in assets/img/logos/ (128px squares). -->
@@ -1670,11 +1668,10 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
   </div>
   <!-- Supply Trends marquee (footer, after the degree line) -->
   <div class="pulse-wire" id="pulse-wire" aria-label="Supply trends: latest supply chain headlines">
-    <span class="pulse-wire-tag"><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg></span>
+    <span class="pulse-wire-tag"><span class="pulse-wire-name">Supply Chain Trends</span><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg></span>
     <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
-    <span class="pulse-wire-label" aria-hidden="true">Supply Chain Trends</span>
   </div>
-  <div class="ft-legal"><small class="ft-copy">&copy; <span id="ft-year">2026</span>. All rights reserved: text, case studies, images and design. Third-party logos belong to their owners.</small></div>
+  <div class="ft-legal"><small class="ft-copy">&copy; 2024. All rights reserved. Third-party logos belong to their owners.</small></div>
 </footer>
 
 <!-- ── SCRIPTS ────────────────────────────────────────── -->
@@ -2212,6 +2209,5 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
   var t = setInterval(function () { if (last.classList.contains('show')) { clearInterval(t); setTimeout(free, 1800); } }, 200);   /* fallback, e.g. reduced motion */
 })();
 </script>
-<script>/* footer copyright year stays current */ (function () { var y = document.getElementById('ft-year'); if (y) y.textContent = new Date().getFullYear(); })();</script>
 </body>
 </html>
