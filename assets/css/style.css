@@ -113,7 +113,8 @@ body.loaded #preloader {
 /* ─── AMBIENT AURA ────────────────────────────────────────── */
 #aura { position: fixed; top: 0; left: 0; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201,168,76,.06) 0%, transparent 60%); border-radius: 50%; pointer-events: none; z-index: 0; transform: translate(-50%,-50%); transition: opacity .5s; mix-blend-mode: screen; will-change: transform; }
 
-/* ─── SCROLL PROGRESS ─────────────────────────────────────── */
+/* ─── SCROLL PROGRESS (removed at the owner's request: both bar types stay hidden on every page) ─── */
+#sprog, #reading-progress { display: none !important; }
 #sprog { position: fixed; top: 0; left: 0; height: 2px; width: 0; background: var(--gold); z-index: 9000; box-shadow: 0 0 10px rgba(201,168,76,.7); transition: width .06s linear; pointer-events: none; }
 
 /* ─── CURSOR ──────────────────────────────────────────────── */
@@ -167,6 +168,15 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 @keyframes nfLong { 0%, 44% { max-width: 3.6em; opacity: 1; } 50%, 94% { max-width: 0; opacity: 0; } 100% { max-width: 3.6em; opacity: 1; } }
 @keyframes nfShort { 0%, 44% { max-width: 0; opacity: 0; } 50%, 94% { max-width: 1.2em; opacity: 1; } 100% { max-width: 0; opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .nav-logo .nf-long, .nav-logo .nf-short { animation: none; } }
+/* Brand mark: tucked behind the P while the name reads PRAPANCH, rolls out in front as it becomes PUNCH, rolls back before PRAPANCH returns (same 8s loop) */
+.nav-logo { position: relative; isolation: isolate; }
+.nav-logo::before { content: ''; position: relative; z-index: -1; display: inline-block; width: 1em; height: 1em; vertical-align: -.17em; margin-right: -1em; background: url(../img/site/brand-mark.png) center / contain no-repeat; opacity: 0; transform: rotate(240deg) scale(.55); animation: nfMark 8s infinite; }
+@keyframes nfMark {
+  0%, 44% { margin-right: -1em; opacity: 0; transform: rotate(240deg) scale(.55); animation-timing-function: cubic-bezier(.34, 1.36, .64, 1); }
+  53%, 92% { margin-right: .4em; opacity: 1; transform: none; animation-timing-function: cubic-bezier(.55, 0, .7, .4); }
+  99%, 100% { margin-right: -1em; opacity: 0; transform: rotate(240deg) scale(.55); }
+}
+@media (prefers-reduced-motion: reduce) { .nav-logo::before { animation: none; } }
 .nav-logo:hover { opacity: .65; }
 .nav-links { display: flex; gap: 2.5rem; list-style: none; margin-left: auto; margin-right: 2.5rem; } /* links sit just left of Let's Connect */
 .nav-links a { font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(237,233,224,.35); text-decoration: none; transition: color .2s; position: relative; }
