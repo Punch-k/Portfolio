@@ -145,13 +145,15 @@
     .hero-hl { font-size: clamp(2.6rem, 7.2vw, 6.6rem); margin-bottom: 1.8rem; }
     #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
-    /* Skills staircase: five rows slide left to right with scroll and settle as a staircase by mid-screen */
-    .skills-stair { display: flex; flex-direction: column; gap: clamp(.4rem, 1vw, .9rem); margin-top: clamp(1.5rem, 4vw, 3rem); }
-    .ss-row { overflow: hidden; }
-    .ss-track { display: flex; align-items: baseline; gap: clamp(1rem, 2.2vw, 2.2rem); white-space: nowrap; width: max-content; will-change: transform; }
-    .ss-cat { font-family: var(--sans); font-size: clamp(.6rem, .9vw, .75rem); letter-spacing: .22em; text-transform: uppercase; color: var(--gold); border: 1px solid rgba(201,168,76,.45); border-radius: 50px; padding: .35rem .9rem; flex-shrink: 0; align-self: center; }
-    .ss-item { font-family: var(--display); font-size: clamp(1.35rem, 3vw, 2.5rem); letter-spacing: .03em; color: rgba(237,233,224,.62); flex-shrink: 0; transition: color .3s; }
-    .ss-item:hover { color: var(--fg); }
+    /* Skills rows: base sizes are the close-up; the pulled-back view scales the whole stack down, so type stays crisp */
+    .sk-orbit { position: relative; height: 100vh; height: 100svh; overflow: hidden; margin: clamp(1rem, 3vw, 2rem) calc(-1 * clamp(1.2rem, 3vw, 2rem)) 0;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%); }   /* words fade at the screen edges */
+    .sk-stack { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+    .sk-ring { position: absolute; left: 0; top: 0; }
+    .sk-drum { position: absolute; left: 0; top: 0; display: flex; align-items: baseline; gap: 64px; white-space: nowrap; will-change: transform; }
+    .sk-item { font-family: var(--display); font-size: 46px; line-height: 1; letter-spacing: .02em; color: rgba(237,233,224,.5); transition: color .45s, text-shadow .45s; }
+    .sk-item.is-front { color: var(--fg); text-shadow: 0 0 24px rgba(201,168,76,.35); }
+    @media (max-width: 900px) { .sk-drum { gap: 36px; } .sk-item { font-size: 30px; } }
     .tech-stack { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 54px); gap: .8rem .9rem; }
     .ts-badge { position: relative; width: 54px; height: 54px; border-radius: 50%; background: #ede9e0; border: 2px solid rgba(201,168,76,.55); display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(0,0,0,.35); transition: transform .25s, border-color .25s; }
     .ts-badge:hover { transform: translateY(-4px); border-color: var(--gold); }
@@ -334,7 +336,6 @@
       .hero-actions .btn-pri { width: auto; justify-content: center; padding-left: 1rem; padding-right: 1rem; }
       .hero-actions .edu-badges { justify-content: space-between; }
     }
-    .ss-sep { color: rgba(201,168,76,.45); font-size: clamp(.9rem, 1.6vw, 1.3rem); flex-shrink: 0; }
     /* Core competencies tabbed panel */
     .core-comp { flex: 1 1 360px; max-width: 100%; align-self: flex-start; margin-bottom: clamp(2rem, 4vw, 3rem); }
     #scrub-section .scrub-layout { align-items: flex-start; }   /* top-aligned: opening a folded row on the right no longer re-centres (moves) the About text on the left */
@@ -350,7 +351,7 @@
     .cc-tab::after { content: ""; position: absolute; right: 1.1rem; top: 50%; width: 8px; height: 8px; border-right: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: translateY(-70%) rotate(45deg); transition: transform .25s; }
     .cc-tab.is-active::after { transform: translateY(-30%) rotate(-135deg); border-color: var(--bg); }
     .cc-tab:hover { color: var(--fg); }
-    .cc-tab.is-active { background: #86847F; color: var(--bg); border-color: #86847F; }
+    .cc-tab.is-active { background: var(--fg); color: var(--bg); border-color: var(--fg); box-shadow: inset 0 0 0 1px rgba(201,168,76,.55), inset 0 0 20px rgba(201,168,76,.42); }
     .cc-panel { list-style: disc; margin: 0; padding: .6rem 0 .8rem 2.2rem; color: rgba(237,233,224,.8); font-size: .95rem; line-height: 1.9; }
     .cc-panel li::marker { color: var(--gold); }
     @media (max-width: 600px) { .cc-tab { font-size: .9rem; } .cc-panel { font-size: .9rem; } }
@@ -358,7 +359,7 @@
     .cc-quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; width: 100%; margin: 0; }
     /* Focus cards act as tabs: the selected one is gold and lifted */
     .cc-q { opacity: .8; }
-    .cc-q.is-on { opacity: 1; transform: translateY(-4px); background: #86847F; border-color: #86847F; box-shadow: 0 10px 26px rgba(0,0,0,.35), 0 0 0 1px rgba(237,233,224,.28); color: #14130F; }
+    .cc-q.is-on { opacity: 1; transform: translateY(-4px); background: var(--fg); border-color: var(--fg); box-shadow: inset 0 0 0 1px rgba(201,168,76,.55), inset 0 0 20px rgba(201,168,76,.42), 0 10px 26px rgba(0,0,0,.35); color: #14130F; }
     .cc-q.is-on .cc-q-num, .cc-q.is-on .cc-q-ico, .cc-q.is-on:hover .cc-q-ico, .cc-q.is-on:focus-visible .cc-q-ico { color: #2B2A27; }
     .cc-q:hover { opacity: 1; }
     .cc-acc { animation: ccIn .35s ease; }
@@ -390,7 +391,6 @@
       .exp-header { margin-bottom: 1.4rem; }
       .tw-card-container { padding-top: .75rem; padding-bottom: 1.5rem; }
       .dash-table-wrap { margin-bottom: 1.5rem; }
-      .skills-stair { margin-top: 1rem; }
       .connect-grid { gap: 2rem; }
       .contact-icons { margin-bottom: 1.5rem; }
       .ct-visual { gap: 1.25rem; }
@@ -409,9 +409,9 @@
     @media (prefers-reduced-motion: reduce) { .tw-swipe-arrow { animation: none; } }
     @media (max-width: 420px) { .cc-q { font-size: .72rem; letter-spacing: 0; padding-left: .5rem; padding-right: .5rem; } .cc-q-label { hyphens: auto; overflow-wrap: break-word; } }
     @media (prefers-reduced-motion: reduce) { .cc-q, .cc-q:hover, .cc-q:focus-visible { transition: none; transform: none; } }
-    /* Selected focus card and open dropdown row: the grey of "Value Creation" in the hero (was gold) */
-    .cc-q.is-on { background: #86847F; border-color: #86847F; color: #14130F; transform: translateY(-4px); box-shadow: 0 10px 26px rgba(0,0,0,.35), 0 0 0 1px rgba(237,233,224,.28); opacity: 1; }
-    /* Focus cards look like the hero's project boxes (SCOPSim, FinSTR render as rgb(21,21,21) over the photo); the selected card turns grey and lifts */
+    /* Selected focus card and open dropdown row: the cream of the View My Work button with a soft brand-gold glow inside */
+    .cc-q.is-on { background: var(--fg); border-color: var(--fg); color: #14130F; transform: translateY(-4px); box-shadow: inset 0 0 0 1px rgba(201,168,76,.55), inset 0 0 20px rgba(201,168,76,.42), 0 10px 26px rgba(0,0,0,.35); opacity: 1; }
+    /* Focus cards look like the hero's project boxes (SCOPSim, FinSTR render as rgb(21,21,21) over the photo); the selected card turns cream and lifts */
     .cc-q { opacity: 1; background: rgba(21,21,22,.92); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); border: 0; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.25); color: var(--fg, #EDE9E0); transition: transform .28s ease, box-shadow .28s ease, background .3s; }
     .cc-q-num, .cc-q-ico { color: var(--gold); }
     .cc-q:not(.is-on):hover, .cc-q:not(.is-on):focus-visible { background: rgba(14,14,15,.96); }
@@ -1410,19 +1410,22 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       </div>
     </div>
   </div>
-  <div class="skills-stair" aria-hidden="true">
-      <div class="ss-row"><div class="ss-track"><span class="ss-cat">Supply Chain</span><span class="ss-item">S&amp;OP</span><span class="ss-sep">✺</span><span class="ss-item">Demand Forecasting</span><span class="ss-sep">✺</span><span class="ss-item">Inventory Optimization</span><span class="ss-sep">✺</span><span class="ss-item">Safety Stock &amp; OTIF</span><span class="ss-sep">✺</span><span class="ss-item">Capacity Planning</span><span class="ss-sep">✺</span><span class="ss-item">JIT Delivery Models</span><span class="ss-sep">✺</span><span class="ss-item">Reverse Logistics</span><span class="ss-sep">✺</span><span class="ss-item">Network Design</span><span class="ss-sep">✺</span><span class="ss-item">Lean Operations</span><span class="ss-sep">✺</span><span class="ss-item">Process Mapping</span><span class="ss-sep">✺</span></div></div>
-      <div class="ss-row"><div class="ss-track"><span class="ss-cat">Sourcing</span><span class="ss-item">Category Strategy</span><span class="ss-sep">✺</span><span class="ss-item">Should-Cost Modeling</span><span class="ss-sep">✺</span><span class="ss-item">TCO Analysis</span><span class="ss-sep">✺</span><span class="ss-item">RFQ Scoring</span><span class="ss-sep">✺</span><span class="ss-item">Spend Analysis</span><span class="ss-sep">✺</span><span class="ss-item">Vendor Development</span><span class="ss-sep">✺</span><span class="ss-item">Contract Compliance</span><span class="ss-sep">✺</span><span class="ss-item">Tariff Modeling</span><span class="ss-sep">✺</span><span class="ss-item">Nearshoring</span><span class="ss-sep">✺</span><span class="ss-item">Supplier Risk Mitigation</span><span class="ss-sep">✺</span></div></div>
-      <div class="ss-row"><div class="ss-track"><span class="ss-cat">Analytics</span><span class="ss-item">Tableau</span><span class="ss-sep">✺</span><span class="ss-item">Power BI</span><span class="ss-sep">✺</span><span class="ss-item">Python</span><span class="ss-sep">✺</span><span class="ss-item">Excel Modeling</span><span class="ss-sep">✺</span><span class="ss-item">Financial Modeling</span><span class="ss-sep">✺</span><span class="ss-item">Cost Modeling</span><span class="ss-sep">✺</span><span class="ss-item">Sensitivity Analysis</span><span class="ss-sep">✺</span><span class="ss-item">KPI Dashboard Design</span><span class="ss-sep">✺</span><span class="ss-item">A/B Testing</span><span class="ss-sep">✺</span><span class="ss-item">Data Storytelling</span><span class="ss-sep">✺</span></div></div>
-      <div class="ss-row"><div class="ss-track"><span class="ss-cat">Strategy &amp; GTM</span><span class="ss-item">GTM Execution</span><span class="ss-sep">✺</span><span class="ss-item">Pricing Strategy</span><span class="ss-sep">✺</span><span class="ss-item">Market Sizing</span><span class="ss-sep">✺</span><span class="ss-item">Competitive Analysis</span><span class="ss-sep">✺</span><span class="ss-item">Channel Economics</span><span class="ss-sep">✺</span><span class="ss-item">M&amp;A Deal Analysis</span><span class="ss-sep">✺</span><span class="ss-item">Market Intelligence</span><span class="ss-sep">✺</span><span class="ss-item">Brand Positioning</span><span class="ss-sep">✺</span><span class="ss-item">Voice of Customer</span><span class="ss-sep">✺</span><span class="ss-item">Buyer Persona Mapping</span><span class="ss-sep">✺</span></div></div>
-      <div class="ss-row"><div class="ss-track"><span class="ss-cat">Leadership</span><span class="ss-item">Program Management</span><span class="ss-sep">✺</span><span class="ss-item">Change Management</span><span class="ss-sep">✺</span><span class="ss-item">RevOps</span><span class="ss-sep">✺</span><span class="ss-item">Stakeholder Alignment</span><span class="ss-sep">✺</span><span class="ss-item">Regulatory Compliance</span><span class="ss-sep">✺</span><span class="ss-item">Risk Management</span><span class="ss-sep">✺</span><span class="ss-item">HubSpot</span><span class="ss-sep">✺</span><span class="ss-item">Agile (Certified)</span><span class="ss-sep">✺</span><span class="ss-item">Scrum (Certified)</span><span class="ss-sep">✺</span><span class="ss-item">Waterfall PM</span><span class="ss-sep">✺</span></div></div>
-  </div>
+  <!-- Skills rows: five straight rows (one per category) glide sideways, alternate rows the other way; the word passing the middle
+       lights up. The section pins while the camera starts close on the first row, pulls back to all five, then closes in on the last.
+       Scrolling nudges the rows; hovering a row pauses it. Edit skills here and in the sr-only list below. Own code on GSAP. -->
+  <div class="sk-orbit" aria-hidden="true"><div class="sk-stack">
+    <div class="sk-ring" data-cat="Supply Chain"><div class="sk-drum"><span class="sk-item">S&amp;OP</span><span class="sk-item">Demand Forecasting</span><span class="sk-item">Inventory Optimization</span><span class="sk-item">Safety Stock &amp; OTIF</span><span class="sk-item">Capacity Planning</span><span class="sk-item">JIT Delivery Models</span><span class="sk-item">Reverse Logistics</span><span class="sk-item">Network Design</span><span class="sk-item">Lean Operations</span><span class="sk-item">Process Mapping</span><span class="sk-item">S&amp;OP</span><span class="sk-item">Demand Forecasting</span><span class="sk-item">Inventory Optimization</span><span class="sk-item">Safety Stock &amp; OTIF</span><span class="sk-item">Capacity Planning</span><span class="sk-item">JIT Delivery Models</span><span class="sk-item">Reverse Logistics</span><span class="sk-item">Network Design</span><span class="sk-item">Lean Operations</span><span class="sk-item">Process Mapping</span></div></div>
+    <div class="sk-ring" data-cat="Sourcing"><div class="sk-drum"><span class="sk-item">Category Strategy</span><span class="sk-item">Should-Cost Modeling</span><span class="sk-item">TCO Analysis</span><span class="sk-item">RFQ Scoring</span><span class="sk-item">Spend Analysis</span><span class="sk-item">Vendor Development</span><span class="sk-item">Contract Compliance</span><span class="sk-item">Tariff Modeling</span><span class="sk-item">Nearshoring</span><span class="sk-item">Supplier Risk Mitigation</span><span class="sk-item">Category Strategy</span><span class="sk-item">Should-Cost Modeling</span><span class="sk-item">TCO Analysis</span><span class="sk-item">RFQ Scoring</span><span class="sk-item">Spend Analysis</span><span class="sk-item">Vendor Development</span><span class="sk-item">Contract Compliance</span><span class="sk-item">Tariff Modeling</span><span class="sk-item">Nearshoring</span><span class="sk-item">Supplier Risk Mitigation</span></div></div>
+    <div class="sk-ring" data-cat="Analytics"><div class="sk-drum"><span class="sk-item">Tableau</span><span class="sk-item">Power BI</span><span class="sk-item">Python</span><span class="sk-item">Excel Modeling</span><span class="sk-item">Financial Modeling</span><span class="sk-item">Cost Modeling</span><span class="sk-item">Sensitivity Analysis</span><span class="sk-item">KPI Dashboard Design</span><span class="sk-item">A/B Testing</span><span class="sk-item">Data Storytelling</span><span class="sk-item">Tableau</span><span class="sk-item">Power BI</span><span class="sk-item">Python</span><span class="sk-item">Excel Modeling</span><span class="sk-item">Financial Modeling</span><span class="sk-item">Cost Modeling</span><span class="sk-item">Sensitivity Analysis</span><span class="sk-item">KPI Dashboard Design</span><span class="sk-item">A/B Testing</span><span class="sk-item">Data Storytelling</span></div></div>
+    <div class="sk-ring" data-cat="Strategy &amp; GTM"><div class="sk-drum"><span class="sk-item">GTM Execution</span><span class="sk-item">Pricing Strategy</span><span class="sk-item">Market Sizing</span><span class="sk-item">Competitive Analysis</span><span class="sk-item">Channel Economics</span><span class="sk-item">M&amp;A Deal Analysis</span><span class="sk-item">Market Intelligence</span><span class="sk-item">Brand Positioning</span><span class="sk-item">Voice of Customer</span><span class="sk-item">Buyer Persona Mapping</span><span class="sk-item">GTM Execution</span><span class="sk-item">Pricing Strategy</span><span class="sk-item">Market Sizing</span><span class="sk-item">Competitive Analysis</span><span class="sk-item">Channel Economics</span><span class="sk-item">M&amp;A Deal Analysis</span><span class="sk-item">Market Intelligence</span><span class="sk-item">Brand Positioning</span><span class="sk-item">Voice of Customer</span><span class="sk-item">Buyer Persona Mapping</span></div></div>
+    <div class="sk-ring" data-cat="Leadership"><div class="sk-drum"><span class="sk-item">Program Management</span><span class="sk-item">Change Management</span><span class="sk-item">RevOps</span><span class="sk-item">Stakeholder Alignment</span><span class="sk-item">Regulatory Compliance</span><span class="sk-item">Risk Management</span><span class="sk-item">HubSpot</span><span class="sk-item">Agile (Certified)</span><span class="sk-item">Scrum (Certified)</span><span class="sk-item">Waterfall PM</span><span class="sk-item">Program Management</span><span class="sk-item">Change Management</span><span class="sk-item">RevOps</span><span class="sk-item">Stakeholder Alignment</span><span class="sk-item">Regulatory Compliance</span><span class="sk-item">Risk Management</span><span class="sk-item">HubSpot</span><span class="sk-item">Agile (Certified)</span><span class="sk-item">Scrum (Certified)</span><span class="sk-item">Waterfall PM</span></div></div>
+  </div></div>
   <ul class="sr-only">
-        <li>Supply Chain: S&amp;OP, Demand Forecasting, Inventory Optimization, Safety Stock &amp; OTIF, Capacity Planning, JIT Delivery Models, Lean Operations, Process Mapping</li>
-        <li>Sourcing: Category Strategy, Should-Cost Modeling, TCO Analysis, RFQ Scoring, Spend Analysis, Vendor Development, Contract Compliance, Supplier Risk Mitigation</li>
-        <li>Analytics: Cost Modeling, Sensitivity Analysis, KPI Dashboard Design, A/B Testing, Competitive Analysis, Voice of Customer, Data Storytelling</li>
-        <li>Strategy: GTM Execution, Pricing Strategy, Market Sizing, Channel Economics, M&amp;A Deal Analysis, Market Intelligence, Brand Positioning, Buyer Persona Mapping</li>
-        <li>Leadership: Program Management, Change Management, Sales Operation Process Improvement, Stakeholder Alignment, Agile (Certified), Scrum (Certified), Waterfall PM</li>
+        <li>Supply Chain: S&amp;OP, Demand Forecasting, Inventory Optimization, Safety Stock &amp; OTIF, Capacity Planning, JIT Delivery Models, Reverse Logistics, Network Design, Lean Operations, Process Mapping</li>
+        <li>Sourcing: Category Strategy, Should-Cost Modeling, TCO Analysis, RFQ Scoring, Spend Analysis, Vendor Development, Contract Compliance, Tariff Modeling, Nearshoring, Supplier Risk Mitigation</li>
+        <li>Analytics: Tableau, Power BI, Python, Excel Modeling, Financial Modeling, Cost Modeling, Sensitivity Analysis, KPI Dashboard Design, A/B Testing, Data Storytelling</li>
+        <li>Strategy &amp; GTM: GTM Execution, Pricing Strategy, Market Sizing, Competitive Analysis, Channel Economics, M&amp;A Deal Analysis, Market Intelligence, Brand Positioning, Voice of Customer, Buyer Persona Mapping</li>
+        <li>Leadership: Program Management, Change Management, RevOps, Stakeholder Alignment, Regulatory Compliance, Risk Management, HubSpot, Agile (Certified), Scrum (Certified), Waterfall PM</li>
   </ul>
 </section>
     <!-- ── Quote ─── --> 
@@ -1751,28 +1754,74 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 })();
 </script>
 <script>
-/* Skills staircase: while the section scrolls up into view, each row slides left to right at about a third of its old speed (0.36-0.53 px per px scrolled)
-   (it used to run 1.2-1.6x the scroll speed) and comes to rest as a staircase, one step left of the row above, once the
-   section reaches the middle of the screen, so the resting staircase is actually seen. */
+/* Skills rows. Each row holds its skills twice so it can loop without a seam; rows glide at reading speed, alternate rows the other way.
+   The word nearest the middle lights up. Scrolling nudges the rows, hovering a row slows it to a stop. The section pins while the camera
+   (scale, height, row brightness) moves: close on the first row, back to all five, close on the last. */
 (function () {
-  var rows = document.querySelectorAll('.skills-stair .ss-track'), stair = document.querySelector('.skills-stair');
-  if (!rows.length || !stair) return;
-  function step() { return Math.min(Math.max(window.innerWidth * 0.06, 28), 110); }
+  var stage = document.querySelector('.sk-orbit'); if (!stage) return;
+  var stack = stage.querySelector('.sk-stack'), nav = document.getElementById('mainnav');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined' || reduce) {
-    rows.forEach(function (r, i) { r.style.transform = 'translateX(' + ((rows.length - 1 - i) * step()) + 'px)'; });
+  var D = [].slice.call(stage.querySelectorAll('.sk-ring')).map(function (el, k) {
+    var d = { el: el, track: el.querySelector('.sk-drum'), items: [].slice.call(el.querySelectorAll('.sk-item')), off: k * 173, dir: k % 2 ? -1 : 1, hold: 0, hover: false };
+    d.items.forEach(function (e) { e.addEventListener('mouseenter', function () { d.hover = true; }); e.addEventListener('mouseleave', function () { d.hover = false; }); });
+    return d;
+  });
+  var cam = { s: 1, y: 0, d0: 1, d1: 1, d2: 1, d3: 1, d4: 1 }, S = {}, SPEED = 36;
+  function layout() {
+    var vh = stage.clientHeight, top = nav ? nav.offsetHeight : 0, avail = vh - top, phone = window.innerWidth <= 900;
+    var sp = phone ? 54 : 84;
+    SPEED = phone ? 26 : 36;   /* px per second at close-up size */
+    D.forEach(function (d, k) {
+      d.W = d.track.scrollWidth / 2;                                       /* one copy of the row, gap included */
+      d.mid = d.items.map(function (e) { return e.offsetLeft + e.offsetWidth / 2; });
+      d.half = d.items.map(function (e) { return e.offsetWidth / 2; });
+      d.y = (k - (D.length - 1) / 2) * sp;
+      d.el.style.transform = 'translate3d(0,' + d.y + 'px,0)';
+      d.track.style.top = (-d.items[0].offsetHeight / 2) + 'px';
+    });
+    var tall = (D.length - 1) * sp + (phone ? 40 : 60);
+    var out = Math.min(phone ? 0.62 : 0.8, (avail * 0.86) / tall);
+    var mid = top / 2;
+    S = { out: out, y0: mid - D[0].y, yOut: mid, yN: mid - D[D.length - 1].y };
+  }
+  function render() {
+    stack.style.transform = 'translate3d(0,' + cam.y + 'px,0) scale(' + cam.s + ')';
+    D.forEach(function (d, k) {
+      d.el.style.opacity = cam['d' + k];
+      var x = -d.W / 2 - (((d.off % d.W) + d.W) % d.W);   /* the two copies always cover the middle of the screen */
+      d.track.style.transform = 'translate3d(' + x.toFixed(1) + 'px,0,0)';
+      for (var i = 0; i < d.items.length; i++) {
+        var f = Math.abs(x + d.mid[i]) < d.half[i] + 20, e = d.items[i];
+        if (f !== e._f) { e._f = f; e.classList.toggle('is-front', f); }
+      }
+    });
+  }
+  layout();
+  if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined' || reduce) {   /* still: the pulled-back view, rows not moving */
+    var still = function () { stage.style.height = window.innerHeight + 'px'; layout(); cam.s = S.out; cam.y = 0; render();
+      stage.style.height = Math.round(((D.length - 1) * (window.innerWidth <= 900 ? 54 : 84) + 90) * S.out + 40) + 'px'; };
+    still(); window.addEventListener('resize', still); if (document.fonts && document.fonts.ready) document.fonts.ready.then(still);
     return;
   }
   gsap.registerPlugin(ScrollTrigger);
-  var PX = 0.36;   /* sideways px per px scrolled for the top row (0.36-0.53 down the rows); lower = slower */
-  function span() { return (window.innerHeight + stair.offsetHeight) / 2; }   /* scroll distance from 'top bottom' to 'center center' */
-  rows.forEach(function (r, i) {
-    var rest = function () { return (rows.length - 1 - i) * step(); };
-    gsap.fromTo(r,
-      { x: function () { return rest() - PX * span() * (1 + i * 0.12); } },   /* lower rows travel a little further, so the rows drift apart into the steps */
-      { x: rest, ease: 'none',
-        scrollTrigger: { trigger: stair, start: 'top bottom', end: 'center center', scrub: 0.8, invalidateOnRefresh: true } });
-  });
+  var DIM = 0.22;
+  gsap.timeline({ scrollTrigger: { trigger: stage, start: 'top top', end: '+=170%', pin: true, scrub: 0.6, anticipatePin: 1, invalidateOnRefresh: true, onRefreshInit: layout } })
+    .fromTo(cam, { s: 1, y: function () { return S.y0; }, d0: 1, d1: DIM, d2: DIM, d3: DIM, d4: DIM },
+                 { s: 1, y: function () { return S.y0; }, d0: 1, d1: DIM, d2: DIM, d3: DIM, d4: DIM, duration: 0.6, ease: 'none' })            /* close on the first row */
+    .to(cam, { s: function () { return S.out; }, y: function () { return S.yOut; }, d0: 1, d1: 1, d2: 1, d3: 1, d4: 1, duration: 1.4, ease: 'power2.inOut' })   /* pull back to all five */
+    .to(cam, { duration: 1.1, ease: 'none' })
+    .to(cam, { s: 1, y: function () { return S.yN; }, d0: DIM, d1: DIM, d2: DIM, d3: DIM, d4: 1, duration: 1.2, ease: 'power2.inOut' });    /* close on the last row */
+  var last = performance.now(), lastY = window.scrollY, on = false;
+  function frame(t) {
+    var dt = Math.min(0.064, (t - last) / 1000); last = t;
+    D.forEach(function (d) { d.hold += ((d.hover ? 1 : 0) - d.hold) * Math.min(1, dt * 5); d.off += d.dir * SPEED * dt * (1 - d.hold); });
+    render();
+    if (on) requestAnimationFrame(frame);
+  }
+  window.addEventListener('scroll', function () { var dy = window.scrollY - lastY; lastY = window.scrollY; if (!on) return;
+    dy = Math.max(-60, Math.min(60, dy)); D.forEach(function (d) { d.off += d.dir * dy * 0.3; }); }, { passive: true });
+  new IntersectionObserver(function (es) { var v = es[0].isIntersecting; if (v && !on) { on = true; last = performance.now(); requestAnimationFrame(frame); } else if (!v) on = false; }, { rootMargin: '200px 0px' }).observe(stage);
+  render();
   window.addEventListener('load', function () { ScrollTrigger.refresh(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { ScrollTrigger.refresh(); });
 })();
