@@ -143,7 +143,11 @@
     @media (max-width: 900px) { #h-sub { margin-bottom: .6rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
     .hero-hl { font-size: clamp(2.6rem, 7.2vw, 6.6rem); margin-bottom: 1.8rem; font-family: var(--display); }   /* EB Garamond, like the section headings */
-    @media (max-width: 600px) { .hero-hl { font-size: min(2.6rem, calc((100vw - 84px) / 7.6)); } }   /* Garamond is wider than Bebas: shrink just enough to keep "Product x Project" on one line on small phones */
+    .hero-hl > .line-mask { text-transform: uppercase; }   /* PRODUCT x PROJECT in capitals; the gold x keeps text-transform: none (.hl-x) */
+    .hero-hl em { font-size: 1em; }   /* Value Creation the same size as the first line (was .82em) */
+    @media (min-width: 901px) { .hero-hl { font-size: clamp(2.6rem, 5.6vw, 6.6rem); } }   /* capitals are wider: keep the line clear of the certification badge */
+    @media (min-width: 1200px) { .hero-hl { font-size: clamp(2.6rem, 6.1vw, 5.6rem); } }   /* 5.6rem cap: the text column stops at 980px */
+    @media (max-width: 600px) { .hero-hl { font-size: min(2.6rem, calc((100vw - 84px) / 10.7)); } }   /* the capitals line is 10.6em wide: shrink just enough to keep "PRODUCT x PROJECT" on one line on phones */
     #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
     /* Skills rows: base sizes are the close-up; the pulled-back view scales the whole stack down, so type stays crisp */
@@ -476,6 +480,21 @@
     .edu-badge:hover img, .edu-badge:focus-visible img, .edu-badge.tip-open img { filter: none; }
     @media (prefers-reduced-motion: reduce) { .edu-badge, .edu-badge img { transition: none; } }
     @media (prefers-reduced-motion: reduce) { .edu-badge, .edu-tip { transition: none; } .edu-badge:hover { transform: none; } }
+    /* One pop-up spot for all four badges: centred under the whole row and as wide as it (228px minimum fits the longest title).
+       The row is the anchor, so badges are not positioned and lift with margins (a transform would trap the pop-up inside the badge). */
+    .edu-badges { position: relative; }
+    .edu-badges li, .edu-badges .edu-badge { position: static; }
+    .edu-badge { transition: margin .45s var(--ease), box-shadow .45s, background .35s, border-color .35s; }
+    .edu-badge:hover { transform: none; }
+    .edu-badges li:hover .edu-badge, .edu-badge:focus-visible, .edu-badge.tip-open { margin-top: -3px; margin-bottom: 3px; }   /* hover is read on the row slot, which never moves, so the lift cannot flicker */
+    .edu-badges li:hover .edu-badge { background: #fff; border-color: #fff; box-shadow: 0 0 0 1px rgba(201,168,76,.8), 0 0 22px rgba(201,168,76,.45), 0 12px 26px rgba(0,0,0,.5); }
+    .edu-badges li:hover .edu-badge img { filter: none; }
+    .edu-badges .edu-tip, .edu-badges li:first-child .edu-tip, .edu-badges li:last-child .edu-tip { left: 50%; right: auto; width: max(100%, 228px); transform: translate(-50%, -4px); }
+    .edu-badges .edu-badge:hover .edu-tip, .edu-badges .edu-badge:focus-visible .edu-tip, .edu-badges .edu-badge.tip-open .edu-tip,
+    .edu-badges li:first-child .edu-badge:hover .edu-tip, .edu-badges li:first-child .edu-badge:focus-visible .edu-tip, .edu-badges li:first-child .edu-badge.tip-open .edu-tip,
+    .edu-badges li:last-child .edu-badge:hover .edu-tip, .edu-badges li:last-child .edu-badge:focus-visible .edu-tip, .edu-badges li:last-child .edu-badge.tip-open .edu-tip,
+    .edu-badges li:hover .edu-tip, .edu-badges li:first-child:hover .edu-tip, .edu-badges li:last-child:hover .edu-tip { opacity: 1; transform: translate(-50%, 0); }
+    @media (prefers-reduced-motion: reduce) { .edu-badge { transition: none; } .edu-badges li:hover .edu-badge, .edu-badge:focus-visible, .edu-badge.tip-open { margin-top: 0; margin-bottom: 0; } }
     .dash-table .dash-title { font-family: var(--display); font-size: 1.15rem; color: var(--fg); }
     .dash-table td:first-child a { white-space: normal; } /* long project titles wrap instead of running past the column */
     .dash-table .dash-na { color: var(--muted); font-size: .85em; }
@@ -733,8 +752,8 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       <ul class="edu-badges" aria-label="Education and certifications">
         <li><a class="edu-badge" tabindex="0" aria-label="MBA, Supply Chain Management, Michigan State University Broad College of Business, May 2026"><img src="assets/img/logos/msu-broad.png?v=2" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>MBA, Supply Chain Management</strong><em>MSU Broad College of Business</em><span class="edu-date">May 2026</span></span></a></li>
         <li><a class="edu-badge" tabindex="0" aria-label="MicroMasters, Supply Dynamics, MITx, MIT Center for Transportation and Logistics, November 2024"><img src="assets/img/logos/mitx.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>MicroMasters, Supply Dynamics</strong><em>MITx · MIT CTL</em><span class="edu-date">Nov 2024</span></span></a></li>
-        <li><a class="edu-badge" tabindex="0" aria-label="B.Eng. Civil Engineering, The National Institute of Engineering, May 2020"><img src="assets/img/logos/nie.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>B.Eng., Civil Engineering</strong><em>National Institute</em><span class="edu-date">May 2020</span></span></a></li>
         <li><a class="edu-badge" tabindex="0" aria-label="Sales and Distribution Management, Symbiosis Centre for Distance Learning, remote, January 2021"><img src="assets/img/logos/scdl.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>Sales &amp; Distribution Management</strong><em>Symbiosis (SCDL - Remote)</em><span class="edu-date">Jan 2021</span></span></a></li>
+        <li><a class="edu-badge" tabindex="0" aria-label="B.Eng. Civil Engineering, The National Institute of Engineering, May 2020"><img src="assets/img/logos/nie.png" alt="" width="44" height="44" loading="lazy"><span class="edu-tip" role="tooltip"><strong>B.Eng., Civil Engineering</strong><em>National Institute</em><span class="edu-date">May 2020</span></span></a></li>
       </ul>
     </div>
     <div class="scroll-hint" aria-hidden="true"><div class="scroll-line"></div> Scroll to Explore 🔻</div>
