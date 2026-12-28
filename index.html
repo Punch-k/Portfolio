@@ -123,7 +123,7 @@
   <!-- ── Fonts: preconnect first, then stylesheet ───────── -->
  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
    <!-- ── Stylesheet ────────────────────────────────────── -->
   <link rel="stylesheet" href="assets/css/style.css?v=19">
 
@@ -142,12 +142,14 @@
     #scrub-text { font-size: clamp(1.1rem, 2.75vw, 2.125rem); text-wrap: pretty; }
     @media (max-width: 900px) { #h-sub { margin-bottom: .6rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
-    .hero-hl { font-size: clamp(2.6rem, 7.2vw, 6.6rem); margin-bottom: 1.8rem; }
+    .hero-hl { font-size: clamp(2.6rem, 7.2vw, 6.6rem); margin-bottom: 1.8rem; font-family: var(--display); }   /* EB Garamond, like the section headings */
+    @media (max-width: 600px) { .hero-hl { font-size: min(2.6rem, calc((100vw - 84px) / 7.6)); } }   /* Garamond is wider than Bebas: shrink just enough to keep "Product x Project" on one line on small phones */
     #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
     /* Skills rows: base sizes are the close-up; the pulled-back view scales the whole stack down, so type stays crisp */
-    .sk-orbit { position: relative; height: 100vh; height: 100svh; overflow: hidden; margin: clamp(1rem, 3vw, 2rem) calc(-1 * clamp(1.2rem, 3vw, 2rem)) 0;
-      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%); }   /* words fade at the screen edges */
+    .sk-orbit { position: relative; height: 330px; overflow: hidden; margin: -14px calc(-1 * clamp(1.2rem, 3vw, 2rem)) -14px;   /* the script sets the height to fit the five rows; -14px cancels its 14px inner padding, so the gaps to the icons above and the section end below match the old staircase */
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%), linear-gradient(180deg, transparent 0, #000 12px, #000 calc(100% - 12px), transparent 100%); -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%), linear-gradient(180deg, transparent 0, #000 12px, #000 calc(100% - 12px), transparent 100%); mask-composite: intersect; }   /* words fade at the screen edges and where the box crops them */
     .sk-stack { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
     .sk-ring { position: absolute; left: 0; top: 0; }
     .sk-drum { position: absolute; left: 0; top: 0; display: flex; align-items: baseline; gap: 64px; white-space: nowrap; will-change: transform; }
@@ -502,6 +504,15 @@
 .wk-kicker { font-family: var(--sans); font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 0 0 .35rem; }
 .wk-title { white-space: nowrap; font-family: var(--display); font-weight: 500; font-size: 2.05rem; line-height: 1.1; color: var(--fg); margin: 0; }
 .wk-title em { color: var(--gold); font-style: italic; font-weight: 400; }
+/* Overlay name morphs like the header logo: "rapa" folds away as "u" opens, same 8s timing; surname in gold as in the header */
+.wk-title .wk-last { color: var(--gold); }
+.wk-title .nf-long, .wk-title .nf-short { display: inline-block; vertical-align: top; overflow: hidden; }
+.wk-title .nf-long { max-width: 2.1em; animation: wkLong 8s infinite; }
+.wk-title .nf-short { max-width: 0; opacity: 0; animation: wkShort 8s infinite; }
+.wk-title .nf-short::before { content: 'u'; content: 'u' / ''; }
+@keyframes wkLong { 0%, 44% { max-width: 2.1em; opacity: 1; } 50%, 94% { max-width: 0; opacity: 0; } 100% { max-width: 2.1em; opacity: 1; } }
+@keyframes wkShort { 0%, 44% { max-width: 0; opacity: 0; } 50%, 94% { max-width: .6em; opacity: 1; } 100% { max-width: 0; opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .wk-title .nf-long, .wk-title .nf-short { animation: none; } }
 /* credentials line, styled like a 'partnered with' strip: small caps with hairline dividers */
 .wk-creds { display: flex; flex-wrap: wrap; align-items: center; list-style: none; margin: .7rem 0 0; padding: .75rem 0 0; border-top: 1px solid var(--line); }
 .wk-creds li { font-family: var(--sans); font-size: .66rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); padding: 0 1rem; line-height: 1; }
@@ -544,6 +555,9 @@
 .wk-role { font-family: var(--display); font-weight: 500; font-size: 1.3rem; line-height: 1.25; color: var(--fg); margin: 0 0 .3rem; }
 .wk-org { display: block; font-family: var(--sans); font-size: .82rem; color: var(--gold); margin-bottom: .15rem; }
 .wk-meta { display: block; font-family: var(--sans); font-size: .72rem; letter-spacing: .06em; color: var(--muted); margin-bottom: .75rem; }
+.wk-org-loc { margin-bottom: .75rem; }   /* jobs: location sits on the company line, so this line takes the gap before the bullets */
+.wk-loc { color: var(--muted); }
+.wk-loc i { font-style: normal; color: rgba(201,168,76,.55); margin: 0 .15rem; }
 .wk-pts { margin: 0; padding: 0; list-style: none; }
 .wk-pts li { position: relative; font-family: var(--sans); font-weight: 300; font-size: .9rem; line-height: 1.65; color: rgba(237,233,224,.78); padding-left: 1.1rem; margin-bottom: .4rem; }
 .wk-pts li::before { content: ''; position: absolute; left: 0; top: .72em; width: 5px; height: 1px; background: var(--gold); }
@@ -658,23 +672,6 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 </head>
 <body>
 
-<!-- ── PRELOADER ──────────────────────────────────────── -->
-<div id="preloader" role="status" aria-label="Page loading">
-  <div class="card">
-    <div class="loader">
-      <p>Loading...</p>
-      <div class="words">
-        <span class="loader-word">portfolio.exe</span>
-        <span class="loader-word">sourcing.xls</span>
-        <span class="loader-word">query_met.sql</span>
-        <!-- Duplicated first word for seamless loop -->
-        <span class="loader-word">portfolio.exe</span>
-      </div>
-    </div>
-  </div>
-  
-  <div id="ltext" style="display: none;">00%</div>
-</div>
 <!-- ── AMBIENT / CURSOR / SCROLL CHROME ──────────────── -->
 <div id="aura" aria-hidden="true"></div>
 <div id="sprog" aria-hidden="true"></div>
@@ -746,12 +743,12 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
        Data: data/pulse.json, refreshed every 6h by .github/workflows/pulse.yml (scripts/fetch_pulse.py). -->
   <aside class="hero-pulse" id="pulse" aria-label="Certifications and projects">
     <div class="cert-wrap">
-    <a class="cert-tile" href="#work" data-wk-open="cert" aria-label="Certifications: PMP, Google Cloud Generative AI Leader, Lean Six Sigma, IBM Data Visualization with Python. Opens the certifications list">
+    <a class="cert-tile" href="#work" data-wk-open="cert" aria-label="Certifications: PMP, Lean Six Sigma, IBM Data Visualization with Python, Google Cloud Generative AI Leader. Opens the certifications list">
       <span class="cert-stage" aria-hidden="true">
         <img class="cert-img on" src="assets/img/certs/badge-pmp.webp" alt="" width="190" height="190"><span class="cert-burst"><i></i></span>
-        <img class="cert-img" src="assets/img/certs/badge-google-genai-leader.webp" alt="" width="190" height="190"><span class="cert-burst"><i></i></span>
         <img class="cert-img" src="assets/img/certs/badge-iassc.webp" alt="" width="190" height="190"><span class="cert-burst"><i></i></span>
         <img class="cert-img" src="assets/img/certs/badge-ibm-data-visualization-python.webp" alt="" width="190" height="190"><span class="cert-burst"><i></i></span>
+        <img class="cert-img" src="assets/img/certs/badge-google-genai-leader.webp" alt="" width="190" height="190"><span class="cert-burst"><i></i></span>
       </span>
     </a>
       <div class="cert-nav">
@@ -759,7 +756,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         <button type="button" class="cert-arrow cert-next" aria-label="Next certification"><svg viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l8 8-8 8"/></svg></button>
       </div>
     </div>
-    <span class="pulse-upd proj-head">Projects</span>
+    <span class="pulse-upd proj-head">Ongoing Projects</span>
     <div class="pulse-grid" id="pulse-grid" role="list" data-static="1">
       <a class="pulse-tile proj-tile" role="listitem" href="https://punch-k.github.io/SCOPSim/"><span class="pulse-val proj-name">SCOPSim</span><span class="proj-logo"><img src="assets/img/logos/projects/scopsim.svg" alt="" width="46" height="46" loading="lazy"></span><span class="pulse-meta">Run a supply chain network for 12 weeks</span></a>
       <a class="pulse-tile proj-tile" role="listitem" href="https://punch-k.github.io/FinSTR-app/" target="_blank" rel="noopener noreferrer"><span class="pulse-val proj-name">FinSTR</span><span class="proj-logo"><img src="assets/img/logos/projects/finstr.png" alt="" width="46" height="46" loading="lazy"></span><span class="pulse-meta">Free S&amp;P 500 screener, maps and signals</span></a>
@@ -1411,7 +1408,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     </div>
   </div>
   <!-- Skills rows: five straight rows (one per category) glide sideways, alternate rows the other way; the word passing the middle
-       lights up. The section pins while the camera starts close on the first row, pulls back to all five, then closes in on the last.
+       lights up. As the box scrolls up the screen, the camera starts close on the first row, pulls back to all five, then closes in on the last.
        Scrolling nudges the rows; hovering a row pauses it. Edit skills here and in the sr-only list below. Own code on GSAP. -->
   <div class="sk-orbit" aria-hidden="true"><div class="sk-stack">
     <div class="sk-ring" data-cat="Supply Chain"><div class="sk-drum"><span class="sk-item">S&amp;OP</span><span class="sk-item">Demand Forecasting</span><span class="sk-item">Inventory Optimization</span><span class="sk-item">Safety Stock &amp; OTIF</span><span class="sk-item">Capacity Planning</span><span class="sk-item">JIT Delivery Models</span><span class="sk-item">Reverse Logistics</span><span class="sk-item">Network Design</span><span class="sk-item">Lean Operations</span><span class="sk-item">Process Mapping</span><span class="sk-item">S&amp;OP</span><span class="sk-item">Demand Forecasting</span><span class="sk-item">Inventory Optimization</span><span class="sk-item">Safety Stock &amp; OTIF</span><span class="sk-item">Capacity Planning</span><span class="sk-item">JIT Delivery Models</span><span class="sk-item">Reverse Logistics</span><span class="sk-item">Network Design</span><span class="sk-item">Lean Operations</span><span class="sk-item">Process Mapping</span></div></div>
@@ -1579,6 +1576,10 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="assets/js/script.js?v=4"></script>
+<script>
+/* No loading screen: mark the page loaded and run the hero entrance once the first frame has painted (so the words still slide in) */
+requestAnimationFrame(function () { requestAnimationFrame(function () { document.body.classList.add('loaded'); if (typeof revealHero === 'function') revealHero(); }); });
+</script>
 <script>
 /* Supply Chain Pulse: renders data/pulse.json (refreshed every 6h by a GitHub Action). Hides itself if the data is missing. */
 (function () {
@@ -1755,8 +1756,8 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 </script>
 <script>
 /* Skills rows. Each row holds its skills twice so it can loop without a seam; rows glide at reading speed, alternate rows the other way.
-   The word nearest the middle lights up. Scrolling nudges the rows, hovering a row slows it to a stop. The section pins while the camera
-   (scale, height, row brightness) moves: close on the first row, back to all five, close on the last. */
+   The word nearest the middle lights up. Scrolling nudges the rows, hovering a row slows it to a stop. As the box scrolls up the screen the camera
+   (scale, height, row brightness) moves: close on the first row as it enters, all five mid-screen, close on the last as it leaves. */
 (function () {
   var stage = document.querySelector('.sk-orbit'); if (!stage) return;
   var stack = stage.querySelector('.sk-stack'), nav = document.getElementById('mainnav');
@@ -1768,21 +1769,22 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   });
   var cam = { s: 1, y: 0, d0: 1, d1: 1, d2: 1, d3: 1, d4: 1 }, S = {}, SPEED = 36;
   function layout() {
-    var vh = stage.clientHeight, top = nav ? nav.offsetHeight : 0, avail = vh - top, phone = window.innerWidth <= 900;
-    var sp = phone ? 54 : 84;
+    var top = nav ? nav.offsetHeight : 0, avail = window.innerHeight - top, phone = window.innerWidth <= 900;
+    var sp = phone ? 54 : 84, pad = 14, n = D.length;
     SPEED = phone ? 26 : 36;   /* px per second at close-up size */
     D.forEach(function (d, k) {
       d.W = d.track.scrollWidth / 2;                                       /* one copy of the row, gap included */
       d.mid = d.items.map(function (e) { return e.offsetLeft + e.offsetWidth / 2; });
       d.half = d.items.map(function (e) { return e.offsetWidth / 2; });
-      d.y = (k - (D.length - 1) / 2) * sp;
+      d.y = (k - (n - 1) / 2) * sp;
       d.el.style.transform = 'translate3d(0,' + d.y + 'px,0)';
       d.track.style.top = (-d.items[0].offsetHeight / 2) + 'px';
     });
-    var tall = (D.length - 1) * sp + (phone ? 40 : 60);
-    var out = Math.min(phone ? 0.62 : 0.8, (avail * 0.86) / tall);
-    var mid = top / 2;
-    S = { out: out, y0: mid - D[0].y, yOut: mid, yN: mid - D[D.length - 1].y };
+    var ih = D[0].items[0].offsetHeight, tall = (n - 1) * sp + ih;
+    var out = Math.min(phone ? 0.62 : 0.8, (avail * 0.8 - 2 * pad) / tall);
+    var H = Math.round(tall * out + 2 * pad); stage.style.height = H + 'px';   /* the box fits the pulled-back view exactly */
+    var edge = H / 2 - pad - ih / 2;   /* where a row's centre sits when it rests against the top or bottom of the box */
+    S = { out: out, y0: -edge - D[0].y, yOut: 0, yN: edge - D[n - 1].y };   /* close-ups: first row at the top, last row at the bottom */
   }
   function render() {
     stack.style.transform = 'translate3d(0,' + cam.y + 'px,0) scale(' + cam.s + ')';
@@ -1798,19 +1800,19 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   }
   layout();
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined' || reduce) {   /* still: the pulled-back view, rows not moving */
-    var still = function () { stage.style.height = window.innerHeight + 'px'; layout(); cam.s = S.out; cam.y = 0; render();
-      stage.style.height = Math.round(((D.length - 1) * (window.innerWidth <= 900 ? 54 : 84) + 90) * S.out + 40) + 'px'; };
+    var still = function () { layout(); cam.s = S.out; cam.y = 0; render(); };
     still(); window.addEventListener('resize', still); if (document.fonts && document.fonts.ready) document.fonts.ready.then(still);
     return;
   }
   gsap.registerPlugin(ScrollTrigger);
   var DIM = 0.22;
-  gsap.timeline({ scrollTrigger: { trigger: stage, start: 'top top', end: '+=170%', pin: true, scrub: 0.6, anticipatePin: 1, invalidateOnRefresh: true, onRefreshInit: layout } })
+  gsap.timeline({ scrollTrigger: { trigger: stage, start: 'top bottom', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true, onRefreshInit: layout } })
     .fromTo(cam, { s: 1, y: function () { return S.y0; }, d0: 1, d1: DIM, d2: DIM, d3: DIM, d4: DIM },
-                 { s: 1, y: function () { return S.y0; }, d0: 1, d1: DIM, d2: DIM, d3: DIM, d4: DIM, duration: 0.6, ease: 'none' })            /* close on the first row */
-    .to(cam, { s: function () { return S.out; }, y: function () { return S.yOut; }, d0: 1, d1: 1, d2: 1, d3: 1, d4: 1, duration: 1.4, ease: 'power2.inOut' })   /* pull back to all five */
-    .to(cam, { duration: 1.1, ease: 'none' })
-    .to(cam, { s: 1, y: function () { return S.yN; }, d0: DIM, d1: DIM, d2: DIM, d3: DIM, d4: 1, duration: 1.2, ease: 'power2.inOut' });    /* close on the last row */
+                 { s: 1, y: function () { return S.y0; }, d0: 1, d1: DIM, d2: DIM, d3: DIM, d4: DIM, duration: 0.3, ease: 'none' })            /* close on the first row */
+    .to(cam, { s: function () { return S.out; }, y: function () { return S.yOut; }, d0: 1, d1: 1, d2: 1, d3: 1, d4: 1, duration: 1.2, ease: 'power2.inOut' })   /* pull back to all five */
+    .to(cam, { duration: 1.6, ease: 'none' })   /* all five rows while the box crosses the middle of the screen */
+    .to(cam, { s: 1, y: function () { return S.yN; }, d0: DIM, d1: DIM, d2: DIM, d3: DIM, d4: 1, duration: 1.2, ease: 'power2.inOut' })
+    .to(cam, { duration: 0.3, ease: 'none' });    /* close on the last row */
   var last = performance.now(), lastY = window.scrollY, on = false;
   function frame(t) {
     var dt = Math.min(0.064, (t - last) / 1000); last = t;
@@ -1900,7 +1902,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   <div class="wk-panel">
     <header class="wk-head">
       <div>
-        <h2 class="wk-title" id="wk-title">Prapanch <em>(Punch)</em> Kokkalemada</h2>
+        <h2 class="wk-title" id="wk-title">P<span class="nf-long">rapa</span><span class="nf-short" aria-hidden="true"></span>nch <span class="wk-last">Kokkalemada</span></h2>
       </div>
       <div class="wk-right">
         <div class="wk-tabs" role="tablist" aria-label="Work sections">
@@ -1938,8 +1940,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
           </li>
           <li class="wk-item"><span class="wk-when"><b>2025</b><i>May – Nov</i></span><span class="wk-logo"><img src="assets/img/logos/six-flags.png" alt="Six Flags logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">MBA Associate, Compliance Audit &amp; Operational Improvement</h4>
-            <span class="wk-org">Six Flags Entertainment Corp.</span>
-            <span class="wk-meta">Sandusky, OH</span>
+            <span class="wk-org wk-org-loc">Six Flags Entertainment Corp.<span class="wk-loc"> <i aria-hidden="true">|</i> Sandusky, OH</span></span>
             <ul class="wk-pts">
               <li>Managed vendor relationships across <b>42 operations</b> and recommended standard operating procedures for the post-merger transition roadmap.</li>
               <li>Recovered <b>~$90K</b> in at-risk revenue from RFP to PO execution with Park Operations, Finance and Order Management.</li>
@@ -1949,8 +1950,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
           </li>
           <li class="wk-item"><span class="wk-when"><b>2024–25</b><i>Aug – May</i></span><span class="wk-logo"><img src="assets/img/logos/msu-burgess.png" alt="Michigan State University logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">Research Lead, Funnel &amp; Drop-off Analysis</h4>
-            <span class="wk-org">Burgess Institute for Entrepreneurship and Innovation</span>
-            <span class="wk-meta">Lansing, MI</span>
+            <span class="wk-org wk-org-loc">Burgess Institute for Entrepreneurship and Innovation<span class="wk-loc"> <i aria-hidden="true">|</i> Lansing, MI</span></span>
             <ul class="wk-pts">
               <li>Helped secure <b>$300K</b> in funding with investor-ready diligence findings and P&amp;L-aligned action items.</li>
               <li>Saved <b>150+ manual hours</b> with an AI-powered n8n workflow that scores ventures on 5 viability frameworks, now used in incubator workshops.</li>
@@ -1963,8 +1963,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
           </li>
           <li class="wk-item"><span class="wk-when"><b>2021–24</b><i>2 roles</i></span><span class="wk-logo"><img src="assets/img/logos/ward-tires.png" alt="Ward Tires logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">Strategic Account Manager, Go-to-Market</h4>
-            <span class="wk-org">Ward Tires Group</span>
-            <span class="wk-meta">Calgary, AB</span>
+            <span class="wk-org wk-org-loc">Ward Tires Group<span class="wk-loc"> <i aria-hidden="true">|</i> Calgary, AB</span></span>
             <ul class="wk-pts">
               <li>Captured <b>6%</b> incremental margin through competitor benchmarking, segmentation and tiered SLA pricing.</li>
               <li>Held <b>98%+ OTIF</b> while lowering cost-to-serve through volume consolidation and network optimization.</li>
@@ -1977,8 +1976,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
           </li>
           <li class="wk-item"><span class="wk-when"><b>2020–21</b><i>Aug – Jun</i></span><span class="wk-logo"><img src="assets/img/logos/fiverr.png" alt="Fiverr logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">Marketing Consultant, E-commerce Growth</h4>
-            <span class="wk-org">Fiverr</span>
-            <span class="wk-meta">Toronto, ON</span>
+            <span class="wk-org wk-org-loc">Fiverr<span class="wk-loc"> <i aria-hidden="true">|</i> Toronto, ON</span></span>
             <ul class="wk-pts">
               <li>Improved CTR by <b>137%</b> by mapping customer journeys in Google Analytics and running 25+ A/B tests.</li>
               <li>Managed catalog listings and ad content across Shopify and Amazon FBA.</li>
@@ -1987,7 +1985,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
           <li class="wk-item wk-edu-item"><span class="wk-when"><b>2020–21</b><i>May – Jan</i></span><span class="wk-logo"><img src="assets/img/logos/scdl.png" alt="Symbiosis logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">Graduate Certificate, Sales, Distribution &amp; Marketing Operations</h4>
             <span class="wk-org">Symbiosis Centre for Distance Learning</span>
-            <span class="wk-meta"><em class="wk-kind">Education</em>Distance learning</span>
+            <span class="wk-meta"><em class="wk-kind">Education</em>Remote</span>
           </li>
           <li class="wk-item wk-edu-item"><span class="wk-when"><b>2020</b><i>May</i></span><span class="wk-logo"><img src="assets/img/logos/nie.png" alt="The National Institute of Engineering logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">Bachelor of Engineering, Civil Engineering</h4>
