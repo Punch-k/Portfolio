@@ -101,7 +101,7 @@
   <meta property="og:image" content="https://punch-k.github.io/Portfolio/assets/img/site/share-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Headshot beside the line Supply Chain Program Manager, Procurement, S&amp;OP; MBA, Michigan State; PMP; Lean Six Sigma">
+  <meta property="og:image:alt" content="Headshot beside the line Supply Chain Program Manager, S&amp;OP; MBA, Michigan State; PMP; Lean Six Sigma">
   <meta property="og:url" content="https://punch-k.github.io/Portfolio/">
   <meta property="og:type" content="website">
   
@@ -109,7 +109,7 @@
   <meta name="twitter:title" content="Prapanch Kokkalemada | Supply Chain &amp; Procurement Portfolio">
   <meta name="twitter:description" content="Supply chain program manager for S&amp;OP, strategic sourcing and procurement. Michigan State MBA and PMP. Case studies and tools with quantified results.">
   <meta name="twitter:image" content="https://punch-k.github.io/Portfolio/assets/img/site/share-card.jpg">
-  <meta name="twitter:image:alt" content="Headshot beside the line Supply Chain Program Manager, Procurement, S&amp;OP; MBA, Michigan State; PMP; Lean Six Sigma">
+  <meta name="twitter:image:alt" content="Headshot beside the line Supply Chain Program Manager, S&amp;OP; MBA, Michigan State; PMP; Lean Six Sigma">
 
  
   <!-- ── Fonts: preconnect first, then stylesheet ───────── -->
@@ -580,10 +580,11 @@
 .wk-item:last-child { padding-bottom: .25rem; }
 .wk-logo { position: absolute; left: -23px; top: -.15rem; width: 46px; height: 46px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 0 0 4px var(--bg2), 0 0 0 5px rgba(201,168,76,.45); overflow: hidden; }
 .wk-logo img { width: 72%; height: 72%; object-fit: contain; }
+.wk-logo-mono { font-family: var(--display); font-weight: 700; font-size: .78rem; letter-spacing: .02em; color: #14161a; }   /* no logo file: initials on the white disc */
 .wk-role { font-family: var(--display); font-weight: 500; font-size: 1.3rem; line-height: 1.25; color: var(--fg); margin: 0 0 .3rem; }
 .wk-org { display: block; font-family: var(--sans); font-size: .82rem; color: var(--gold); margin-bottom: .15rem; }
 .wk-meta { display: block; font-family: var(--sans); font-size: .72rem; letter-spacing: .06em; color: var(--muted); margin-bottom: .75rem; }
-.wk-org-loc { margin-bottom: .75rem; }   /* jobs: location sits on the company line, so this line takes the gap before the bullets */
+.wk-org-loc { margin-bottom: .75rem; }   /* jobs: location sits on the company line */
 .wk-loc { color: var(--muted); }
 .wk-loc i { font-style: normal; color: rgba(201,168,76,.55); margin: 0 .15rem; }
 .wk-pts { margin: 0; padding: 0; list-style: none; }
@@ -648,6 +649,23 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 @media (min-width: 701px) and (max-width: 999px) { .wk-right { flex-basis: 100%; margin-left: 0; } }
 .wk-close { position: absolute; top: 1.4rem; right: 1.6rem; z-index: 3; background: var(--bg2); }
 @media (max-width: 700px) { .wk-head { padding-right: 1.25rem; } .wk-close { top: 1.1rem; right: 1.1rem; } }
+/* Minimal header (tablet and desktop): one "Timeline" label, text tabs with a thin gold underline, smaller name and panel;
+   the close button sits in the tab row, so it centres with the tabs */
+@media (min-width: 701px) {
+  .wk-panel { width: min(900px, 100%); height: min(84vh, 740px); }
+  .wk-head { padding: 1.15rem 1.75rem .95rem; gap: .6rem 1rem; border-bottom: 1px solid var(--line); }
+  .wk-title { font-size: 1.55rem; }
+  .wk-right { display: flex; align-items: center; gap: 1.2rem; flex-basis: auto; margin-left: auto; }   /* one row from 701px: name left, tabs + close right */
+  .wk-tabs { gap: 1.4rem; padding: 0; border: 0; border-radius: 0; background: none; }
+  .wk-tab { padding: .4rem 0; font-size: .62rem; letter-spacing: .14em; border-radius: 0; background: none; box-shadow: inset 0 -1px 0 transparent; }
+  .wk-tab[aria-selected="true"] { color: var(--fg); background: none; box-shadow: inset 0 -1px 0 var(--gold); }
+  .wk-li, .wk-li:hover { padding: .4rem 0; margin-left: 0; box-shadow: none; }
+  .wk-li svg { width: 15px; height: 15px; }
+  .wk-close { position: static; width: 32px; height: 32px; }
+  .wk-close svg { width: 12px; height: 12px; }
+  .wk-body { padding: 1.5rem 1.75rem 2.2rem; }
+  .wk-role { font-size: 1.2rem; }
+}
 
 
 /* Combined timeline: dates sit on the line, left of each logo */
@@ -743,7 +761,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <section id="section-intro" aria-label="Hero">
   <div id="hero-bg" role="img" aria-label="MSU Spartan Stadium"></div>
   <div class="hero-content">
-    <h1 class="hero-role" id="h-role">Supply Chain Program Manager, <br class="role-br">Procurement, S&amp;OP</h1>
+    <h1 class="hero-role" id="h-role">Supply Chain Program Manager, S&amp;OP</h1>
     <p class="hero-hl" id="h-hl">
       <span class="line-mask">
         <span class="word" style="transition-delay:.2s">Product</span>&nbsp;<span class="word hl-x" style="transition-delay:.3s">x</span>&nbsp;<span class="word" style="transition-delay:.4s">Project</span>
@@ -1986,7 +2004,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
 })();
 
 </script>
-<!-- "View My Work" overlay: Experience + Certifications. Opened by any element with [data-wk-open]. -->
+<!-- "View My Work" overlay: Timeline + Certifications. Opened by any element with [data-wk-open]. -->
 <div class="wk" id="wk" role="dialog" aria-modal="true" aria-labelledby="wk-title" aria-hidden="true">
   <div class="wk-scrim" data-wk-close></div>
   <div class="wk-panel">
@@ -1996,7 +2014,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
       </div>
       <div class="wk-right">
         <div class="wk-tabs" role="tablist" aria-label="Work sections">
-          <button class="wk-tab" role="tab" id="wk-t-exp" aria-controls="wk-exp" aria-selected="true"><span class="wk-full">Experience &amp; Education</span><span class="wk-short">Timeline</span></button>
+          <button class="wk-tab" role="tab" id="wk-t-exp" aria-controls="wk-exp" aria-selected="true">Timeline</button>
           <button class="wk-tab" role="tab" id="wk-t-cert" aria-controls="wk-cert" aria-selected="false" tabindex="-1">Certifications</button>
           <a class="wk-tab wk-li" href="https://www.linkedin.com/in/prapanchkokkalemada/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21H9z"/></svg></a>
         </div>
@@ -2012,14 +2030,14 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
       <!-- EXPERIENCE & EDUCATION: one timeline, newest first. .wk-when = dates on the line; .wk-edu-item = school. Photos are .wk-snap buttons (assets/img/education/NAME.webp + NAME-full.webp). -->
       <section class="wk-pane" id="wk-exp" role="tabpanel" aria-labelledby="wk-t-exp">
         <ol class="wk-tl">
+          <li class="wk-item"><span class="wk-when"><b>2026</b><i>Jul – Present</i></span><span class="wk-logo wk-logo-mono" aria-hidden="true">BME</span>
+            <h4 class="wk-role">Product Manager</h4>
+            <span class="wk-org wk-org-loc">Bright Mind Enrichment<span class="wk-loc"> <i aria-hidden="true">|</i> Atlanta, GA</span></span>
+          </li>
           <li class="wk-item wk-edu-item"><span class="wk-when"><b>2026</b><i>May</i></span><span class="wk-logo"><img src="assets/img/logos/msu-broad.png" alt="Michigan State University Broad College of Business logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">MBA, Supply Chain Management &amp; Marketing</h4>
             <span class="wk-org">Michigan State University · Eli Broad College of Business</span>
             <span class="wk-meta"><em class="wk-kind">Education</em>East Lansing, MI</span>
-            <span class="wk-sub">Beyond the classroom</span>
-            <ul class="wk-pts">
-              <li><b>Secretary</b>, Graduate Supply Chain Management Association (GSCMA)</li>
-            </ul>
             <div class="wk-snaps" aria-label="Photos">
               <button type="button" class="wk-snap" style="--r:-5deg" data-full="assets/img/education/msu-ambassador-full.webp" data-cap="Day 1, Global Student Ambassador"><img src="assets/img/education/msu-ambassador.webp" alt="Day 1, Global Student Ambassador" loading="lazy" width="160" height="160"><span>Student Ambassador</span></button>
               <button type="button" class="wk-snap" style="--r:3deg" data-full="assets/img/education/msu-consulting-talk-full.webp" data-cap="Product Dev - Engagement"><img src="assets/img/education/msu-consulting-talk.webp" alt="Product Dev - Engagement" loading="lazy" width="160" height="160"><span class="wk-cap2">Product Dev - Engagement</span></button>
@@ -2031,20 +2049,10 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
           <li class="wk-item"><span class="wk-when"><b>2025</b><i>May – Nov</i></span><span class="wk-logo"><img src="assets/img/logos/six-flags.png" alt="Six Flags logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">MBA Associate, Compliance Audit &amp; Operational Improvement</h4>
             <span class="wk-org wk-org-loc">Six Flags Entertainment Corp.<span class="wk-loc"> <i aria-hidden="true">|</i> Sandusky, OH</span></span>
-            <ul class="wk-pts">
-              <li>Managed vendor relationships across <b>42 operations</b> and recommended standard operating procedures for the post-merger transition roadmap.</li>
-              <li>Recovered <b>~$90K</b> in at-risk revenue from RFP to PO execution with Park Operations, Finance and Order Management.</li>
-              <li>Cut corporate reporting lag by <b>60%</b> (121 manual audit hours a year) with SQL-to-Power BI dashboards for forecasts, vendor performance and capacity.</li>
-              <li>Lifted CSAT from <b>80% to 86%</b> by tuning queue thresholds, merchandising and staff scheduling from in-app feedback.</li>
-            </ul>
           </li>
           <li class="wk-item"><span class="wk-when"><b>2024–25</b><i>Aug – May</i></span><span class="wk-logo"><img src="assets/img/logos/msu-burgess.png" alt="Michigan State University logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">Research Lead, Funnel &amp; Drop-off Analysis</h4>
             <span class="wk-org wk-org-loc">Burgess Institute for Entrepreneurship and Innovation<span class="wk-loc"> <i aria-hidden="true">|</i> Lansing, MI</span></span>
-            <ul class="wk-pts">
-              <li>Helped secure <b>$300K</b> in funding with investor-ready diligence findings and P&amp;L-aligned action items.</li>
-              <li>Saved <b>150+ manual hours</b> with an AI-powered n8n workflow that scores ventures on 5 viability frameworks, now used in incubator workshops.</li>
-            </ul>
           </li>
           <li class="wk-item wk-edu-item"><span class="wk-when"><b>2024</b><i>Nov</i></span><span class="wk-logo"><img src="assets/img/logos/mitx.png" alt="MIT logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">MicroMasters Program in Supply Chain Management</h4>
@@ -2054,23 +2062,11 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
           <li class="wk-item"><span class="wk-when"><b>2021–24</b><i>2 roles</i></span><span class="wk-logo"><img src="assets/img/logos/ward-tires.png" alt="Ward Tires logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">Strategic Account Manager, Go-to-Market</h4>
             <span class="wk-org wk-org-loc">Ward Tires Group<span class="wk-loc"> <i aria-hidden="true">|</i> Calgary, AB</span></span>
-            <ul class="wk-pts">
-              <li>Captured <b>6%</b> incremental margin through competitor benchmarking, segmentation and tiered SLA pricing.</li>
-              <li>Held <b>98%+ OTIF</b> while lowering cost-to-serve through volume consolidation and network optimization.</li>
-            </ul>
             <span class="wk-sub">Earlier at Ward Tires · Sales and Operations · Jul 2021 – Jan 2023</span>
-            <ul class="wk-pts">
-              <li>Generated <b>$2.5M</b> in annual sales leading a 35-person team across 300+ accounts.</li>
-              <li>Reached a <b>95%</b> renewal rate through demand forecasting and in-stock monitoring.</li>
-            </ul>
           </li>
           <li class="wk-item"><span class="wk-when"><b>2020–21</b><i>Aug – Jun</i></span><span class="wk-logo"><img src="assets/img/logos/fiverr.png" alt="Fiverr logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">Marketing Consultant, E-commerce Growth</h4>
             <span class="wk-org wk-org-loc">Fiverr<span class="wk-loc"> <i aria-hidden="true">|</i> Toronto, ON</span></span>
-            <ul class="wk-pts">
-              <li>Improved CTR by <b>137%</b> by mapping customer journeys in Google Analytics and running 25+ A/B tests.</li>
-              <li>Managed catalog listings and ad content across Shopify and Amazon FBA.</li>
-            </ul>
           </li>
           <li class="wk-item wk-edu-item"><span class="wk-when"><b>2020–21</b><i>May – Jan</i></span><span class="wk-logo"><img src="assets/img/logos/scdl.png" alt="Symbiosis logo" width="64" height="64" loading="lazy"></span>
             <h4 class="wk-role">Graduate Certificate, Sales, Distribution &amp; Marketing Operations</h4>
