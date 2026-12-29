@@ -157,8 +157,10 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 .nav-logo span { color: var(--gold); }
 /* Tagline under the name in the header (all pages) */
 .nav-logo { display: inline-block; line-height: 1.1; }
-.nav-logo .nav-tag { display: block; margin-top: .2rem; font-family: var(--sans, 'DM Sans', sans-serif); font-size: .5rem; font-weight: 400; letter-spacing: .16em !important; color: rgba(201,168,76,.85); white-space: nowrap; text-align: left; }
-@media (max-width: 600px) { .nav-logo .nav-tag { font-size: .4rem; letter-spacing: .1em !important; margin-top: .2rem; } }
+.nav-logo .nav-tag { display: block; margin-top: .3rem; font-family: var(--sans, 'DM Sans', sans-serif); font-size: .58rem; font-weight: 500; letter-spacing: .16em !important; line-height: 1.5; color: var(--gold); white-space: nowrap; text-align: left; }   /* same size as Scroll to Explore */
+.nav-logo .tag-br { display: none; }
+@media (max-width: 600px) { .nav-logo .nav-tag { letter-spacing: .12em !important; } .nav-logo .tag-br { display: inline; } }   /* phones: two lines, break after the comma */
+@media (min-width: 901px) and (max-width: 1023px) { .nav-logo .tag-br { display: inline; } }   /* small laptops: two lines too, so the menu links keep one row */
 /* First name morphs PRAPANCH -> PUNCH -> PRAPANCH in place: RAPA folds away as U opens, and KOKKALEMADA follows (8s loop, CSS only) */
 .nav-logo .nav-first { color: inherit; white-space: nowrap; }
 .nav-logo .nav-first b { display: inline-block; vertical-align: top; overflow: hidden; font-weight: inherit; }

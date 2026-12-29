@@ -139,7 +139,7 @@
     .pk-nav a::after { content: ''; position: absolute; left: 0; bottom: -3px; width: 0; height: 1px; background: #C9A84C; transition: width .3s; }
     .pk-nav a:hover { color: #15171C; } .pk-nav a:hover::after { width: 100%; }
     @media (max-width: 900px) { .pk-nav { display: none; } }
-    @media (max-width: 1100px) { .pk-bar .pk-logo small { display: none; } .pk-nav { gap: 1.5rem; margin-right: 1.5rem; } }   /* 901-1100px: header stays on one row */
+    @media (max-width: 1100px) { .pk-bar .pk-logo .tag-br { display: inline; } .pk-nav { gap: 1.5rem; margin-right: 1.5rem; } }   /* 901-1100px: tagline on two lines so the header stays on one row */
     .pk-nav a { white-space: nowrap; }
     /* Resources menu, same items as the site header, in this page's light style */
     .pk-nav .nav-dd { position: relative; }
@@ -164,12 +164,15 @@
     .pk-bar { position: sticky; top: 0; z-index: 60; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem clamp(1rem, 4vw, 2.5rem); background: #FFFFFF; border-bottom: 1px solid #E8E4DA; }
     .pk-logo { text-decoration: none; color: #15171C; font-family: 'EB Garamond', Georgia, serif; font-weight: 700; font-size: 1.05rem; letter-spacing: .05em; text-transform: uppercase; line-height: 1.1; }
     .pk-logo span { color: #C9A84C; }
-    .pk-logo small { display: block; margin-top: .2rem; font-family: 'DM Sans', sans-serif; font-weight: 400; font-size: .5rem; letter-spacing: .16em; color: #9C7C22; }
+    .pk-logo small { display: block; margin-top: .3rem; font-family: 'DM Sans', sans-serif; font-weight: 500; font-size: .58rem; letter-spacing: .16em; line-height: 1.5; color: #9C7C22; white-space: nowrap; }   /* same tagline and size as the other pages' headers */
+    .pk-logo .tag-br { display: none; }
     .pk-back { font-family: 'DM Sans', sans-serif; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: #15171C; text-decoration: none; border: 1px solid #E8E4DA; padding: .45rem .9rem; border-radius: 4px; white-space: nowrap; }
     .pk-back:hover { border-color: #C9A84C; color: #9C7C22; }
     .pk-foot { border-top: 1px solid #E8E4DA; padding: 1.6rem clamp(1rem, 4vw, 2.5rem); font-family: 'DM Sans', sans-serif; font-size: .78rem; color: #5b5f66; display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; justify-content: space-between; }
     .pk-foot a { color: #9C7C22; }
-    @media (max-width: 600px) { .pk-logo small { display: none; } .pk-logo { font-size: .9rem; } }
+    @media (max-width: 600px) { .pk-logo small { letter-spacing: .12em; } .pk-logo .tag-br { display: inline; } .pk-logo { font-size: .9rem; } }   /* phones: two lines, like the other pages */
+    @media (max-width: 480px) { .pk-logo small { letter-spacing: .06em; } .pk-back { font-size: .62rem; letter-spacing: .08em; padding: .4rem .6rem; } }   /* small phones: compact Let's Connect so the tagline fits beside it */
+    @media (max-width: 359px) { .pk-bar { gap: .6rem; padding-left: 12px; padding-right: 12px; } }
     /* Phones: long inline formulas scroll within their own line instead of widening the page */
     @media (max-width: 760px) { .katex { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; } html, body { overflow-x: clip; } }
     :root {
@@ -280,7 +283,7 @@
 </head>
 <body class="bg-paper text-navy-900 dark:bg-navy-950 dark:text-slate-100 antialiased transition-colors duration-200">
 <header class="pk-bar">
-  <a class="pk-logo" href="index.html">Prapanch <span>Kokkalemada</span><small>Operations &amp; Strategy · Category Performance · Supply Planning</small></a>
+  <a class="pk-logo" href="index.html">Prapanch <span>Kokkalemada</span><small>Supply Chain Transformation,<br class="tag-br"> S&amp;OP Operational Excellence</small></a>
   <ul class="pk-nav">
     <li><a href="index.html#section-intro">About</a></li>
     <li><a href="index.html#section-cases">Case Studies</a></li>

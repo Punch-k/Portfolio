@@ -118,9 +118,9 @@
   <!-- ── Fonts: preconnect first, then stylesheet ───────── -->
  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Buenard:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
    <!-- ── Stylesheet ────────────────────────────────────── -->
-  <link rel="stylesheet" href="assets/css/style.css?v=22">
+  <link rel="stylesheet" href="assets/css/style.css?v=23">
   <style>
     /* Homepage gold matches the logo (#d3982a); hover uses the logo's lighter highlight. */
     :root { --gold: #d3982a; --gold-hover: #e3a42d; }
@@ -152,24 +152,20 @@
     #scrub-text { font-size: clamp(1.1rem, 2.75vw, 2.125rem); text-wrap: pretty; }
     @media (max-width: 900px) { #h-sub { margin-bottom: .6rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
-    .hero-hl { font-size: clamp(2.5rem, 5.5vw, 5rem); margin-bottom: 1.3rem; font-family: var(--display); }   /* Product x Project matches the Real Cases. heading: same size, bold, title case */
-    .hero-role { font-family: var(--sans); font-size: .58rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; line-height: 1.5; color: var(--gold); margin: 0 0 1rem; max-width: 36em; }   /* the h1: the role recruiters search for; same size as "Scroll to Explore" */
+    .hero-hl { font-size: clamp(2.5rem, 5.5vw, 5rem); margin: 0 0 1.3rem; font-family: var(--display); font-weight: inherit; }   /* the page h1 (browser h1 margin and bold reset); same size as the Real Cases. heading */
     .hero-creds { font-family: var(--sans); font-size: .74rem; letter-spacing: .05em; line-height: 1.7; color: rgba(237,233,224,.62); max-width: 700px; margin: 0; opacity: 0; transform: translateY(14px); transition: opacity .7s .95s, transform .7s .95s var(--ease); }
     .hero-creds.show { opacity: 1; transform: none; }
     .hero-creds i { font-style: normal; color: rgba(211,152,42,.75); margin: 0 .1rem 0 .45rem; }
-    @media (min-width: 901px) { .hero-role { max-width: none; } }
     .hero-creds > span { white-space: nowrap; }
-    .role-br { display: none; }
-    @media (max-width: 900px) { .role-br { display: inline; } }   /* tablets and phones: break after the comma so S&OP Operational Excellence stays together */
-    @media (max-width: 600px) { .role-br { display: inline; } .hero-role { letter-spacing: .12em; margin-bottom: .75rem; } .hero-creds { font-size: .68rem; } }
+    @media (max-width: 600px) { .hero-creds { font-size: .68rem; } }
     @media (prefers-reduced-motion: reduce) { .hero-hl .word, .hero-sub, .hero-creds, .hero-actions { transform: none; opacity: 1; transition: none; } }   /* EB Garamond, like the section headings */
-    .hero-hl > .line-mask { font-weight: 700; }   /* bold like the section headings; Value Creation (em) keeps its light italic */
+    .hero-hl > .line-mask { font-family: 'Buenard', Georgia, serif; font-weight: 700; }   /* Product x Project in Buenard Bold; Value Creation (em) keeps its Garamond italic */
     .hero-hl em { font-size: clamp(2.6rem, 7.2vw, 6.6rem); }   /* Value Creation keeps the old headline size; only PRODUCT x PROJECT is halved */
     @media (min-width: 901px) { .hero-hl em { font-size: clamp(2.6rem, 5.6vw, 6.6rem); } }
     @media (min-width: 1200px) { .hero-hl em { font-size: clamp(2.6rem, 6.1vw, 5.6rem); } }
     @media (max-width: 600px) { .hero-hl em { font-size: min(2.6rem, calc((100vw - 84px) / 10.7)); } }
-    @media (max-width: 600px) { .hero-hl { font-size: min(2.5rem, calc((100vw - 64px) / 7.7)); } }
-    @media (min-width: 901px) { .hero-hl { font-size: clamp(2.625rem, 5.775vw, 5.25rem); } }   /* desktop: Product x Project 5% larger than the Real Cases. heading */   /* phones: heading size, shrinking only if Product x Project would wrap */
+    @media (max-width: 600px) { .hero-hl { font-size: min(2.5rem, calc((100vw - 64px) / 8.0)); } }   /* phones: heading size, shrinking only if Product x Project would wrap */
+    @media (min-width: 901px) { .hero-hl { font-size: clamp(2.625rem, 5.775vw, 5.25rem); } }   /* desktop: Product x Project 5% larger than the Real Cases. heading */
     #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
     /* Skills rows: base sizes are the close-up; the pulled-back view scales the whole stack down, so type stays crisp */
@@ -771,7 +767,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 
 <!-- ── MAIN NAV ──────────────────────────────────────── -->
 <nav id="mainnav" role="navigation" aria-label="Primary navigation">
-    <a class="nav-logo" href="#" aria-label="Prapanch Kokkalemada"><span class="nav-first">P<b class="nf-long">RAPA</b><b class="nf-short" aria-hidden="true"></b>NCH</span> <span>KOKKALEMADA</span></a>
+    <a class="nav-logo" href="#" aria-label="Prapanch Kokkalemada"><span class="nav-first">P<b class="nf-long">RAPA</b><b class="nf-short" aria-hidden="true"></b>NCH</span> <span>KOKKALEMADA</span><span class="nav-tag">Supply Chain Transformation,<br class="tag-br"> S&amp;OP Operational Excellence</span></a>
     <ul class="nav-links">
         <li><a href="#section-intro">About</a></li>
         <li><a href="#section-cases">Case Studies</a></li>
@@ -794,15 +790,14 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <section id="section-intro" aria-label="Hero">
   <div id="hero-bg" role="img" aria-label="MSU Spartan Stadium"></div>
   <div class="hero-content">
-    <h1 class="hero-role" id="h-role">Supply Chain Transformation,<br class="role-br"> S&amp;OP Operational Excellence</h1>
-    <p class="hero-hl" id="h-hl">
+    <h1 class="hero-hl" id="h-hl">
       <span class="line-mask">
         <span class="word" style="transition-delay:.2s">Product</span>&nbsp;<span class="word hl-x" style="transition-delay:.3s">x</span>&nbsp;<span class="word" style="transition-delay:.4s">Project</span>
       </span>
       <em><span class="line-mask">
         <span class="word" style="transition-delay:.5s">Value</span>&nbsp;<span class="word" style="transition-delay:.7s">Creation</span>
       </span></em>
-    </p>
+    </h1>
     <p class="hero-sub" id="h-sub">
       <span class="hi-wave" aria-hidden="true">&#128075;</span> Hi, I’m Prapanch, or Punch for short. Engineer at heart, and love optimizing for performance. My five-plus years of experience spans project management, automotive supplier relations and enterprise compliance, with a steady focus on operational excellence and risk.
     </p>
@@ -852,7 +847,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
 }); });
 </script>
 <script>
-/* Hero layout (desktop): the whole block (headline to Scroll to Explore) moves up so the role line's capitals start level
+/* Hero layout (desktop): the whole block (headline to Scroll to Explore) moves up so the headline's capitals start level
    with the top of my head in the stadium photo. The certifications + projects stack follows it: badge top on the headline's
    capitals, badge sized so "Projects" sits where the paragraph would naturally start; then the paragraph, buttons and
    Scroll to Explore move down (headline fixed) so the paragraph's first line starts level with the top of the SCOPSim box. */
@@ -869,7 +864,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
     if (!fa || !m.actualBoundingBoxAscent) return 0;
     return (isNaN(lh) ? 0 : (lh - fa - fd) / 2) + fa - m.actualBoundingBoxAscent + (parseFloat(cs.paddingTop) || 0);
   }
-  var stage = ps.querySelector('.cert-stage'), first = document.getElementById('h-role') || hl.querySelector('.line-mask') || hl,
+  var stage = ps.querySelector('.cert-stage'), first = hl.querySelector('.line-mask') || hl,
       sub = document.getElementById('h-sub'), label = ps.querySelector('.proj-head'), tile = ps.querySelector('.proj-tile');
   function headTop() {   /* top of the head in section coordinates, before any scroll parallax */
     var W = bg.offsetWidth, H = bg.offsetHeight, k = Math.max(W, H) / IMG, y = (H - IMG * k) / 2 + HEAD_Y * k;
