@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:04+00:00",
+ "updated": "2026-12-29T19:57+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -7,10 +7,10 @@
    "unit": "ships / day",
    "note": "Ships through Suez per day (7-day average), Asia-Europe trade route",
    "freq": "daily",
-   "value": 43.0,
+   "value": 45.0,
    "dec": 0,
-   "date": "2026-12-20",
-   "yoy_pct": 4.2,
+   "date": "2026-12-27",
+   "yoy_pct": 16.4,
    "spark": [
     37.1,
     34.1,
@@ -35,7 +35,7 @@
     40.4,
     43.1,
     45.0,
-    43.9
+    44.1
    ],
    "source": "https://portwatch.imf.org/pages/cb5856222a5b4105adc6ee7e880a1730"
   },
@@ -45,10 +45,10 @@
    "unit": "ships / day",
    "note": "Ships through Panama per day (7-day average), Asia-Americas trade route",
    "freq": "daily",
-   "value": 28.0,
+   "value": 30.0,
    "dec": 0,
-   "date": "2026-12-20",
-   "yoy_pct": -14.6,
+   "date": "2026-12-27",
+   "yoy_pct": 0.5,
    "spark": [
     29.7,
     31.7,
@@ -73,7 +73,7 @@
     28.1,
     27.3,
     27.5,
-    27.9
+    28.3
    ],
    "source": "https://portwatch.imf.org/pages/cb5856222a5b4105adc6ee7e880a1730"
   },
@@ -156,46 +156,46 @@
  ],
  "news": [
   {
-   "title": "CMA CGM expands Finland connectivity through X-Press Feeders slot agreement",
-   "link": "https://container-news.com/cma-cgm-expands-finland-connectivity-through-x-press-feeders-slot-agreement/",
+   "title": "The Southern Tyrrhenian and Ionian Sea Port Authority renews concession at Gioia Tauro",
+   "link": "https://container-news.com/the-southern-tyrrhenian-and-ionian-sea-port-authority-renews-concession-at-gioia-tauro/",
    "source": "Container News",
-   "date": "2026-12-29T04:21:09+00:00"
+   "date": "2026-12-29T19:00:39+00:00"
   },
   {
-   "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
-   "link": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
-   "source": "gCaptain",
-   "date": "2026-12-28T23:51:59+00:00"
-  },
-  {
-   "title": "TIA asks for more time on broker transparency comments",
-   "link": "https://www.freightwaves.com/news/tia-asks-for-more-time-on-broker-transparency-comments",
-   "source": "FreightWaves",
-   "date": "2026-12-28T23:00:00+00:00"
-  },
-  {
-   "title": "CMA CGM, Los Angeles Port to Invest $1B to Expand Container Terminal",
-   "link": "https://www.supplychainbrain.com/logistics/global-gateways/article/16614403/cma-cgm-los-angeles-port-to-invest-1b-to-expand-container-terminal",
+   "title": "Trump Issues Call to Curb Corporate Offshoring",
+   "link": "https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16614429/trump-issues-call-to-curb-corporate-offshoring",
    "source": "SupplyChainBrain",
-   "date": "2026-12-28T20:41:54+00:00"
+   "date": "2026-12-29T18:44:46+00:00"
   },
   {
-   "title": "Norway’s Eitzen hands shipping reins to next generation",
-   "link": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/",
-   "source": "Splash247",
-   "date": "2026-12-28T17:57:07+00:00"
-  },
-  {
-   "title": "NYK Line: new CEO named",
-   "link": "https://theloadstar.com/nyk-line-new-ceo-named/",
-   "source": "The Loadstar",
-   "date": "2026-12-25T08:55:00+00:00"
-  },
-  {
-   "title": "US, China extend trade truce by six months as talks continue",
-   "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+   "title": "UniUni winding down business, owes Gofo over $34M",
+   "link": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
    "source": "Supply Chain Dive",
-   "date": "2026-12-23T21:19:00+00:00"
+   "date": "2026-12-29T18:06:00+00:00"
+  },
+  {
+   "title": "PIL adds to Hudong-Zhonghua newbuild series",
+   "link": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
+   "source": "Splash247",
+   "date": "2026-12-29T16:40:28+00:00"
+  },
+  {
+   "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
+   "link": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/",
+   "source": "gCaptain",
+   "date": "2026-12-29T16:19:50+00:00"
+  },
+  {
+   "title": "Eighteen Months In, English Out-Of-Service Orders Have Parked More Than 38,000 Drivers And A State-By-State Patchwork Decides Who Gets Stopped",
+   "link": "https://www.freightwaves.com/news/eighteen-months-in-english-out-of-service-orders-have-parked-more-than-38000-drivers-and-a-state-by-state-patchwork-decides-who-gets-stopped",
+   "source": "FreightWaves",
+   "date": "2026-12-29T16:04:14+00:00"
+  },
+  {
+   "title": "Rising costs drive opposing trends in the US parcel market",
+   "link": "https://theloadstar.com/rising-costs-drive-opposing-trends-in-the-us-parcel-market/",
+   "source": "The Loadstar",
+   "date": "2026-12-29T10:00:31+00:00"
   },
   {
    "title": "Two ships hit off Basra within two hours",
@@ -204,46 +204,46 @@
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "DynaLiners Shares Index ends 2026 on a positive note",
-   "link": "https://container-news.com/dynaliners-shares-index-ends-2026-on-a-positive-note/",
+   "title": "COSCO and OOCL to launch new China–New Zealand Express service",
+   "link": "https://container-news.com/cosco-and-oocl-to-launch-new-china-new-zealand-express-service/",
    "source": "Container News",
-   "date": "2026-12-29T01:58:40+00:00"
+   "date": "2026-12-29T16:38:57+00:00"
   },
   {
-   "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
-   "link": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/",
-   "source": "gCaptain",
-   "date": "2026-12-28T20:09:24+00:00"
-  },
-  {
-   "title": "Police link truck driver to $1.27M in cargo theft reports across six states",
-   "link": "https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states",
-   "source": "FreightWaves",
-   "date": "2026-12-28T19:42:04+00:00"
-  },
-  {
-   "title": "SignalHire Releases SC Search Activity Data for First Half of 2026",
-   "link": "https://www.supplychainbrain.com/general-scm/article/16614370/signalhire-releases-sc-search-activity-data-for-first-half-of-2026",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-28T17:54:29+00:00"
-  },
-  {
-   "title": "Top Ships cashes in on sole suezmax",
-   "link": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/",
+   "title": "Samudera extends newbuild push with Japanese boxship deal",
+   "link": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
    "source": "Splash247",
-   "date": "2026-12-28T17:15:12+00:00"
+   "date": "2026-12-29T16:35:35+00:00"
   },
   {
-   "title": "Scan Global: The freight market paradox heading into 2027",
-   "link": "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/",
+   "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+   "link": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+   "source": "gCaptain",
+   "date": "2026-12-29T16:08:35+00:00"
+  },
+  {
+   "title": "UPS seeks court order to recover 170K stranded parcels from UniUni",
+   "link": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni",
+   "source": "FreightWaves",
+   "date": "2026-12-29T15:57:20+00:00"
+  },
+  {
+   "title": "Trump's Remarks Raise Concerns in Taiwan Over U.S. Policy Shift",
+   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16614415/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift",
+   "source": "SupplyChainBrain",
+   "date": "2026-12-29T14:47:06+00:00"
+  },
+  {
+   "title": "How shipping lines turned global disruption into pricing power",
+   "link": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/",
    "source": "The Loadstar",
-   "date": "2026-12-25T08:20:37+00:00"
+   "date": "2026-12-29T09:00:38+00:00"
   },
   {
-   "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
-   "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+   "title": "US, China extend trade truce by six months as talks continue",
+   "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
    "source": "Supply Chain Dive",
-   "date": "2026-12-23T18:56:00+00:00"
+   "date": "2026-12-23T21:19:00+00:00"
   },
   {
    "title": "Season's Greetings from the Seatrade Maritime News Team",
@@ -252,34 +252,34 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
-   "title": "Namsung Shipping adds Kawasaki and Funabashi to Korea–Japan service",
-   "link": "https://container-news.com/namsung-shipping-adds-kawasaki-and-funabashi-to-korea-japan-service/",
-   "source": "Container News",
-   "date": "2026-12-28T22:37:59+00:00"
-  },
-  {
-   "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
-   "link": "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027",
-   "source": "FreightWaves",
-   "date": "2026-12-28T19:37:27+00:00"
-  },
-  {
-   "title": "Cyan Sentinel takes offshore orderbook to seven",
-   "link": "https://splash247.com/cyan-sentinel-takes-offshore-orderbook-to-seven/",
+   "title": "Aker Solutions scores Equinor platform revamp work",
+   "link": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
    "source": "Splash247",
-   "date": "2026-12-28T17:05:27+00:00"
+   "date": "2026-12-29T16:32:44+00:00"
   },
   {
-   "title": "U.S. Strikes Cuban Naval Shipyard in Major Escalation Against Havana",
-   "link": "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/",
+   "title": "PCS Software names Danielle Villegas CEO, pushes “all the chips” into Cortex AI",
+   "link": "https://www.freightwaves.com/news/pcs-software-names-danielle-villegas-ceo-pushes-all-the-chips-into-cortex-ai",
+   "source": "FreightWaves",
+   "date": "2026-12-29T15:52:56+00:00"
+  },
+  {
+   "title": "Interview with Wiley Strahan, SVP of M&A and Strategy at Weber Logistics: Turning acquisitions into operational advantages",
+   "link": "https://container-news.com/interview-with-wiley-strahan-svp-of-ma-and-strategy-at-weber-logistics-turning-acquisitions-into-operational-advantages/",
+   "source": "Container News",
+   "date": "2026-12-29T14:05:17+00:00"
+  },
+  {
+   "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms",
+   "link": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/",
    "source": "gCaptain",
-   "date": "2026-12-28T15:42:46+00:00"
+   "date": "2026-12-29T09:07:05+00:00"
   },
   {
-   "title": "Trump Will Not Sign China AI Chip Bill but Will Let It Become Law",
-   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614349/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+   "title": "UniUni Shuts up Shop",
+   "link": "https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16614402/uniuni-shuts-up-shop",
    "source": "SupplyChainBrain",
-   "date": "2026-12-28T15:24:33+00:00"
+   "date": "2026-12-29T08:31:00+00:00"
   }
  ]
 }
