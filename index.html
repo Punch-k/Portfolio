@@ -153,15 +153,15 @@
     @media (max-width: 900px) { #h-sub { margin-bottom: .6rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
     .hero-hl { font-size: clamp(2.5rem, 5.5vw, 5rem); margin-bottom: 1.3rem; font-family: var(--display); }   /* Product x Project matches the Real Cases. heading: same size, bold, title case */
-    .hero-role { font-family: var(--sans); font-size: calc(1.0297 * clamp(.8rem, 1.05vw, .98rem)); font-weight: 500; letter-spacing: .16em; text-transform: uppercase; line-height: 1.5; color: var(--gold); margin: 0 0 1rem; max-width: 36em; }   /* the h1: the role recruiters search for */
+    .hero-role { font-family: var(--sans); font-size: .58rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; line-height: 1.5; color: var(--gold); margin: 0 0 1rem; max-width: 36em; }   /* the h1: the role recruiters search for; same size as "Scroll to Explore" */
     .hero-creds { font-family: var(--sans); font-size: .74rem; letter-spacing: .05em; line-height: 1.7; color: rgba(237,233,224,.62); max-width: 700px; margin: 0; opacity: 0; transform: translateY(14px); transition: opacity .7s .95s, transform .7s .95s var(--ease); }
     .hero-creds.show { opacity: 1; transform: none; }
     .hero-creds i { font-style: normal; color: rgba(211,152,42,.75); margin: 0 .1rem 0 .45rem; }
     @media (min-width: 901px) { .hero-role { max-width: none; } }
     .hero-creds > span { white-space: nowrap; }
     .role-br { display: none; }
-    @media (max-width: 600px) { .role-dash { display: none; } }   /* phones: Operational Excellence takes its own line, so no dash */
-    @media (max-width: 600px) { .role-br { display: inline; } .hero-role { font-size: calc(1.078 * min(.72rem, calc((100vw - 72px) / 22.4))); letter-spacing: .12em; margin-bottom: .75rem; } .hero-creds { font-size: .68rem; } }
+    @media (max-width: 900px) { .role-br { display: inline; } }   /* tablets and phones: break after the comma so S&OP Operational Excellence stays together */
+    @media (max-width: 600px) { .role-br { display: inline; } .hero-role { letter-spacing: .12em; margin-bottom: .75rem; } .hero-creds { font-size: .68rem; } }
     @media (prefers-reduced-motion: reduce) { .hero-hl .word, .hero-sub, .hero-creds, .hero-actions { transform: none; opacity: 1; transition: none; } }   /* EB Garamond, like the section headings */
     .hero-hl > .line-mask { font-weight: 700; }   /* bold like the section headings; Value Creation (em) keeps its light italic */
     .hero-hl em { font-size: clamp(2.6rem, 7.2vw, 6.6rem); }   /* Value Creation keeps the old headline size; only PRODUCT x PROJECT is halved */
@@ -794,7 +794,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <section id="section-intro" aria-label="Hero">
   <div id="hero-bg" role="img" aria-label="MSU Spartan Stadium"></div>
   <div class="hero-content">
-    <h1 class="hero-role" id="h-role">Supply Chain, S&amp;OP<span class="role-dash"> –</span><br class="role-br"> Operational Excellence</h1>
+    <h1 class="hero-role" id="h-role">Supply Chain Transformation,<br class="role-br"> S&amp;OP Operational Excellence</h1>
     <p class="hero-hl" id="h-hl">
       <span class="line-mask">
         <span class="word" style="transition-delay:.2s">Product</span>&nbsp;<span class="word hl-x" style="transition-delay:.3s">x</span>&nbsp;<span class="word" style="transition-delay:.4s">Project</span>
@@ -804,7 +804,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
       </span></em>
     </p>
     <p class="hero-sub" id="h-sub">
-      <span class="hi-wave" aria-hidden="true">&#128075;</span> Hi, I’m Prapanch, or Punch for short. I’m an engineer at heart, and I love optimizing for performance. I align suppliers, planners and leadership on one plan, then see it through. My five-plus years span project management, automotive supplier relations and enterprise compliance, with a steady focus on operational excellence and risk.
+      <span class="hi-wave" aria-hidden="true">&#128075;</span> Hi, I’m Prapanch, or Punch for short. Engineer at heart, and love optimizing for performance. My five-plus years of experience spans project management, automotive supplier relations and enterprise compliance, with a steady focus on operational excellence and risk.
     </p>
     <p class="hero-creds" id="h-creds"><span>MBA, Michigan State – Supply Chain</span> <span>(May 2026)</span><i aria-hidden="true">·</i> <span>AWS Certified AI Business Strategist</span></p>
     <div class="hero-actions" id="h-act">
