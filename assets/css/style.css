@@ -168,13 +168,13 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 @keyframes nfLong { 0%, 44% { max-width: 3.6em; opacity: 1; } 50%, 94% { max-width: 0; opacity: 0; } 100% { max-width: 3.6em; opacity: 1; } }
 @keyframes nfShort { 0%, 44% { max-width: 0; opacity: 0; } 50%, 94% { max-width: 1.2em; opacity: 1; } 100% { max-width: 0; opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .nav-logo .nf-long, .nav-logo .nf-short { animation: none; } }
-/* Brand mark: tucked behind the P while the name reads PRAPANCH, rolls out in front as it becomes PUNCH, rolls back before PRAPANCH returns (same 8s loop) */
+/* Brand mark: stays in one spot before the name and spins one turn each time the name changes (same 8s loop as PRAPANCH <-> PUNCH) */
 .nav-logo { position: relative; isolation: isolate; }
-.nav-logo::before { content: ''; position: relative; z-index: -1; display: inline-block; width: 1em; height: 1em; vertical-align: -.17em; margin-right: -1em; background: url(../img/site/brand-mark.png) center / contain no-repeat; opacity: 0; transform: rotate(240deg) scale(.55); animation: nfMark 8s infinite; }
+.nav-logo::before { content: ''; display: inline-block; width: 1em; height: 1em; vertical-align: -.17em; margin-right: .4em; background: url(../img/site/brand-mark.png) center / contain no-repeat; animation: nfMark 8s infinite; }
 @keyframes nfMark {
-  0%, 44% { margin-right: -1em; opacity: 0; transform: rotate(240deg) scale(.55); animation-timing-function: cubic-bezier(.34, 1.36, .64, 1); }
-  53%, 92% { margin-right: .4em; opacity: 1; transform: none; animation-timing-function: cubic-bezier(.55, 0, .7, .4); }
-  99%, 100% { margin-right: -1em; opacity: 0; transform: rotate(240deg) scale(.55); }
+  0%, 44% { transform: rotate(0deg); animation-timing-function: cubic-bezier(.65, 0, .35, 1); }
+  50%, 94% { transform: rotate(360deg); animation-timing-function: cubic-bezier(.65, 0, .35, 1); }
+  100% { transform: rotate(720deg); }
 }
 @media (prefers-reduced-motion: reduce) { .nav-logo::before { animation: none; } }
 .nav-logo:hover { opacity: .65; }
@@ -855,6 +855,7 @@ a.word-link:hover, a.word-link:focus-visible { color: var(--fg); text-decoration
 
 /* Phones: keep the name on one line so the header stays slim (was two lines, 95px tall) */
 @media (max-width: 480px) { #mainnav .nav-logo { font-size: .95rem; white-space: nowrap; letter-spacing: .04em; } }
+@media (max-width: 359px) { #mainnav .nav-logo { font-size: calc((100vw - 110px) / 16.3); } }   /* small phones: the mark always shows now, so the name scales down to stay clear of the menu button */
 
 /* ─── MOBILE CONSISTENCY PASS (2026-11-20) ───────────────────────
    One spacing rhythm on phones for every page that loads this file. */
@@ -933,9 +934,10 @@ a.word-link:hover, a.word-link:focus-visible { color: var(--fg); text-decoration
 .nav-dd:hover .nav-dd-btn svg, .nav-dd.open .nav-dd-btn svg { transform: rotate(180deg); }
 .nav-dd-btn:focus { outline: none; }
 .nav-dd-btn:focus-visible { outline: 1px solid var(--gold); outline-offset: 4px; }
-.nav-dd-menu { position: absolute; top: calc(100% + 16px); left: 50%; z-index: 2; min-width: 190px; margin: 0; padding: 8px 0; list-style: none; background: rgba(10,11,13,.96); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); border: 1px solid var(--line); border-top-color: var(--gold); border-radius: 8px; box-shadow: 0 18px 40px rgba(0,0,0,.45);
+.nav-dd-menu { position: absolute; top: calc(100% + 16px); left: 50%; z-index: 2; min-width: 190px; margin: 0; padding: 8px 0; list-style: none; background: rgba(10,11,13,.96); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 18px 40px rgba(0,0,0,.45);
   opacity: 0; visibility: hidden; transform: translate(-50%, 6px); transition: opacity .25s, transform .3s var(--ease), visibility 0s linear .3s; }
 .nav-dd-menu::before { content: ''; position: absolute; left: 0; right: 0; top: -17px; height: 17px; }   /* bridge, so the menu stays open while the pointer moves down to it */
+.nav-dd-menu::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: .7; pointer-events: none; }   /* faded gold line along the bottom, like the View My Work panel's top edge */
 .nav-dd:hover .nav-dd-menu, .nav-dd.open .nav-dd-menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .25s, transform .3s var(--ease); }
 .nav-links .nav-dd-menu a { display: block; padding: 11px 20px; font-size: 10.4px; color: rgba(237,233,224,.55); transition: color .2s, padding-left .3s var(--ease); }
 .nav-links .nav-dd-menu a::after { display: none; }

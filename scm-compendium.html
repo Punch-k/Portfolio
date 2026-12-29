@@ -151,8 +151,9 @@
     .pk-nav .nav-dd:hover .nav-dd-btn span::after, .pk-nav .nav-dd.open .nav-dd-btn span::after, .pk-nav .nav-dd-btn.act span::after { width: 100%; }
     .pk-nav .nav-dd:hover .nav-dd-btn svg, .pk-nav .nav-dd.open .nav-dd-btn svg { transform: rotate(180deg); }
     .pk-nav .nav-dd-btn:focus { outline: none; } .pk-nav .nav-dd-btn:focus-visible { outline: 1px solid #C9A84C; outline-offset: 4px; }
-    .pk-nav .nav-dd-menu { position: absolute; top: calc(100% + 14px); left: 50%; min-width: 190px; margin: 0; padding: 8px 0; list-style: none; background: #FFFFFF; border: 1px solid #E8E4DA; border-top-color: #C9A84C; border-radius: 8px; box-shadow: 0 14px 30px rgba(21,23,28,.08); opacity: 0; visibility: hidden; transform: translate(-50%, 6px); transition: opacity .25s, transform .3s, visibility 0s linear .3s; }
+    .pk-nav .nav-dd-menu { position: absolute; top: calc(100% + 14px); left: 50%; min-width: 190px; margin: 0; padding: 8px 0; list-style: none; background: #FFFFFF; border: 1px solid #E8E4DA; border-radius: 8px; box-shadow: 0 14px 30px rgba(21,23,28,.08); opacity: 0; visibility: hidden; transform: translate(-50%, 6px); transition: opacity .25s, transform .3s, visibility 0s linear .3s; }
     .pk-nav .nav-dd-menu::before { content: ''; position: absolute; left: 0; right: 0; top: -15px; height: 15px; }
+    .pk-nav .nav-dd-menu::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: linear-gradient(90deg, transparent, #C9A84C, transparent); opacity: .7; pointer-events: none; }   /* faded gold line along the bottom, like the View My Work panel's top edge */
     .pk-nav .nav-dd:hover .nav-dd-menu, .pk-nav .nav-dd.open .nav-dd-menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .25s, transform .3s; }
     .pk-nav .nav-dd-menu a { display: block; padding: 10px 18px; white-space: nowrap; transition: color .2s, padding-left .3s; }
     .pk-nav .nav-dd-menu a::after { display: none; }
@@ -288,6 +289,7 @@
       <ul class="nav-dd-menu" id="nav-res">
         <li><a href="simulators.html">Simulators</a></li>
         <li><a href="scm-compendium.html" aria-current="page">SCM Compendium</a></li>
+        <li><a href="about.html">Gallery</a></li>
       </ul>
     </li>
   </ul>
