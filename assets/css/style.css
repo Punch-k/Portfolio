@@ -920,3 +920,40 @@ a.word-link:hover, a.word-link:focus-visible { color: var(--fg); text-decoration
 .sim-placeholder, .sim-cost-breakdown, .sim-chart-block, .qsim-chart-block, .sim-commentary,
 .edu-card, #vmodal button, #vmodvid, .req-dialog, .req-dialog input, .req-dialog button, .portrait-location-badge, .ct-availability, .table-wrap { border-radius: 8px; }
 .exp-tag, .edu-card-badge, .case-badge, .pill, .sig-tag, .util-bar-wrap { border-radius: 6px; }
+
+/* Header Resources menu: About · Case Studies · Skills · Resources (Simulators, SCM Compendium) · Let's Connect.
+   Opens on hover, or on click/tap and keyboard (assets/js/nav-dd.js). px units so the Gallery page (custom root size) matches. */
+.nav-dd { position: relative; }
+.nav-dd-btn { display: inline-flex; align-items: center; gap: 6px; padding: 0; border: 0; background: none; font-family: inherit; font-size: 10.4px; letter-spacing: .12em; text-transform: uppercase; color: rgba(237,233,224,.35); cursor: pointer; white-space: nowrap; transition: color .2s; -webkit-tap-highlight-color: transparent; }
+.nav-dd-btn span { position: relative; }
+.nav-dd-btn span::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 1px; background: var(--gold); transition: width .32s var(--ease); }
+.nav-dd-btn svg { width: 8px; height: 5px; flex: none; transition: transform .3s var(--ease); }
+.nav-dd:hover .nav-dd-btn, .nav-dd.open .nav-dd-btn, .nav-dd-btn.act { color: var(--fg); }
+.nav-dd:hover .nav-dd-btn span::after, .nav-dd.open .nav-dd-btn span::after, .nav-dd-btn.act span::after { width: 100%; }
+.nav-dd:hover .nav-dd-btn svg, .nav-dd.open .nav-dd-btn svg { transform: rotate(180deg); }
+.nav-dd-btn:focus { outline: none; }
+.nav-dd-btn:focus-visible { outline: 1px solid var(--gold); outline-offset: 4px; }
+.nav-dd-menu { position: absolute; top: calc(100% + 16px); left: 50%; z-index: 2; min-width: 190px; margin: 0; padding: 8px 0; list-style: none; background: rgba(10,11,13,.96); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); border: 1px solid var(--line); border-top-color: var(--gold); border-radius: 8px; box-shadow: 0 18px 40px rgba(0,0,0,.45);
+  opacity: 0; visibility: hidden; transform: translate(-50%, 6px); transition: opacity .25s, transform .3s var(--ease), visibility 0s linear .3s; }
+.nav-dd-menu::before { content: ''; position: absolute; left: 0; right: 0; top: -17px; height: 17px; }   /* bridge, so the menu stays open while the pointer moves down to it */
+.nav-dd:hover .nav-dd-menu, .nav-dd.open .nav-dd-menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .25s, transform .3s var(--ease); }
+.nav-links .nav-dd-menu a { display: block; padding: 11px 20px; font-size: 10.4px; color: rgba(237,233,224,.55); transition: color .2s, padding-left .3s var(--ease); }
+.nav-links .nav-dd-menu a::after { display: none; }
+.nav-links .nav-dd-menu a:hover, .nav-links .nav-dd-menu a:focus-visible { color: var(--fg); padding-left: 26px; outline: none; }
+.nav-links .nav-dd-menu a[aria-current="page"] { color: var(--gold); }
+/* Phone menu: Resources is a numbered row like the others; tapping it opens Simulators and SCM Compendium below it */
+#mobile-menu .mob-dd { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-weight: 600; font-size: 26px; line-height: 1.1; letter-spacing: .005em; color: rgba(237,233,224,.62); background: none; border: 0; border-bottom: 1px solid rgba(237,233,224,.07); border-radius: 0; padding: 15px 4px; width: 100%; text-align: left; display: flex; align-items: baseline; gap: 16px; cursor: pointer; transition: color .25s, padding-left .35s var(--ease); -webkit-tap-highlight-color: transparent; }
+#mobile-menu .mob-dd::before { counter-increment: mm; content: counter(mm, upper-roman) "."; font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 500; font-size: 10px; letter-spacing: .22em; color: var(--gold); min-width: 30px; transform: translateY(-4px); }
+#mobile-menu .mob-dd::after { content: ""; width: 7px; height: 7px; margin: 0 8px 0 auto; align-self: center; border-right: 1px solid var(--gold); border-bottom: 1px solid var(--gold); transform: translateY(-3px) rotate(45deg); transition: transform .35s var(--ease); }
+#mobile-menu .mob-dd[aria-expanded="true"]::after { transform: translateY(2px) rotate(-135deg); }
+#mobile-menu .mob-dd:hover, #mobile-menu .mob-dd:focus-visible, #mobile-menu .mob-dd[aria-expanded="true"] { color: var(--gold); outline: none; }
+#mobile-menu .mob-dd-list { display: flex; flex-direction: column; }
+#mobile-menu .mob-dd-list[hidden] { display: none; }
+#mobile-menu .mob-dd-list a { font-size: 20px; padding: 11px 4px 11px 50px; }
+#mobile-menu .mob-dd-list a:first-child { border-top: 0; }
+#mobile-menu .mob-dd-list a::before { content: none; }
+#mobile-menu .mob-dd-list a:hover, #mobile-menu .mob-dd-list a:active, #mobile-menu .mob-dd-list a:focus-visible { padding-left: 58px; }
+#mobile-menu .mob-dd-list a[aria-current="page"] { color: var(--gold); }
+#mobile-menu.open .mob-dd { animation: mmIn .6s var(--ease) both .15s; }
+@media (max-width: 380px) { #mobile-menu .mob-dd { font-size: 24px; } #mobile-menu .mob-dd-list a { font-size: 19px; } }
+@media (prefers-reduced-motion: reduce) { .nav-dd-menu, .nav-dd-btn svg, #mobile-menu .mob-dd::after { transition: none; } #mobile-menu.open .mob-dd { animation: none; } }

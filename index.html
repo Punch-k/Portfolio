@@ -120,7 +120,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
    <!-- ── Stylesheet ────────────────────────────────────── -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20">
+  <link rel="stylesheet" href="assets/css/style.css?v=21">
   <style>
     /* Homepage gold matches the logo (#d3982a); hover uses the logo's lighter highlight. */
     :root { --gold: #d3982a; --gold-hover: #e3a42d; }
@@ -152,7 +152,7 @@
     #scrub-text { font-size: clamp(1.1rem, 2.75vw, 2.125rem); text-wrap: pretty; }
     @media (max-width: 900px) { #h-sub { margin-bottom: .6rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
-    .hero-hl { font-size: clamp(2.5rem, 5.5vw, 5rem); margin-bottom: 1.3rem; font-family: var(--display); }   /* Product x Project matches the Real Problems. heading: same size, bold, title case */
+    .hero-hl { font-size: clamp(2.5rem, 5.5vw, 5rem); margin-bottom: 1.3rem; font-family: var(--display); }   /* Product x Project matches the Real Cases. heading: same size, bold, title case */
     .hero-role { font-family: var(--sans); font-size: calc(1.0297 * clamp(.8rem, 1.05vw, .98rem)); font-weight: 500; letter-spacing: .16em; text-transform: uppercase; line-height: 1.5; color: var(--gold); margin: 0 0 1rem; max-width: 36em; }   /* the h1: the role recruiters search for */
     .hero-creds { font-family: var(--sans); font-size: .74rem; letter-spacing: .05em; line-height: 1.7; color: rgba(237,233,224,.62); max-width: 700px; margin: 0; opacity: 0; transform: translateY(14px); transition: opacity .7s .95s, transform .7s .95s var(--ease); }
     .hero-creds.show { opacity: 1; transform: none; }
@@ -160,6 +160,7 @@
     @media (min-width: 901px) { .hero-role { max-width: none; } }
     .hero-creds > span { white-space: nowrap; }
     .role-br { display: none; }
+    @media (max-width: 600px) { .role-dash { display: none; } }   /* phones: Operational Excellence takes its own line, so no dash */
     @media (max-width: 600px) { .role-br { display: inline; } .hero-role { font-size: calc(1.078 * min(.72rem, calc((100vw - 72px) / 22.4))); letter-spacing: .12em; margin-bottom: .75rem; } .hero-creds { font-size: .68rem; } }
     @media (prefers-reduced-motion: reduce) { .hero-hl .word, .hero-sub, .hero-creds, .hero-actions { transform: none; opacity: 1; transition: none; } }   /* EB Garamond, like the section headings */
     .hero-hl > .line-mask { font-weight: 700; }   /* bold like the section headings; Value Creation (em) keeps its light italic */
@@ -283,7 +284,7 @@
     .cert-prev:hover { transform: translateX(-2px); }
     .cert-next:hover { transform: translateX(2px); }
     .cert-arrow[hidden] { display: block; visibility: hidden; }
-    /* About: only the first row (Areas of Expertise + school logos) and the three focus buttons fade in slowly, and fade out again when scrolling back up */
+    /* About: only the first row (What I Do Best + school logos) and the three focus buttons fade in slowly, and fade out again when scrolling back up */
     [data-fade] { opacity: 0; transition: opacity .6s ease-out; }   /* opacity follows the scroll position (script below); the short transition smooths wheel steps and jumps */
     @media (prefers-reduced-motion: reduce) { .cert-img { transition: none; } }
     .pulse-tile.skel .pulse-val { color: transparent; background: rgba(255,255,255,.06); border-radius: 4px; width: 60%; }
@@ -317,7 +318,7 @@
       background: linear-gradient(to bottom, rgba(10,11,13,0), var(--bg, #0A0B0D)); }
     /* About statement ("I bring capacity planning…") is desktop/tablet only; hidden on phones */
     @media (max-width: 600px) { #scrub-text { display: none; } }
-    @media (max-width: 600px) { #scrub-section .about-head-row { margin-bottom: 0; } #scrub-section .scrub-layout { row-gap: 1.5rem; } }   /* no paragraph on phones, so no paragraph gap: 24px from "Areas of Expertise" to the buttons */
+    @media (max-width: 600px) { #scrub-section .about-head-row { margin-bottom: 0; } #scrub-section .scrub-layout { row-gap: 1.5rem; } }   /* no paragraph on phones, so no paragraph gap: 24px from "What I Do Best" to the buttons */
     /* Hero copy + buttons share the About section's left edge (set by script below) */
     #section-intro { padding-left: var(--about-x, clamp(1.5rem, 5vw, 3rem)); }
     /* The name in the header shares that same left edge (homepage; other pages keep the shared header padding) */
@@ -483,7 +484,7 @@
     .about-head-row { position: relative; z-index: 5; display: flex; align-items: center; flex-wrap: wrap; gap: .9rem 1.4rem; margin-bottom: 2.8rem; }
     .about-head-row .sec-num { margin-bottom: 0; }
     .about-head-row .sec-num::after { flex: 0 0 70px; width: 70px; }
-    @media (max-width: 400px) { .about-head-row .sec-num::after { display: none; } }   /* small phones: drop the short rule so "Areas of Expertise" stays on one line */
+    @media (max-width: 400px) { .about-head-row .sec-num::after { display: none; } }   /* small phones: drop the short rule so "What I Do Best" stays on one line */
     .edu-badges { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; margin: 0; padding: 0; }   /* same 16px spacing as the LinkedIn / email / GitHub circles */
     @media (max-width: 900px) { .edu-badges { gap: 1.25rem; } }   /* tablets + phones: 20px, like those circles there */
     .edu-badges li { position: relative; }
@@ -755,11 +756,14 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 
 <!-- ── MOBILE MENU ───────────────────────────────────── -->
 <nav id="mobile-menu" role="navigation" aria-label="Mobile menu">
-    <a href="#scrub-section">Home</a>
-    <a href="#section-cases">Cases</a>
+    <a href="#scrub-section">About</a>
+    <a href="#section-cases">Case Studies</a>
     <a href="#section-skills">Skills</a>
-    <a href="simulators.html">Simulators</a>
-    <a href="#section-get-in-touch">Contact</a>
+    <button type="button" class="mob-dd" aria-expanded="false" aria-controls="mob-res">Resources</button>
+    <div class="mob-dd-list" id="mob-res" hidden>
+        <a href="simulators.html">Simulators</a>
+        <a href="scm-compendium.html">SCM Compendium</a>
+    </div>
     <a href="#section-get-in-touch" class="mob-cta">Let's Connect ↗</a>
 </nav>
 
@@ -769,8 +773,13 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     <ul class="nav-links">
         <li><a href="#section-intro">About</a></li>
         <li><a href="#section-cases">Case Studies</a></li>
-        <li><a href="simulators.html">Simulators</a></li>
         <li><a href="#section-skills">Skills</a></li>
+        <li class="nav-dd"><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="nav-res"><span>Resources</span><svg viewBox="0 0 8 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l3 3 3-3"/></svg></button>
+            <ul class="nav-dd-menu" id="nav-res">
+                <li><a href="simulators.html">Simulators</a></li>
+                <li><a href="scm-compendium.html">SCM Compendium</a></li>
+            </ul>
+        </li>
         <!-- Gallery inactive (page kept): <li><a href="about.html">Gallery</a></li> -->
     </ul>
     <a class="nav-cta" href="#section-get-in-touch"><span>Let's Connect ↗</span></a>
@@ -783,7 +792,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <section id="section-intro" aria-label="Hero">
   <div id="hero-bg" role="img" aria-label="MSU Spartan Stadium"></div>
   <div class="hero-content">
-    <h1 class="hero-role" id="h-role">Supply Chain Program Manager, S&amp;OP</h1>
+    <h1 class="hero-role" id="h-role">Supply Chain, S&amp;OP<span class="role-dash"> –</span><br class="role-br"> Operational Excellence</h1>
     <p class="hero-hl" id="h-hl">
       <span class="line-mask">
         <span class="word" style="transition-delay:.2s">Product</span>&nbsp;<span class="word hl-x" style="transition-delay:.3s">x</span>&nbsp;<span class="word" style="transition-delay:.4s">Project</span>
@@ -795,7 +804,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
     <p class="hero-sub" id="h-sub">
       I align suppliers, planners and leadership on one plan, then see it through. My five-plus years span project management, automotive supplier relations and enterprise compliance, with a steady focus on operational excellence and risk.
     </p>
-    <p class="hero-creds" id="h-creds"><span>MBA, Michigan State (May 2026)</span><i aria-hidden="true">·</i> <span>PMP</span><i aria-hidden="true">·</i> <span>Lean Six Sigma</span></p>
+    <p class="hero-creds" id="h-creds"><span>MBA, Michigan State – Supply Chain</span> <span>(May 2026)</span><i aria-hidden="true">·</i> <span>Lean Six Sigma YB,</span> <span>AWS Certified AI Business Strategist</span></p>
     <div class="hero-actions" id="h-act">
       <a class="btn-pri mag" href="#work" data-wk-open="exp"><span>View My Work ↗</span></a>
       <!-- Education and certification badges. Edit the title, school and date in each .edu-tip. To link a badge, add href="https://..." target="_blank" rel="noopener noreferrer" to its <a>. Images live in assets/img/logos/ (128px squares). -->
@@ -935,7 +944,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
   <div class="scrub-layout">
     <div class="scrub-text-col">
       <div class="about-head-row">
-      <p class="sec-num" data-fade style="font-size: .97rem; color: rgba(237,233,224,.48); line-height: 1.82;">Areas of Expertise</p>
+      <p class="sec-num" data-fade style="font-size: .97rem; color: rgba(237,233,224,.48); line-height: 1.82;">What I Do Best</p>
       </div>
      <p class="body-xl scrub-text" id="scrub-text" data-a="up" data-delay="100" aria-live="polite">
        Leverage historical data and forward-looking projections to anticipate demand accurately, identify vulnerabilities early, and prevent disruption before it reaches your operations.
@@ -974,7 +983,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
   <div class="exp-layout">
     <div class="exp-header" data-a="up">
       <div>
-        <h2 id="cases-heading">Real Problems.<br><em>Real Solutions</em></h2>
+        <h2 id="cases-heading">Real Cases.<br><em>Real Solutions</em></h2>
       </div>
       <p>Network design, S&amp;OP, sourcing and supply risk, each case worked from public data to a model, a recommendation and a Tableau dashboard.</p>
     </div>
@@ -2222,5 +2231,6 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
   var t = setInterval(function () { if (last.classList.contains('show')) { clearInterval(t); setTimeout(free, 1800); } }, 200);   /* fallback, e.g. reduced motion */
 })();
 </script>
+<script src="assets/js/nav-dd.js?v=1" defer></script>
 </body>
 </html>

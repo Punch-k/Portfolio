@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css?v=20">
+    <link rel="stylesheet" href="assets/css/style.css?v=21">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-KE4GVETS40"></script>
     <script>
@@ -151,8 +151,13 @@
     <ul class="nav-links">
         <li><a href="index.html#section-intro">About</a></li>
         <li><a href="index.html#section-cases">Case Studies</a></li>
-        <li><a href="simulators.html" class="act">Simulators</a></li>
         <li><a href="index.html#section-skills">Skills</a></li>
+        <li class="nav-dd"><button type="button" class="nav-dd-btn act" aria-expanded="false" aria-controls="nav-res"><span>Resources</span><svg viewBox="0 0 8 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l3 3 3-3"/></svg></button>
+            <ul class="nav-dd-menu" id="nav-res">
+                <li><a href="simulators.html" aria-current="page">Simulators</a></li>
+                <li><a href="scm-compendium.html">SCM Compendium</a></li>
+            </ul>
+        </li>
         <!-- Gallery inactive (page kept): <li><a href="about.html">Gallery</a></li> -->
     </ul>
     <a class="nav-cta" href="index.html#section-get-in-touch"><span>Let's Connect ↗</span></a>
@@ -161,11 +166,14 @@
     </button>
 </nav>
 <nav id="mobile-menu" role="navigation" aria-label="Mobile menu">
-    <a href="index.html#scrub-section">Home</a>
-    <a href="index.html#section-cases">Cases</a>
+    <a href="index.html#scrub-section">About</a>
+    <a href="index.html#section-cases">Case Studies</a>
     <a href="index.html#section-skills">Skills</a>
-    <a href="simulators.html">Simulators</a>
-    <a href="index.html#section-get-in-touch">Contact</a>
+    <button type="button" class="mob-dd" aria-expanded="true" aria-controls="mob-res">Resources</button>
+    <div class="mob-dd-list" id="mob-res">
+        <a href="simulators.html" aria-current="page">Simulators</a>
+        <a href="scm-compendium.html">SCM Compendium</a>
+    </div>
     <a href="index.html#section-get-in-touch" class="mob-cta">Let's Connect ↗</a>
 </nav>
 
@@ -754,5 +762,6 @@
   });
 })();
 </script>
+<script src="assets/js/nav-dd.js?v=1" defer></script>
 </body>
 </html>

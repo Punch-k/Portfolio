@@ -139,6 +139,25 @@
     .pk-nav a::after { content: ''; position: absolute; left: 0; bottom: -3px; width: 0; height: 1px; background: #C9A84C; transition: width .3s; }
     .pk-nav a:hover { color: #15171C; } .pk-nav a:hover::after { width: 100%; }
     @media (max-width: 900px) { .pk-nav { display: none; } }
+    @media (max-width: 1100px) { .pk-bar .pk-logo small { display: none; } .pk-nav { gap: 1.5rem; margin-right: 1.5rem; } }   /* 901-1100px: header stays on one row */
+    .pk-nav a { white-space: nowrap; }
+    /* Resources menu, same items as the site header, in this page's light style */
+    .pk-nav .nav-dd { position: relative; }
+    .pk-nav .nav-dd-btn { display: inline-flex; align-items: center; gap: 6px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'DM Sans', sans-serif; font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: #6B7079; white-space: nowrap; }
+    .pk-nav .nav-dd-btn span { position: relative; }
+    .pk-nav .nav-dd-btn span::after { content: ''; position: absolute; left: 0; bottom: -3px; width: 0; height: 1px; background: #C9A84C; transition: width .3s; }
+    .pk-nav .nav-dd-btn svg { width: 8px; height: 5px; transition: transform .3s; }
+    .pk-nav .nav-dd:hover .nav-dd-btn, .pk-nav .nav-dd.open .nav-dd-btn, .pk-nav .nav-dd-btn.act { color: #15171C; }
+    .pk-nav .nav-dd:hover .nav-dd-btn span::after, .pk-nav .nav-dd.open .nav-dd-btn span::after, .pk-nav .nav-dd-btn.act span::after { width: 100%; }
+    .pk-nav .nav-dd:hover .nav-dd-btn svg, .pk-nav .nav-dd.open .nav-dd-btn svg { transform: rotate(180deg); }
+    .pk-nav .nav-dd-btn:focus { outline: none; } .pk-nav .nav-dd-btn:focus-visible { outline: 1px solid #C9A84C; outline-offset: 4px; }
+    .pk-nav .nav-dd-menu { position: absolute; top: calc(100% + 14px); left: 50%; min-width: 190px; margin: 0; padding: 8px 0; list-style: none; background: #FFFFFF; border: 1px solid #E8E4DA; border-top-color: #C9A84C; border-radius: 8px; box-shadow: 0 14px 30px rgba(21,23,28,.08); opacity: 0; visibility: hidden; transform: translate(-50%, 6px); transition: opacity .25s, transform .3s, visibility 0s linear .3s; }
+    .pk-nav .nav-dd-menu::before { content: ''; position: absolute; left: 0; right: 0; top: -15px; height: 15px; }
+    .pk-nav .nav-dd:hover .nav-dd-menu, .pk-nav .nav-dd.open .nav-dd-menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .25s, transform .3s; }
+    .pk-nav .nav-dd-menu a { display: block; padding: 10px 18px; white-space: nowrap; transition: color .2s, padding-left .3s; }
+    .pk-nav .nav-dd-menu a::after { display: none; }
+    .pk-nav .nav-dd-menu a:hover, .pk-nav .nav-dd-menu a:focus-visible { color: #15171C; padding-left: 24px; outline: none; }
+    .pk-nav .nav-dd-menu a[aria-current="page"] { color: #9C7C22; }
     /* Portfolio branding: light theme, white page, brand bar and footer */
     #theme-toggle { display: none !important; }
     .pk-bar { position: sticky; top: 0; z-index: 60; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem clamp(1rem, 4vw, 2.5rem); background: #FFFFFF; border-bottom: 1px solid #E8E4DA; }
@@ -264,8 +283,13 @@
   <ul class="pk-nav">
     <li><a href="index.html#section-intro">About</a></li>
     <li><a href="index.html#section-cases">Case Studies</a></li>
-    <li><a href="simulators.html">Simulators</a></li>
     <li><a href="index.html#section-skills">Skills</a></li>
+    <li class="nav-dd"><button type="button" class="nav-dd-btn act" aria-expanded="false" aria-controls="nav-res"><span>Resources</span><svg viewBox="0 0 8 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l3 3 3-3"/></svg></button>
+      <ul class="nav-dd-menu" id="nav-res">
+        <li><a href="simulators.html">Simulators</a></li>
+        <li><a href="scm-compendium.html" aria-current="page">SCM Compendium</a></li>
+      </ul>
+    </li>
   </ul>
   <a class="pk-back" href="index.html#section-get-in-touch">Let's Connect ↗</a>
 </header>
@@ -1786,5 +1810,6 @@ $$\text{Return on revenue drivers: } \frac{COGS}{\text{Revenue}},\ \frac{R\&D}{\
   <span>Engineer 2020 | MBA 2026 · Study notes written in my own words, structured around the MITx MicroMasters in Supply Chain Management (SC1x, SC2x, SC3x) and, for Part IV, standard strategic management frameworks, with <a href="https://ctl.mit.edu/" target="_blank" rel="noopener noreferrer">MIT CTL</a> course material as the reference.</span>
   <a href="index.html">Back to portfolio ↗</a>
 </footer>
+<script src="assets/js/nav-dd.js?v=1" defer></script>
 </body>
 </html>
