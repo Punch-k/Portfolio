@@ -526,8 +526,8 @@
     .dash-table .dash-sub { display: block; margin-top: .2rem; font-family: var(--display); font-style: italic; font-size: .98rem; line-height: 1.3; color: var(--gold); }
   /* Moving gradient behind About and everything after it (assets/js/gradient-bg.js) */
   #grad-bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none;
-    -webkit-mask-image: linear-gradient(to bottom, transparent var(--grad-top, 100vh), #000 calc(var(--grad-top, 100vh) + 160px));
-            mask-image: linear-gradient(to bottom, transparent var(--grad-top, 100vh), #000 calc(var(--grad-top, 100vh) + 160px)); }
+    -webkit-mask-image: linear-gradient(to bottom, transparent var(--grad-top, 100vh), #000 calc(var(--grad-top, 100vh) + 160px)), linear-gradient(to right, #000 0%, rgba(0,0,0,.6) 25%, transparent 50%);
+            mask-image: linear-gradient(to bottom, transparent var(--grad-top, 100vh), #000 calc(var(--grad-top, 100vh) + 160px)), linear-gradient(to right, #000 0%, rgba(0,0,0,.6) 25%, transparent 50%); }   /* below About: everywhere; above it: the left half, fading out by the middle */
   html.has-grad-bg #scrub-section { position: relative; z-index: 2; }
   html.has-grad-bg #section-cases, html.has-grad-bg #gtm-simulators, html.has-grad-bg #section-skills,
   html.has-grad-bg #section-get-in-touch, html.has-grad-bg footer.site-footer { background: transparent; }
@@ -542,9 +542,10 @@
   @media (min-width: 901px) { #section-skills .tech-stack { justify-content: end; } }   /* the skill icons end on the right gutter */
   /* Landing page header: a little more see-through than the other pages (.88) */
   #mainnav { background: rgba(10,11,13,.72); }
-  /* Hero photo: the left half fades into the page background, behind the hero text */
-  #section-intro::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-    background: linear-gradient(90deg, rgba(10,11,13,.85) 0%, rgba(10,11,13,.55) 25%, rgba(10,11,13,0) 50%); }
+  /* Hero photo: the left half fades into the page background (the moving gradient), behind the hero text.
+     The gradient canvas sits above the photo; a second mask layer opens it over the left half of the screen.
+     The hero's bottom fade drops under the canvas (z-index 0) so it darkens only the photo, never the gradient. */
+  #section-intro::after { z-index: 0; }
   @media (max-width: 900px) {   /* the card deck still runs edge to edge on tablets and phones; the first card starts on the gutter */
     #section-cases .tw-card-container { margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gutter)); padding-left: var(--gutter); padding-right: var(--gutter); scroll-padding: 0 var(--gutter); }
   }
@@ -2235,7 +2236,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
    Move it to <body> so its own z-index (8500) puts it above the header. */
 (function () { var w = document.getElementById('wk'); if (w && w.parentElement !== document.body) document.body.appendChild(w); })();
 </script>
-<script defer src="assets/js/gradient-bg.js?v=3"></script>
+<script defer src="assets/js/gradient-bg.js?v=4"></script>
 <script>
 /* Hero headline: after the entrance (script.js adds .show to each word), stop clipping the line boxes so dodging words stay whole */
 (function () {

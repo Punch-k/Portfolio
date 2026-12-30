@@ -2,8 +2,8 @@
    Written for this site (no third-party code): one WebGL fragment shader on a fixed canvas.
    Colours: bronze #554226 drifting through deep navies (#03162D, #002027, #020210, #02152A),
    slow wave motion, a light film grain, and an offset that follows the page scroll.
-   Starts at the top of About (#scrub-section) (CSS mask, var --grad-top); pauses when the tab is hidden
-   or the section is above the screen; one still frame for reduced motion; plain dark background if no WebGL. */
+   Fills the page from the top of About (#scrub-section) down (CSS mask, var --grad-top) and the left half of the hero;
+   pauses when the tab is hidden; one still frame for reduced motion; plain dark background if no WebGL. */
 (function () {
   var start = document.getElementById('scrub-section');
   if (!start) return;
@@ -79,7 +79,7 @@
   function place() {
     var top = Math.round(start.getBoundingClientRect().top);
     cv.style.setProperty('--grad-top', Math.max(0, top) + 'px');
-    var vis = top < window.innerHeight;
+    var vis = true;   // always on screen: the hero's left half shows it too
     if (vis !== on) { on = vis; wake(); }
   }
   function draw() { gl.uniform1f(U.uTime, t); gl.uniform1f(U.uScroll, window.scrollY || 0); gl.drawArrays(gl.TRIANGLES, 0, 3); }
