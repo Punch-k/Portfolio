@@ -710,20 +710,28 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 .float-btn svg { flex-shrink: 0; }
 
 /* ─── MOBILE MENU ─────────────────────────────────────────── */
-#nav-toggle { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 36px; height: 36px; cursor: pointer; z-index: 600; background: none; border: none; padding: 4px; -webkit-tap-highlight-color: transparent; }
-#nav-toggle span { display: block; height: 1px; background: var(--fg); border-radius: 1px; transition: transform .35s var(--ease), opacity .25s, width .3s; }
-#nav-toggle span:nth-child(1) { width: 24px; }
-#nav-toggle span:nth-child(2) { width: 18px; }
-#nav-toggle span:nth-child(3) { width: 24px; }
-#nav-toggle.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); width: 24px; }
-#nav-toggle.open span:nth-child(2) { opacity: 0; width: 0; }
-#nav-toggle.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); width: 24px; }
-#mobile-menu { display: none; position: fixed; inset: 0; background: rgba(10,11,13,.97); backdrop-filter: blur(24px); z-index: 490; flex-direction: column; justify-content: center; align-items: center; gap: 0; padding: 6rem 2rem 3rem; }
-#mobile-menu.open { display: flex; }
-/* Phone menu: italic EB Garamond (same face as "Value Creation"), gold roman numerals, line that draws on tap. px units so the Gallery page (custom root size) matches. */
-#mobile-menu { counter-reset: mm; align-items: stretch; padding: 96px 40px 48px; }
-#mobile-menu a { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-weight: 600; font-size: 26px; line-height: 1.1; letter-spacing: .005em; color: rgba(237,233,224,.62); text-decoration: none; padding: 15px 4px; width: 100%; text-align: left; display: flex; align-items: baseline; gap: 16px; border-bottom: 1px solid rgba(237,233,224,.07); transition: color .25s, padding-left .35s var(--ease); }
-#mobile-menu a:first-child { border-top: 1px solid rgba(237,233,224,.07); }
+/* Menu button: a bar with an arrow; when the menu is open the arrow turns back towards the bar (tap to close) */
+#nav-toggle { display: none; align-items: center; justify-content: center; width: 36px; height: 36px; cursor: pointer; z-index: 600; background: none; border: none; padding: 0; color: #e3e3e3; -webkit-tap-highlight-color: transparent; }
+#nav-toggle svg { display: block; width: 24px; height: 24px; fill: currentColor; overflow: visible; }
+#nav-toggle .nt-bar, #nav-toggle .nt-tri { transform-box: fill-box; transform-origin: center; transition: transform .45s var(--ease); }
+#nav-toggle.open .nt-tri { transform: translateX(-1px) scaleX(-1); }
+#nav-toggle.open .nt-bar { transform: scaleY(.8); }
+@media (hover: hover) { #nav-toggle:not(.open):hover .nt-tri { transform: translateX(2px); } }
+#nav-toggle:focus-visible { outline: 1px solid var(--gold); outline-offset: 2px; border-radius: 6px; }
+/* Phone menu: a floating panel just under the header, as tall as its links (it scrolls only if the screen is shorter), over a dimmed page.
+   Sizes follow the screen height, so it fits short and tall phones. px units so the Gallery page (custom root size) matches. */
+#mobile-menu { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; counter-reset: mm; position: fixed; z-index: 490;
+  top: calc(var(--mm-top, 70px) + 4px); right: max(8px, calc(var(--mm-x, 18px) - 8px)); left: auto; bottom: auto; width: min(440px, calc(100vw - 16px));
+  max-height: calc(100vh - var(--mm-top, 70px) - 16px); max-height: calc(100dvh - var(--mm-top, 70px) - 16px); overflow-y: auto; overscroll-behavior: contain;
+  padding: clamp(4px, 1vh, 10px) 18px clamp(14px, 2.2vh, 20px); border-radius: 18px; border: 1px solid rgba(237,233,224,.09);
+  background: rgba(14,15,18,.95); -webkit-backdrop-filter: blur(24px) saturate(1.2); backdrop-filter: blur(24px) saturate(1.2);
+  box-shadow: 0 28px 60px -14px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.04);
+  transform-origin: top right; opacity: 0; transform: translateY(-10px) scale(.96); visibility: hidden; transition: opacity .22s, transform .3s var(--ease), visibility 0s .3s; }
+#mobile-menu.open { opacity: 1; transform: none; visibility: visible; transition: opacity .28s, transform .5s var(--ease); }
+.mm-scrim { position: fixed; inset: 0; z-index: 480; background: rgba(4,5,7,.6); opacity: 0; visibility: hidden; transition: opacity .3s, visibility 0s .3s; -webkit-tap-highlight-color: transparent; }
+#mobile-menu.open ~ .mm-scrim { opacity: 1; visibility: visible; transition: opacity .3s; }
+@media print { .mm-scrim { display: none !important; } }
+#mobile-menu a { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-weight: 600; font-size: clamp(18px, 3vh, 26px); font-size: clamp(18px, 3dvh, 26px); line-height: 1.1; letter-spacing: .005em; color: rgba(237,233,224,.62); text-decoration: none; padding: clamp(6px, 1.4vh, 13px) 4px; padding: clamp(6px, 1.4dvh, 13px) 4px; width: 100%; text-align: left; display: flex; align-items: baseline; gap: 16px; border-bottom: 1px solid rgba(237,233,224,.07); transition: color .25s, padding-left .35s var(--ease); }
 #mobile-menu a:not(.mob-cta)::before { counter-increment: mm; content: counter(mm, upper-roman) "."; font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 500; font-size: 10px; letter-spacing: .22em; color: var(--gold); min-width: 30px; transform: translateY(-4px); }
 #mobile-menu a:not(.mob-cta)::after { content: ""; flex: 1; height: 1px; align-self: center; margin-left: 6px; background: linear-gradient(90deg, rgba(201,168,76,.45), rgba(201,168,76,0)); transform: scaleX(.2); transform-origin: left; transition: transform .45s var(--ease); }
 #mobile-menu a:hover, #mobile-menu a:active, #mobile-menu a:focus-visible { color: var(--gold); padding-left: 12px; outline: none; }
@@ -731,8 +739,8 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 #mobile-menu.open a { animation: mmIn .6s var(--ease) both; }
 #mobile-menu.open a:nth-child(2) { animation-delay: .05s; } #mobile-menu.open a:nth-child(3) { animation-delay: .1s; } #mobile-menu.open a:nth-child(4) { animation-delay: .15s; } #mobile-menu.open a:nth-child(5) { animation-delay: .2s; } #mobile-menu.open a:nth-child(6) { animation-delay: .27s; }
 @keyframes mmIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { #mobile-menu.open a { animation: none; } }
-#mobile-menu .mob-cta { margin-top: 32px; justify-content: center; font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 500; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg); border: 1px solid rgba(201,168,76,.5); padding: 14px 38px; background: transparent; transition: background .3s, color .3s; }
+@media (prefers-reduced-motion: reduce) { #mobile-menu.open a { animation: none; } #mobile-menu, #mobile-menu.open, #nav-toggle .nt-bar, #nav-toggle .nt-tri { transition: none; } }
+#mobile-menu .mob-cta { margin-top: clamp(12px, 2.4vh, 22px); margin-top: clamp(12px, 2.4dvh, 22px); justify-content: center; font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 500; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg); border: 1px solid rgba(201,168,76,.5); padding: clamp(10px, 1.6vh, 14px) 38px; padding: clamp(10px, 1.6dvh, 14px) 38px; background: transparent; transition: background .3s, color .3s; }
 #mobile-menu .mob-cta:hover { background: var(--gold); color: var(--bg); border-color: var(--gold); }
 
 /* ─── STAGGERED ITEMS ─────────────────────────────────────── */
@@ -817,7 +825,6 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 
 @media (max-width: 380px) {
   .btn-pri { font-size: .68rem; padding: .8rem 1.2rem; }
-  #mobile-menu a { font-size: 24px; }
 }
 
 /* Kills custom cursors and 3D hover effects on touch screens */
@@ -947,18 +954,17 @@ a.word-link:hover, a.word-link:focus-visible { color: var(--fg); text-decoration
 .nav-links .nav-dd-menu a:hover, .nav-links .nav-dd-menu a:focus-visible { color: var(--fg); padding-left: 26px; outline: none; }
 .nav-links .nav-dd-menu a[aria-current="page"] { color: var(--gold); }
 /* Phone menu: Resources is a numbered row like the others; tapping it opens Simulators and SCM Compendium below it */
-#mobile-menu .mob-dd { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-weight: 600; font-size: 26px; line-height: 1.1; letter-spacing: .005em; color: rgba(237,233,224,.62); background: none; border: 0; border-bottom: 1px solid rgba(237,233,224,.07); border-radius: 0; padding: 15px 4px; width: 100%; text-align: left; display: flex; align-items: baseline; gap: 16px; cursor: pointer; transition: color .25s, padding-left .35s var(--ease); -webkit-tap-highlight-color: transparent; }
+#mobile-menu .mob-dd { font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-weight: 600; font-size: clamp(18px, 3vh, 26px); font-size: clamp(18px, 3dvh, 26px); line-height: 1.1; letter-spacing: .005em; color: rgba(237,233,224,.62); background: none; border: 0; border-bottom: 1px solid rgba(237,233,224,.07); border-radius: 0; padding: clamp(6px, 1.4vh, 13px) 4px; padding: clamp(6px, 1.4dvh, 13px) 4px; width: 100%; text-align: left; display: flex; align-items: baseline; gap: 16px; cursor: pointer; transition: color .25s, padding-left .35s var(--ease); -webkit-tap-highlight-color: transparent; }
 #mobile-menu .mob-dd::before { counter-increment: mm; content: counter(mm, upper-roman) "."; font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 500; font-size: 10px; letter-spacing: .22em; color: var(--gold); min-width: 30px; transform: translateY(-4px); }
 #mobile-menu .mob-dd::after { content: ""; width: 7px; height: 7px; margin: 0 8px 0 auto; align-self: center; border-right: 1px solid var(--gold); border-bottom: 1px solid var(--gold); transform: translateY(-3px) rotate(45deg); transition: transform .35s var(--ease); }
 #mobile-menu .mob-dd[aria-expanded="true"]::after { transform: translateY(2px) rotate(-135deg); }
 #mobile-menu .mob-dd:hover, #mobile-menu .mob-dd:focus-visible, #mobile-menu .mob-dd[aria-expanded="true"] { color: var(--gold); outline: none; }
 #mobile-menu .mob-dd-list { display: flex; flex-direction: column; }
 #mobile-menu .mob-dd-list[hidden] { display: none; }
-#mobile-menu .mob-dd-list a { font-size: 20px; padding: 11px 4px 11px 50px; }
+#mobile-menu .mob-dd-list a { font-size: clamp(16px, 2.4vh, 20px); font-size: clamp(16px, 2.4dvh, 20px); padding: clamp(5px, 1.1vh, 10px) 4px clamp(5px, 1.1vh, 10px) 50px; padding: clamp(5px, 1.1dvh, 10px) 4px clamp(5px, 1.1dvh, 10px) 50px; }
 #mobile-menu .mob-dd-list a:first-child { border-top: 0; }
 #mobile-menu .mob-dd-list a::before { content: none; }
 #mobile-menu .mob-dd-list a:hover, #mobile-menu .mob-dd-list a:active, #mobile-menu .mob-dd-list a:focus-visible { padding-left: 58px; }
 #mobile-menu .mob-dd-list a[aria-current="page"] { color: var(--gold); }
 #mobile-menu.open .mob-dd { animation: mmIn .6s var(--ease) both .15s; }
-@media (max-width: 380px) { #mobile-menu .mob-dd { font-size: 24px; } #mobile-menu .mob-dd-list a { font-size: 19px; } }
 @media (prefers-reduced-motion: reduce) { .nav-dd-menu, .nav-dd-btn svg, #mobile-menu .mob-dd::after { transition: none; } #mobile-menu.open .mob-dd { animation: none; } }

@@ -120,7 +120,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Buenard:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
    <!-- ── Stylesheet ────────────────────────────────────── -->
-  <link rel="stylesheet" href="assets/css/style.css?v=24">
+  <link rel="stylesheet" href="assets/css/style.css?v=25">
   <style>
     /* Homepage gold matches the logo (#d3982a); hover uses the logo's lighter highlight. */
     :root { --gold: #d3982a; --gold-hover: #e3a42d; }
@@ -779,8 +779,8 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
         </li>
     </ul>
     <a class="nav-cta" href="#section-get-in-touch"><span>Let's Connect ↗</span></a>
-    <button id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
-        <span></span><span></span><span></span>
+    <button id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect class="nt-bar" x="9" y="3" width="2" height="18"/><path class="nt-tri" d="M13 7v10l5-5z"/></svg>
     </button>
 </nav>
 
@@ -2246,6 +2246,6 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
   var t = setInterval(function () { if (last.classList.contains('show')) { clearInterval(t); setTimeout(free, 1800); } }, 200);   /* fallback, e.g. reduced motion */
 })();
 </script>
-<script src="assets/js/nav-dd.js?v=1" defer></script>
+<script src="assets/js/nav-dd.js?v=2" defer></script>
 </body>
 </html>

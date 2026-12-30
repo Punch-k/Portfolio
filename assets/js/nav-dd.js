@@ -1,4 +1,5 @@
 /* Header Resources menu (desktop) and the phone-menu Resources row: open/close on click, tap and keyboard.
+   Phone menu panel: dimmed page behind it, closes on a tap outside or Escape.
    The desktop menu also opens on hover (CSS). Loaded on every page with the site header. */
 (function () {
   document.querySelectorAll('.nav-dd').forEach(function (dd) {
@@ -20,4 +21,25 @@
       list.hidden = !open;
     });
   });
+})();
+/* Phone menu panel. Each page keeps its own open/close code on #nav-toggle; this only adds the dimmed layer behind the panel
+   (a tap on it, or Escape, closes the menu through that same button), places the panel just under the header and keeps the button's label right. */
+(function () {
+  var toggle = document.getElementById('nav-toggle'), menu = document.getElementById('mobile-menu'), nav = document.getElementById('mainnav');
+  if (!toggle || !menu) return;
+  var scrim = document.createElement('div');
+  scrim.className = 'mm-scrim'; scrim.setAttribute('aria-hidden', 'true');
+  menu.parentNode.appendChild(scrim);   /* after the menu, so the CSS can show it with #mobile-menu.open ~ .mm-scrim */
+  function isOpen() { return menu.classList.contains('open'); }
+  function place() {
+    if (!nav) return;
+    menu.style.setProperty('--mm-top', Math.round(nav.getBoundingClientRect().bottom) + 'px');
+    menu.style.setProperty('--mm-x', getComputedStyle(nav).paddingRight);
+  }
+  function sync() { var open = isOpen(); toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); if (open) place(); }
+  new MutationObserver(sync).observe(menu, { attributes: true, attributeFilter: ['class'] });
+  sync();
+  scrim.addEventListener('click', function () { if (isOpen()) toggle.click(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && isOpen()) { toggle.click(); toggle.focus(); } });
+  window.addEventListener('resize', function () { if (isOpen()) place(); }, { passive: true });
 })();
