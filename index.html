@@ -118,9 +118,9 @@
   <!-- ── Fonts: preconnect first, then stylesheet ───────── -->
  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Buenard:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
    <!-- ── Stylesheet ────────────────────────────────────── -->
-  <link rel="stylesheet" href="assets/css/style.css?v=27">
+  <link rel="stylesheet" href="assets/css/style.css?v=28">
   <style>
     /* Homepage gold matches the logo (#d3982a); hover uses the logo's lighter highlight. */
     :root { --gold: #d3982a; --gold-hover: #e3a42d; }
@@ -152,21 +152,20 @@
     #scrub-text { font-size: clamp(1.1rem, 2.75vw, 2.125rem); text-wrap: pretty; }
     @media (max-width: 900px) { #h-sub { margin-bottom: .6rem; } }
     /* Smaller headline, hero block centred so there is no empty band above the eyebrow */
-    .hero-hl { font-size: clamp(2.5rem, 5.5vw, 5rem); margin: 0 0 1.3rem; font-family: var(--display); font-weight: inherit; }   /* the page h1 (browser h1 margin and bold reset); same size as the Real Cases. heading */
+    .hero-hl { font-family: var(--display); font-weight: 500; font-size: clamp(2.4rem, 4.3vw, 4.25rem); line-height: 1.06; letter-spacing: -.01em; margin: 0 0 1.3rem; }   /* the page h1: EB Garamond, two lines (Bridging the Gap / from Strategy to Performance) */
+    .hero-hl em { font-size: 1em; font-style: italic; font-weight: 400; color: rgba(237,233,224,.78); }   /* "to Performance": same size, italic */
+    /* Greeting above the headline */
+    .hero-hello { font-size: 1rem; color: rgba(237,233,224,.72); margin: 0 0 1.25rem; opacity: 0; transform: translateY(14px); transition: opacity .7s .1s, transform .7s .1s var(--ease); }
+    .hero-hello.show { opacity: 1; transform: none; }
     .hero-creds { font-family: var(--sans); font-size: .74rem; letter-spacing: .05em; line-height: 1.7; color: rgba(237,233,224,.62); max-width: 700px; margin: 0; opacity: 0; transform: translateY(14px); transition: opacity .7s .95s, transform .7s .95s var(--ease); }
     .hero-creds.show { opacity: 1; transform: none; }
     .hero-creds i { font-style: normal; color: rgba(211,152,42,.75); margin: 0 .1rem 0 .45rem; }
     .hero-creds > span { white-space: nowrap; }
     @media (max-width: 600px) { .hero-creds { font-size: .68rem; } }
-    @media (prefers-reduced-motion: reduce) { .hero-hl .word, .hero-sub, .hero-creds, .hero-actions { transform: none; opacity: 1; transition: none; } }   /* EB Garamond, like the section headings */
-    .hero-hl > .line-mask { font-family: 'Buenard', Georgia, serif; font-weight: 700; }   /* Bridging the Gap in Buenard Bold; Strategy-to-Performance (em) keeps its Garamond italic */
-    .hero-hl .line-mask { white-space: nowrap; }   /* each headline line stays on one line (no break at the hyphens) */
-    .hero-hl em { font-size: clamp(2.6rem, 7.2vw, 6.6rem); }   /* second line (Strategy-to-Performance) */
-    @media (min-width: 901px) { .hero-hl em { font-size: clamp(2.6rem, 5.6vw, 6.6rem); } }
-    @media (min-width: 1200px) { .hero-hl em { font-size: clamp(2.6rem, 6.1vw, 5.6rem); } }
-    @media (max-width: 600px) { .hero-hl { font-size: min(2.5rem, calc((100vw - 64px) / 7.65)); } .hero-hl em { font-size: min(2.6rem, calc((100vw - 64px) / 10.05)); } }   /* phones: each line as large as fits the screen width */
+    @media (prefers-reduced-motion: reduce) { .hero-hl .word, .hero-hello, .hero-sub, .hero-creds, .hero-actions { transform: none; opacity: 1; transition: none; } }   /* EB Garamond, like the section headings */
+    .hero-hl .line-mask { white-space: nowrap; }   /* each headline line stays on one line */
+    @media (max-width: 600px) { .hero-hl .hl-l2 em { display: block; } }   /* phones: "to Performance" gets its own line */
     @media (max-width: 900px) { #h-sub { display: none; } }   /* phones and tablets: no intro paragraph under the headline */
-    @media (min-width: 901px) { .hero-hl { font-size: clamp(2.625rem, 5.775vw, 5.25rem); } }   /* desktop: first line 5% larger than the Real Cases. heading */
     #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
     /* Skills rows: base sizes are the close-up; the pulled-back view scales the whole stack down, so type stays crisp */
@@ -316,10 +315,11 @@
     /* About statement ("I bring capacity planning…") is desktop/tablet only; hidden on phones */
     @media (max-width: 600px) { #scrub-text { display: none; } }
     @media (max-width: 600px) { #scrub-section .about-head-row { margin-bottom: 0; } #scrub-section .scrub-layout { row-gap: 1.5rem; } }   /* no paragraph on phones, so no paragraph gap: 24px from "What I Do Best" to the buttons */
-    /* Hero copy + buttons share the About section's left edge (set by script below) */
-    #section-intro { padding-left: var(--about-x, clamp(1.5rem, 5vw, 3rem)); }
+    /* Page gutter: every section lines up with the header, the name on the left and Let's Connect on the right */
+    :root { --gutter: clamp(1rem, 4vw, 2.5rem); }
+    #section-intro { padding-left: var(--gutter); padding-right: var(--gutter); }
     #pulse-wire .pulse-wire-tag { padding: .8rem .9rem .8rem 0; }
-    footer.site-footer { flex-wrap: nowrap; justify-content: flex-start; gap: .9rem; padding-left: var(--ft-x, 2rem); padding-right: var(--ft-x, 2rem); }
+    footer.site-footer { flex-wrap: nowrap; justify-content: flex-start; gap: .9rem; padding-left: 0; padding-right: 0; }   /* the page gutter already sets its edges */
     footer.site-footer .footer-left { flex: none; }
     footer.site-footer .ft-sep { margin-left: .6rem; }
     @media (max-width: 600px) { footer.site-footer { flex-direction: column; align-items: stretch; } footer.site-footer .ft-sep { display: none; } }
@@ -531,6 +531,23 @@
   html.has-grad-bg #scrub-section { position: relative; z-index: 2; }
   html.has-grad-bg #section-cases, html.has-grad-bg #gtm-simulators, html.has-grad-bg #section-skills,
   html.has-grad-bg #section-get-in-touch, html.has-grad-bg footer.site-footer { background: transparent; }
+  /* Page gutter (continued): the sections sit inside #scrub-section, which carries the gutter; their own side padding and centred 1200px columns go */
+  .hero-pulse { right: var(--gutter); }
+  #scrub-section.intro-copy { max-width: none; padding-left: var(--gutter); padding-right: var(--gutter); }
+  #scrub-section .scrub-layout { max-width: none; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
+  #section-cases, #section-skills, #section-get-in-touch { padding-left: 0; padding-right: 0; }
+  #section-cases .exp-layout, #section-skills .exp-layout, #section-get-in-touch .connect-grid { max-width: none; margin-left: 0; margin-right: 0; }
+  #section-skills .sk-orbit { margin-left: 0; margin-right: 0; }
+  #section-cases .dash-table-wrap { max-width: none; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
+  @media (min-width: 901px) { #section-skills .tech-stack { justify-content: end; } }   /* the skill icons end on the right gutter */
+  /* Landing page header: a little more see-through than the other pages (.88) */
+  #mainnav { background: rgba(10,11,13,.72); }
+  /* Hero photo: the left half fades into the page background, behind the hero text */
+  #section-intro::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background: linear-gradient(90deg, rgba(10,11,13,.85) 0%, rgba(10,11,13,.55) 25%, rgba(10,11,13,0) 50%); }
+  @media (max-width: 900px) {   /* the card deck still runs edge to edge on tablets and phones; the first card starts on the gutter */
+    #section-cases .tw-card-container { margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gutter)); padding-left: var(--gutter); padding-right: var(--gutter); scroll-padding: 0 var(--gutter); }
+  }
   </style>
 <style>
 /* ===== "View My Work" overlay (Experience + Certifications) ===== */
@@ -786,17 +803,16 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 <section id="section-intro" aria-label="Hero">
   <div id="hero-bg" role="img" aria-label="MSU Spartan Stadium"></div>
   <div class="hero-content">
+    <p class="hero-hello" id="h-hello"><span class="hi-wave" aria-hidden="true">&#128075;</span> Hi, I’m Prapanch, or Punch for short.</p>
     <h1 class="hero-hl" id="h-hl">
       <span class="line-mask">
         <span class="word" style="transition-delay:.2s">Bridging</span>&nbsp;<span class="word" style="transition-delay:.3s">the</span>&nbsp;<span class="word" style="transition-delay:.4s">Gap</span>
       </span>
-      <em><span class="line-mask">
-        <span class="word" style="transition-delay:.5s">Strategy-to-Performance</span>
-      </span></em>
+      <span class="line-mask hl-l2">
+        <span class="word" style="transition-delay:.5s">from</span>&nbsp;<span class="word" style="transition-delay:.55s">Strategy</span> <em><span class="word" style="transition-delay:.6s">to</span>&nbsp;<span class="word" style="transition-delay:.65s">Performance</span></em>
+      </span>
     </h1>
-    <p class="hero-sub" id="h-sub">
-      <span class="hi-wave" aria-hidden="true">&#128075;</span> Hi, I’m Prapanch, or Punch for short. Engineer at heart, and love optimizing for performance. My five-plus years of experience spans project management, automotive supplier relations and enterprise compliance, with a steady focus on operational excellence and risk.
-    </p>
+    <p class="hero-sub" id="h-sub">I lead S&amp;OP, sourcing and operations improvement programs that turn supply chain plans into results a business can measure. Five-plus years across project management, automotive supplier relations and enterprise compliance.</p>
     <p class="hero-creds" id="h-creds"><span>MBA, Michigan State – Supply Chain</span> <span>(May 2026)</span><i aria-hidden="true">·</i> <span>AWS Certified AI Business Strategist</span></p>
     <div class="hero-actions" id="h-act">
       <a class="btn-pri mag" href="#work" data-wk-open="exp"><span>View My Work ↗</span></a>
@@ -839,7 +855,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 /* Hero entrance starts as soon as the hero is parsed (not after GSAP and script.js download), so phones see the text sooner */
 requestAnimationFrame(function () { requestAnimationFrame(function () {
   document.body.classList.add('loaded');
-  document.querySelectorAll('#h-hl .word, #h-sub, #h-creds, #h-act').forEach(function (el) { el.classList.add('show'); });
+  document.querySelectorAll('#h-hello, #h-hl .word, #h-sub, #h-creds, #h-act').forEach(function (el) { el.classList.add('show'); });
 }); });
 </script>
 <script>
@@ -864,8 +880,8 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
   var stage = ps.querySelector('.cert-stage'), first = hl.querySelector('.line-mask') || hl,
       sub = document.getElementById('h-sub'), label = ps.querySelector('.proj-head'), tile = ps.querySelector('.proj-tile'),
       creds = document.getElementById('h-creds'), fin = ps.querySelectorAll('.proj-tile')[1],
-      nav = document.getElementById('mainnav'), vcLine = hl.querySelector('em .line-mask') || hl, vcEnd = document.createElement('span');
-  vcEnd.setAttribute('aria-hidden', 'true'); vcEnd.style.cssText = 'display:inline-block;width:0;height:0';   /* zero-size marker: its top is the baseline of "Strategy-to-Performance" */
+      nav = document.getElementById('mainnav'), vcLine = hl.querySelector('.hl-l2 em') || hl.querySelector('.hl-l2') || hl, vcEnd = document.createElement('span');
+  vcEnd.setAttribute('aria-hidden', 'true'); vcEnd.style.cssText = 'display:inline-block;width:0;height:0';   /* zero-size marker: its top is the baseline of "from Strategy to Performance" */
   vcLine.appendChild(vcEnd);
   function headTop() {   /* top of the head in section coordinates, before any scroll parallax */
     var W = bg.offsetWidth, H = bg.offsetHeight, k = Math.max(W, H) / IMG, y = (H - IMG * k) / 2 + HEAD_Y * k;
@@ -1733,7 +1749,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
 <!-- ── SCRIPTS ────────────────────────────────────────── -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="assets/js/script.js?v=6"></script>
+<script src="assets/js/script.js?v=7"></script>
 <script>
 /* Supply Chain Pulse: renders data/pulse.json (refreshed every 6h by a GitHub Action). Hides itself if the data is missing. */
 (function () {
@@ -2220,20 +2236,6 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
 (function () { var w = document.getElementById('wk'); if (w && w.parentElement !== document.body) document.body.appendChild(w); })();
 </script>
 <script defer src="assets/js/gradient-bg.js?v=3"></script>
-<script>
-/* Align the hero copy with the About section's content edge at every width */
-(function () {
-  var ref = document.querySelector('#scrub-section .about-head-row'), root = document.documentElement;
-  if (!ref) return;
-  var ft = document.querySelector('footer.site-footer');
-  function set() {
-    var x = Math.round(ref.getBoundingClientRect().left);
-    root.style.setProperty('--about-x', x + 'px');
-    if (ft) root.style.setProperty('--ft-x', Math.max(0, x - Math.round(ft.getBoundingClientRect().left)) + 'px');
-  }
-  set(); window.addEventListener('resize', set, { passive: true }); window.addEventListener('load', set);
-})();
-</script>
 <script>
 /* Hero headline: after the entrance (script.js adds .show to each word), stop clipping the line boxes so dodging words stay whole */
 (function () {

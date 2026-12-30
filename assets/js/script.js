@@ -243,7 +243,7 @@ if (isDesktop) {
             const dist = Math.sqrt(dx * dx + dy * dy), radius = 200;
             if (dist < radius) {
                 const force = (radius - dist) / radius;
-                const amp = word.closest('em') ? 35 : 17.5;   /* first line (Product x Project) moves half as far as Value Creation */
+                const amp = word.closest('.hl-l2') ? 35 : 17.5;   /* line 1 (Bridging the Gap) moves half as far as line 2 */
                 word.style.transform = `translate(${-(dx / dist) * force * amp}px,${-(dy / dist) * force * amp}px)`;
                 word.style.transition = 'transform .1s ease-out';
             } else {
