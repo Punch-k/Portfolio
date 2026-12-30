@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:57+00:00",
+ "updated": "2026-12-30T06:22+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,10 +156,22 @@
  ],
  "news": [
   {
-   "title": "The Southern Tyrrhenian and Ionian Sea Port Authority renews concession at Gioia Tauro",
-   "link": "https://container-news.com/the-southern-tyrrhenian-and-ionian-sea-port-authority-renews-concession-at-gioia-tauro/",
+   "title": "DACHSER moves to acquire French food logistics specialist Chabas",
+   "link": "https://container-news.com/dachser-moves-to-acquire-french-food-logistics-specialist-chabas/",
    "source": "Container News",
-   "date": "2026-12-29T19:00:39+00:00"
+   "date": "2026-12-30T06:00:49+00:00"
+  },
+  {
+   "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+   "link": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
+   "source": "gCaptain",
+   "date": "2026-12-29T23:55:41+00:00"
+  },
+  {
+   "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
+   "link": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard",
+   "source": "FreightWaves",
+   "date": "2026-12-29T21:55:42+00:00"
   },
   {
    "title": "Trump Issues Call to Curb Corporate Offshoring",
@@ -180,18 +192,6 @@
    "date": "2026-12-29T16:40:28+00:00"
   },
   {
-   "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
-   "link": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/",
-   "source": "gCaptain",
-   "date": "2026-12-29T16:19:50+00:00"
-  },
-  {
-   "title": "Eighteen Months In, English Out-Of-Service Orders Have Parked More Than 38,000 Drivers And A State-By-State Patchwork Decides Who Gets Stopped",
-   "link": "https://www.freightwaves.com/news/eighteen-months-in-english-out-of-service-orders-have-parked-more-than-38000-drivers-and-a-state-by-state-patchwork-decides-who-gets-stopped",
-   "source": "FreightWaves",
-   "date": "2026-12-29T16:04:14+00:00"
-  },
-  {
    "title": "Rising costs drive opposing trends in the US parcel market",
    "link": "https://theloadstar.com/rising-costs-drive-opposing-trends-in-the-us-parcel-market/",
    "source": "The Loadstar",
@@ -204,28 +204,28 @@
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "COSCO and OOCL to launch new China–New Zealand Express service",
-   "link": "https://container-news.com/cosco-and-oocl-to-launch-new-china-new-zealand-express-service/",
+   "title": "Explainer: How ports and geopolitics collide",
+   "link": "https://container-news.com/explainer-how-ports-and-geopolitics-collide/",
    "source": "Container News",
-   "date": "2026-12-29T16:38:57+00:00"
+   "date": "2026-12-30T03:32:48+00:00"
+  },
+  {
+   "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
+   "link": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/",
+   "source": "gCaptain",
+   "date": "2026-12-29T20:36:10+00:00"
+  },
+  {
+   "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
+   "link": "https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing",
+   "source": "FreightWaves",
+   "date": "2026-12-29T20:04:04+00:00"
   },
   {
    "title": "Samudera extends newbuild push with Japanese boxship deal",
    "link": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
    "source": "Splash247",
    "date": "2026-12-29T16:35:35+00:00"
-  },
-  {
-   "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
-   "link": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
-   "source": "gCaptain",
-   "date": "2026-12-29T16:08:35+00:00"
-  },
-  {
-   "title": "UPS seeks court order to recover 170K stranded parcels from UniUni",
-   "link": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni",
-   "source": "FreightWaves",
-   "date": "2026-12-29T15:57:20+00:00"
   },
   {
    "title": "Trump's Remarks Raise Concerns in Taiwan Over U.S. Policy Shift",
@@ -252,28 +252,28 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
+   "title": "Valenciaport records increased container handling in November",
+   "link": "https://container-news.com/valenciaport-records-increased-container-handling-in-november/",
+   "source": "Container News",
+   "date": "2026-12-29T21:56:40+00:00"
+  },
+  {
+   "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
+   "link": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/",
+   "source": "gCaptain",
+   "date": "2026-12-29T20:28:29+00:00"
+  },
+  {
+   "title": "Battery boom drives overhaul of US hazmat transport rules",
+   "link": "https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules",
+   "source": "FreightWaves",
+   "date": "2026-12-29T20:02:10+00:00"
+  },
+  {
    "title": "Aker Solutions scores Equinor platform revamp work",
    "link": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
    "source": "Splash247",
    "date": "2026-12-29T16:32:44+00:00"
-  },
-  {
-   "title": "PCS Software names Danielle Villegas CEO, pushes “all the chips” into Cortex AI",
-   "link": "https://www.freightwaves.com/news/pcs-software-names-danielle-villegas-ceo-pushes-all-the-chips-into-cortex-ai",
-   "source": "FreightWaves",
-   "date": "2026-12-29T15:52:56+00:00"
-  },
-  {
-   "title": "Interview with Wiley Strahan, SVP of M&A and Strategy at Weber Logistics: Turning acquisitions into operational advantages",
-   "link": "https://container-news.com/interview-with-wiley-strahan-svp-of-ma-and-strategy-at-weber-logistics-turning-acquisitions-into-operational-advantages/",
-   "source": "Container News",
-   "date": "2026-12-29T14:05:17+00:00"
-  },
-  {
-   "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms",
-   "link": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/",
-   "source": "gCaptain",
-   "date": "2026-12-29T09:07:05+00:00"
   },
   {
    "title": "UniUni Shuts up Shop",
