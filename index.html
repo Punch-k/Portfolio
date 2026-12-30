@@ -159,13 +159,14 @@
     .hero-creds > span { white-space: nowrap; }
     @media (max-width: 600px) { .hero-creds { font-size: .68rem; } }
     @media (prefers-reduced-motion: reduce) { .hero-hl .word, .hero-sub, .hero-creds, .hero-actions { transform: none; opacity: 1; transition: none; } }   /* EB Garamond, like the section headings */
-    .hero-hl > .line-mask { font-family: 'Buenard', Georgia, serif; font-weight: 700; }   /* Product x Project in Buenard Bold; Value Creation (em) keeps its Garamond italic */
-    .hero-hl em { font-size: clamp(2.6rem, 7.2vw, 6.6rem); }   /* Value Creation keeps the old headline size; only PRODUCT x PROJECT is halved */
+    .hero-hl > .line-mask { font-family: 'Buenard', Georgia, serif; font-weight: 700; }   /* Bridging the Gap in Buenard Bold; Strategy-to-Performance (em) keeps its Garamond italic */
+    .hero-hl .line-mask { white-space: nowrap; }   /* each headline line stays on one line (no break at the hyphens) */
+    .hero-hl em { font-size: clamp(2.6rem, 7.2vw, 6.6rem); }   /* second line (Strategy-to-Performance) */
     @media (min-width: 901px) { .hero-hl em { font-size: clamp(2.6rem, 5.6vw, 6.6rem); } }
     @media (min-width: 1200px) { .hero-hl em { font-size: clamp(2.6rem, 6.1vw, 5.6rem); } }
-    @media (max-width: 600px) { .hero-hl em { font-size: min(2.6rem, calc((100vw - 84px) / 10.7)); } }
-    @media (max-width: 600px) { .hero-hl { font-size: min(2.5rem, calc((100vw - 64px) / 8.0)); } }   /* phones: heading size, shrinking only if Product x Project would wrap */
-    @media (min-width: 901px) { .hero-hl { font-size: clamp(2.625rem, 5.775vw, 5.25rem); } }   /* desktop: Product x Project 5% larger than the Real Cases. heading */
+    @media (max-width: 600px) { .hero-hl { font-size: min(2.5rem, calc((100vw - 64px) / 7.65)); } .hero-hl em { font-size: min(2.6rem, calc((100vw - 64px) / 10.05)); } }   /* phones: each line as large as fits the screen width */
+    @media (max-width: 900px) { #h-sub { display: none; } }   /* phones and tablets: no intro paragraph under the headline */
+    @media (min-width: 901px) { .hero-hl { font-size: clamp(2.625rem, 5.775vw, 5.25rem); } }   /* desktop: first line 5% larger than the Real Cases. heading */
     #section-intro { justify-content: flex-end; padding-top: clamp(8rem, 12vw, 11rem); }   /* writeup lower, more space above */
     @media (max-width: 900px) { .hero-sub { font-size: .795rem; } }
     /* Skills rows: base sizes are the close-up; the pulled-back view scales the whole stack down, so type stays crisp */
@@ -248,7 +249,6 @@
     .proj-logo img { width: 100%; height: 100%; display: block; object-fit: cover; filter: grayscale(1); transition: filter .35s; } /* black & white until hovered */
     .proj-tile:hover .proj-logo img, .proj-tile:focus-visible .proj-logo img { filter: none; }
     .proj-tile:hover .proj-logo, .proj-tile:focus-visible .proj-logo { transform: rotate(0) scale(1.1); box-shadow: 0 0 0 1px rgba(211,152,42,.8), 0 0 22px rgba(211,152,42,.45), 0 12px 26px rgba(0,0,0,.5); }
-    .hero-hl .hl-x { text-transform: none; color: var(--gold); font-size: .62em; vertical-align: .18em; }   /* "Product x Project" */
     /* Certification badges above the projects: no box, the badges crossfade every 3.5 s (paused on hover) with a light gold glow */
     .cert-tile { display: flex; justify-content: center; margin: 0 0 1.4rem; text-decoration: none; }
     .cert-stage { position: relative; flex: none; width: 190px; height: 190px; }
@@ -790,10 +790,10 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
   <div class="hero-content">
     <h1 class="hero-hl" id="h-hl">
       <span class="line-mask">
-        <span class="word" style="transition-delay:.2s">Product</span>&nbsp;<span class="word hl-x" style="transition-delay:.3s">x</span>&nbsp;<span class="word" style="transition-delay:.4s">Project</span>
+        <span class="word" style="transition-delay:.2s">Bridging</span>&nbsp;<span class="word" style="transition-delay:.3s">the</span>&nbsp;<span class="word" style="transition-delay:.4s">Gap</span>
       </span>
       <em><span class="line-mask">
-        <span class="word" style="transition-delay:.5s">Value</span>&nbsp;<span class="word" style="transition-delay:.7s">Creation</span>
+        <span class="word" style="transition-delay:.5s">Strategy-to-Performance</span>
       </span></em>
     </h1>
     <p class="hero-sub" id="h-sub">
@@ -846,8 +846,8 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
 </script>
 <script>
 /* Hero layout (desktop): the whole block (headline to Scroll to Explore) moves up so the headline's capitals start level
-   with the top of my head in the stadium photo. The badge, starburst included, is as wide as the SCOPSim and FinSTR boxes
-   and its bottom is level with the bottom of "Value Creation"; if that would put the badge under the header, the headline
+   with the top of my head in the stadium photo. The badge, starburst included, is 93% as wide as the SCOPSim and FinSTR boxes (centred over them)
+   and its bottom is level with the bottom of "Strategy-to-Performance"; if that would put the badge under the header, the headline
    block moves down instead. Then the paragraph, buttons and Scroll to Explore move down (headline fixed) so the paragraph's
    first line starts level with the top of the SCOPSim box. */
 (function () {
@@ -867,7 +867,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
       sub = document.getElementById('h-sub'), label = ps.querySelector('.proj-head'), tile = ps.querySelector('.proj-tile'),
       creds = document.getElementById('h-creds'), fin = ps.querySelectorAll('.proj-tile')[1],
       nav = document.getElementById('mainnav'), vcLine = hl.querySelector('em .line-mask') || hl, vcEnd = document.createElement('span');
-  vcEnd.setAttribute('aria-hidden', 'true'); vcEnd.style.cssText = 'display:inline-block;width:0;height:0';   /* zero-size marker: its top is the baseline of "Value Creation" */
+  vcEnd.setAttribute('aria-hidden', 'true'); vcEnd.style.cssText = 'display:inline-block;width:0;height:0';   /* zero-size marker: its top is the baseline of "Strategy-to-Performance" */
   vcLine.appendChild(vcEnd);
   function headTop() {   /* top of the head in section coordinates, before any scroll parallax */
     var W = bg.offsetWidth, H = bg.offsetHeight, k = Math.max(W, H) / IMG, y = (H - IMG * k) / 2 + HEAD_Y * k;
@@ -883,8 +883,8 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
       var lift = top(first, sec) + cap(first) - Math.max(96, headTop());
       if (lift > 0) content.style.marginBottom = Math.round(lift) + 'px';
     }
-    if (stage && tile) {   /* the badge is drawn at 121% of the stage and its starburst adds 10.5px each side: that total matches the box width */
-      var size = Math.max(110, Math.round((tile.offsetWidth - 21) / 1.21));
+    if (stage && tile) {   /* the badge is drawn at 121% of the stage and its starburst adds 10.5px each side: that total is 93% of the box width */
+      var size = Math.max(110, Math.round((.93 * tile.offsetWidth - 21) / 1.21));
       stage.style.width = stage.style.height = size + 'px';
     }
     var s = stage ? stage.offsetHeight : 0, burst = 1.21 * s + 21, above = .11 * s + 10.5,   /* starburst height, and how far it reaches above the stage */
