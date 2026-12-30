@@ -112,7 +112,7 @@ const M = 12;
 const METHODS = [
   { key: 'naive', name: 'Naive', color: '#787570' },
   { key: 'snaive', name: 'Seasonal naive', color: '#4a90e2' },
-  { key: 'ets', name: 'ETS (Holt-Winters)', color: '#c9a84c' },
+  { key: 'ets', name: 'ETS (Holt-Winters)', color: '#d3982a' },
 ];
 
 function etsInit(y, mul) {
@@ -218,7 +218,7 @@ function chartDefaults() {
   Chart.defaults.borderColor = 'rgba(255,255,255,.05)';
   Chart.defaults.plugins.legend.labels.boxWidth = 10;
   Chart.defaults.plugins.tooltip.backgroundColor = '#0f1012';
-  Chart.defaults.plugins.tooltip.borderColor = 'rgba(201,168,76,.4)';
+  Chart.defaults.plugins.tooltip.borderColor = 'rgba(211,152,42,.4)';
   Chart.defaults.plugins.tooltip.borderWidth = 1;
   Chart.defaults.maintainAspectRatio = false;
 }
@@ -268,7 +268,7 @@ function renderForecast() {
   const pk = S.planKey, fwd = r.fwd[pk], band = 1.2816 * r.metrics[pk].rmse;
   const planColor = METHODS.find(m => m.key === pk).color;
   ds.push({ label: 'Forward plan (' + METHODS.find(m => m.key === pk).name + ')', data: pad(fwd, nHist), borderColor: planColor, borderWidth: 2, borderDash: [6, 3], pointRadius: 0, tension: .2 });
-  ds.push({ label: '80% upper', data: pad(fwd.map(v => v + band), nHist), borderColor: 'transparent', pointRadius: 0, fill: '+1', backgroundColor: 'rgba(201,168,76,.1)' });
+  ds.push({ label: '80% upper', data: pad(fwd.map(v => v + band), nHist), borderColor: 'transparent', pointRadius: 0, fill: '+1', backgroundColor: 'rgba(211,152,42,.1)' });
   ds.push({ label: '80% lower', data: pad(fwd.map(v => v - band), nHist), borderColor: 'transparent', pointRadius: 0, fill: false });
   draw('ch-forecast', {
     type: 'line', data: { labels, datasets: ds },
@@ -363,7 +363,7 @@ function renderOTIF() {
   const pk = S.planKey, cur = otifCurve(pk), P = ssPolicy(pk);
   const target = { mos: (P.cycle + P.ss) / P.D, sl: P.sl };
   const ds = [{
-    label: 'Model curve', data: cur.map(c => ({ x: c.mos, y: c.otif * 100, lv: c.lv })), borderColor: '#c9a84c', backgroundColor: '#c9a84c', pointRadius: 3, showLine: true, tension: .25,
+    label: 'Model curve', data: cur.map(c => ({ x: c.mos, y: c.otif * 100, lv: c.lv })), borderColor: '#d3982a', backgroundColor: '#d3982a', pointRadius: 3, showLine: true, tension: .25,
   }, {
     label: 'Your target', data: [{ x: target.mos, y: otifAt(pk, P.sl) * 100 }], borderColor: '#ede9e0', backgroundColor: '#ede9e0', pointRadius: 6, pointStyle: 'rectRot',
   }];
@@ -448,7 +448,7 @@ function renderSupply() {
     data: {
       labels: sp.rows.map(r => mlabel(r.m)),
       datasets: [
-        { type: 'line', label: 'Ending inventory', data: sp.rows.map(r => r.end), borderColor: '#c9a84c', backgroundColor: '#c9a84c', borderWidth: 2, pointRadius: sp.rows.map(r => r.below ? 5 : 2), pointBackgroundColor: sp.rows.map(r => r.below ? '#e05a00' : '#c9a84c'), yAxisID: 'y' },
+        { type: 'line', label: 'Ending inventory', data: sp.rows.map(r => r.end), borderColor: '#d3982a', backgroundColor: '#d3982a', borderWidth: 2, pointRadius: sp.rows.map(r => r.below ? 5 : 2), pointBackgroundColor: sp.rows.map(r => r.below ? '#e05a00' : '#d3982a'), yAxisID: 'y' },
         { type: 'line', label: 'Safety stock', data: sp.rows.map(() => sp.P.ss), borderColor: '#e05a00', borderDash: [5, 4], pointRadius: 0, borderWidth: 1.5 },
         { label: 'Demand plan', data: sp.rows.map(r => r.d), backgroundColor: 'rgba(237,233,224,.22)' },
         { label: 'Receipts', data: sp.rows.map(r => r.rec), backgroundColor: 'rgba(74,144,226,.55)' },

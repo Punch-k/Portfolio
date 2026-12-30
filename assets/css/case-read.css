@@ -60,3 +60,19 @@
   /* Breadcrumb wraps as a centred line instead of squeezing into a ragged stack */
   .case-page .breadcrumbs { flex-wrap: nowrap; white-space: nowrap; justify-content: center; align-items: center; gap: .35rem; font-size: .6rem; letter-spacing: .08em; }
 }
+
+/* ── Brand alignment with the landing page (2026-12-30) ──────────────────────
+   The old condensed display font is retired: labels use the homepage small caps (DM Sans 500, wide tracking),
+   sub-headings use EB Garamond. Boxes get 12px corners, buttons and toggles 8px. */
+.case-page .exec-summary h3 { font-weight: 500; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 1.5rem; }
+.case-page .meta-title { font-weight: 500; font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; margin-bottom: .7rem; }
+.case-page .comp-tab { font-weight: 500; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; padding: 1rem 1.4rem; }
+.case-page .pull-quote span { font-weight: 500; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; }
+.case-page .tl-date { font-weight: 500; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; }
+.case-page .sub-h { font-family: var(--display); font-weight: 700; font-size: 1.5rem; letter-spacing: .005em; }
+.case-page .data-table th { font-weight: 500; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+.case-page #back-to-top { font-size: 1.1rem; }
+.case-page .print-btn { border-radius: 8px; font-weight: 500; font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; }
+.case-page .sc-btn { border-radius: 8px; }
+.case-page .pull-quote, .case-page .stat-banner, .case-page .recommend-box, .case-page .table-wrap { border-radius: 12px; }
+@media (max-width: 600px) { .case-page .comp-tab { font-size: .7rem; padding: .7rem 1rem; } }

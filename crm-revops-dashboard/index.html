@@ -9,30 +9,30 @@
     <title>CRM and RevOps Dashboard | Prapanch Kokkalemada</title>
     <meta name="author" content="Prapanch Kokkalemada">
     <meta name="description" content="CRM and RevOps dashboard by Prapanch Kokkalemada: pipeline, renewals, account health, QBR view and a territory quota model on a 300-account demo portfolio.">
-    <meta property="og:title" content="CRM and RevOps Dashboard | Portfolio Case Study">
+    <meta property="og:title" content="CRM and RevOps Dashboard | Prapanch Kokkalemada">
     <meta property="og:description" content="Pipeline, renewal forecasting, account health, QBR and territory quota model on an illustrative 300-account demo portfolio.">
     <meta property="og:url" content="https://punch-k.github.io/Portfolio/crm-revops-dashboard/">
     <link rel="canonical" href="https://punch-k.github.io/Portfolio/crm-revops-dashboard/">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/style.css?v=25">
-    <link rel="stylesheet" href="styles.css?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css?v=26">
+    <link rel="stylesheet" href="styles.css?v=4">
 
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <!-- SEO (search and sharing) -->
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://punch-k.github.io/Portfolio/assets/img/site/professional.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CRM and RevOps Dashboard | Portfolio Case Study">
+  <meta name="twitter:title" content="CRM and RevOps Dashboard | Prapanch Kokkalemada">
   <meta name="twitter:description" content="Pipeline, renewal forecasting, account health, QBR and territory quota model on an illustrative 300-account demo portfolio.">
   <meta name="twitter:image" content="https://punch-k.github.io/Portfolio/assets/img/site/professional.jpg">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "CRM and RevOps Dashboard | Portfolio Case Study",
+  "headline": "CRM and RevOps Dashboard",
   "description": "CRM and RevOps dashboard by Prapanch Kokkalemada: pipeline, renewals, account health, QBR view and a territory quota model on a 300-account demo portfolio.",
   "author": {
     "@type": "Person",
@@ -67,6 +67,7 @@
     gtag('js', new Date());
     gtag('config', 'G-KE4GVETS40');
   </script>
+<link rel="stylesheet" href="../assets/css/supply-trends.css?v=6">
 </head>
 <body>
 
@@ -146,7 +147,7 @@
         <section class="proj-section" id="sec-pipe">
             <div class="sim-section-head">
                 <p class="sec-num">01. Pipeline by Stage</p>
-                <h3>What is open, what is real, what is stuck</h3>
+                <h3>What Is Open, What Is Real, What Is Stuck</h3>
                 <p>Each open opportunity is weighted by a stage probability. Deals past their close date count as slipped. Deals older than the stale limit are flagged for a clean up.</p>
             </div>
             <div class="proj-two">
@@ -158,17 +159,17 @@
                 <div>
                     <div class="sim-metrics-row" id="pipe-metrics"></div>
                     <div class="sim-chart-block">
-                        <div class="schart-header"><span class="schart-title">Open pipeline by stage and type, USD</span><span class="schart-sub">Gold line is weighted value.</span></div>
+                        <div class="schart-header"><span class="schart-title">Open Pipeline by Stage and Type, USD</span><span class="schart-sub">Gold line is weighted value.</span></div>
                         <div class="chart-wrap"><canvas id="ch-pipe" role="img" aria-label="Pipeline by stage"></canvas></div>
                     </div>
                 </div>
             </div>
             <div class="proj-two even">
                 <div class="sim-chart-block">
-                    <div class="schart-header"><span class="schart-title">Expected close by quarter, weighted</span><span class="schart-sub">Slipped deals are shown in the current quarter.</span></div>
+                    <div class="schart-header"><span class="schart-title">Expected Close by Quarter, Weighted</span><span class="schart-sub">Slipped deals are shown in the current quarter.</span></div>
                     <div class="chart-wrap short"><canvas id="ch-close" role="img" aria-label="Pipeline by close quarter"></canvas></div>
                 </div>
-                <div class="sim-sensitivity"><div class="ssens-header">Hygiene: deals to fix first</div><div class="table-scroll" style="max-height:260px"><table class="ssens-table" id="tbl-hyg"></table></div></div>
+                <div class="sim-sensitivity"><div class="ssens-header">Hygiene: Deals to Fix First</div><div class="table-scroll" style="max-height:260px"><table class="ssens-table" id="tbl-hyg"></table></div></div>
             </div>
         </section>
 
@@ -176,7 +177,7 @@
         <section class="proj-section" id="sec-health">
             <div class="sim-section-head">
                 <p class="sec-num">02. Account Health</p>
-                <h3>A score you can explain to a customer</h3>
+                <h3>A Score You Can Explain to a Customer</h3>
                 <p>Health is a weighted mix of six signals. Each signal is scaled to 0 to 100. Change the weights and the at-risk list updates.</p>
             </div>
             <div class="proj-two">
@@ -189,19 +190,19 @@
                 <div>
                     <div class="sim-metrics-row" id="health-metrics"></div>
                     <div class="proj-two even" style="gap:1rem">
-                        <div class="sim-chart-block"><div class="schart-header"><span class="schart-title">Health distribution</span></div><div class="chart-wrap short"><canvas id="ch-hist" role="img" aria-label="Health score histogram"></canvas></div></div>
-                        <div class="sim-chart-block"><div class="schart-header"><span class="schart-title">ARR vs health</span><span class="schart-sub">Top left is the danger zone.</span></div><div class="chart-wrap short"><canvas id="ch-scatter" role="img" aria-label="ARR versus health scatter"></canvas></div></div>
+                        <div class="sim-chart-block"><div class="schart-header"><span class="schart-title">Health Distribution</span></div><div class="chart-wrap short"><canvas id="ch-hist" role="img" aria-label="Health score histogram"></canvas></div></div>
+                        <div class="sim-chart-block"><div class="schart-header"><span class="schart-title">ARR vs Health</span><span class="schart-sub">Top left is the danger zone.</span></div><div class="chart-wrap short"><canvas id="ch-scatter" role="img" aria-label="ARR versus health scatter"></canvas></div></div>
                     </div>
                 </div>
             </div>
-            <div class="sim-sensitivity"><div class="ssens-header">At-risk accounts, largest ARR first. Click a row to open its QBR view.</div><div class="table-scroll" style="max-height:340px"><table class="ssens-table" id="tbl-risk"></table></div></div>
+            <div class="sim-sensitivity"><div class="ssens-header">At-Risk Accounts, Largest ARR First. Click a row to open its QBR view.</div><div class="table-scroll" style="max-height:340px"><table class="ssens-table" id="tbl-risk"></table></div></div>
         </section>
 
         <!-- 03 RENEWALS -->
         <section class="proj-section" id="sec-renew">
             <div class="sim-section-head">
                 <p class="sec-num">03. Renewal Forecast</p>
-                <h3>Next 12 months of renewals</h3>
+                <h3>Next 12 Months of Renewals</h3>
                 <p>Each renewal gets a churn and downsell rate from its health band. Expansion comes from weighted expansion and cross-sell pipeline. That gives gross and net revenue retention.</p>
             </div>
             <div class="sim-body">
@@ -218,11 +219,11 @@
                 <div class="sim-output-panel">
                     <div class="sim-metrics-row" id="renew-metrics"></div>
                     <div class="sim-chart-block">
-                        <div class="schart-header"><span class="schart-title">ARR up for renewal vs expected retained, by month</span></div>
+                        <div class="schart-header"><span class="schart-title">ARR Up for Renewal vs Expected Retained, by Month</span></div>
                         <div class="chart-wrap"><canvas id="ch-renew" role="img" aria-label="Renewal forecast by month"></canvas></div>
                     </div>
                     <div class="sim-chart-block">
-                        <div class="schart-header"><span class="schart-title">ARR bridge, next 12 months</span><span class="schart-sub">Start ARR, then churn, downsell, expansion, end ARR.</span></div>
+                        <div class="schart-header"><span class="schart-title">ARR Bridge, Next 12 Months</span><span class="schart-sub">Start ARR, then churn, downsell, expansion, end ARR.</span></div>
                         <div class="chart-wrap short"><canvas id="ch-bridge" role="img" aria-label="ARR bridge"></canvas></div>
                     </div>
                 </div>
@@ -233,7 +234,7 @@
         <section class="proj-section" id="sec-qbr">
             <div class="sim-section-head">
                 <p class="sec-num">04. QBR View</p>
-                <h3>One account, one page</h3>
+                <h3>One Account, One Page</h3>
                 <p>Pick any account. The view pulls its health drivers, usage trend, renewal date and open deals. Then it drafts the QBR agenda.</p>
             </div>
             <div class="proj-controls">
@@ -242,11 +243,11 @@
             </div>
             <div class="sim-metrics-row" id="qbr-metrics"></div>
             <div class="proj-two even">
-                <div class="sim-chart-block"><div class="schart-header"><span class="schart-title">Health drivers, 0 to 100</span></div><div class="chart-wrap short"><canvas id="ch-qdrv" role="img" aria-label="Health drivers for the account"></canvas></div></div>
-                <div class="sim-chart-block"><div class="schart-header"><span class="schart-title">Seat usage, last 6 months</span></div><div class="chart-wrap short"><canvas id="ch-quse" role="img" aria-label="Usage trend for the account"></canvas></div></div>
+                <div class="sim-chart-block"><div class="schart-header"><span class="schart-title">Health Drivers, 0 to 100</span></div><div class="chart-wrap short"><canvas id="ch-qdrv" role="img" aria-label="Health drivers for the account"></canvas></div></div>
+                <div class="sim-chart-block"><div class="schart-header"><span class="schart-title">Seat Usage, Last 6 Months</span></div><div class="chart-wrap short"><canvas id="ch-quse" role="img" aria-label="Usage trend for the account"></canvas></div></div>
             </div>
             <div class="proj-two even">
-                <div class="sim-sensitivity"><div class="ssens-header">Open opportunities</div><table class="ssens-table" id="tbl-qopp"></table></div>
+                <div class="sim-sensitivity"><div class="ssens-header">Open Opportunities</div><table class="ssens-table" id="tbl-qopp"></table></div>
                 <article class="memo" id="qbr-agenda"></article>
             </div>
         </section>
@@ -255,7 +256,7 @@
         <section class="proj-section" id="sec-terr">
             <div class="sim-section-head">
                 <p class="sec-num">05. Territory and Quota Model</p>
-                <h3>Fair books, honest quotas</h3>
+                <h3>Fair Books, Honest Quotas</h3>
                 <p>Quota for each rep is book ARR times the growth target. Coverage compares weighted pipeline to quota. Use rebalance to move accounts between territories until books are even, then compare before and after.</p>
             </div>
             <div class="proj-controls">
@@ -265,7 +266,7 @@
             </div>
             <div class="sim-metrics-row" id="terr-metrics"></div>
             <div class="sim-chart-block">
-                <div class="schart-header"><span class="schart-title">Quota vs weighted pipeline by rep</span><span class="schart-sub">Dashed line is quota times the coverage you need.</span></div>
+                <div class="schart-header"><span class="schart-title">Quota vs Weighted Pipeline by Rep</span><span class="schart-sub">Dashed line is quota times the coverage you need.</span></div>
                 <div class="chart-wrap"><canvas id="ch-terr" role="img" aria-label="Quota versus pipeline by rep"></canvas></div>
             </div>
             <div class="table-scroll"><table class="ssens-table" id="tbl-terr"></table></div>
@@ -273,7 +274,7 @@
         </section>
 
         <section class="proj-section sources" id="sec-sources">
-            <div class="sim-section-head"><p class="sec-num">Data and Method</p><h3>About the data</h3></div>
+            <div class="sim-section-head"><p class="sec-num">Data and Method</p><h3>About the Data</h3></div>
             <ol class="src-list">
                 <li>All 300 accounts, their opportunities and usage figures are synthetic. They were generated by a script with a fixed seed, so the demo is the same on every load. Account names are made up from word lists. Any match with a real company is a coincidence.</li>
                 <li>Reps are labeled Rep A to Rep H. Territories are broad regions.</li>
@@ -348,16 +349,17 @@
         </section>
     </main>
 
-    <footer class="site-footer" role="contentinfo">
-  <nav class="footer-links" aria-label="Footer links">
-    <a href="mailto:p.kokkalemada@gmail.com" class="ft-link">E-MAIL</a>
-    <a href="https://linkedin.com/in/prapanchkokkalemada/" class="ft-link" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
-    <a href="https://broad.campusgroups.com/gscma/events/" class="ft-link" target="_blank" rel="noopener noreferrer">🏅&nbsp;GSCMA</a>
-    <button class="ft-top-btn" id="footer-top-btn" aria-label="Scroll to top of page" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Top</button>
-  </nav>
+<footer class="site-footer has-trends" role="contentinfo">
+  <!-- Supply Trends marquee (same as the homepage footer) -->
+  <div class="pulse-wire" id="pulse-wire" aria-label="Supply trends: latest supply chain headlines">
+    <span class="pulse-wire-tag"><span class="pulse-wire-name">Supply Chain Trends</span><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg></span>
+    <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
+  </div>
+  <div class="ft-legal"><small class="ft-copy">&copy; 2024&ndash;<span id="ft-year">2026</span>. All rights reserved. Third-party logos belong to their owners.</small></div>
 </footer>
 
-    <script src="app.js?v=1"></script>
+    <script src="app.js?v=2"></script>
+<script defer src="../assets/js/supply-trends.js?v=3"></script>
 <script src="../assets/js/nav-dd.js?v=2" defer></script>
 </body>
 </html>

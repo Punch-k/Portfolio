@@ -70,7 +70,7 @@ const val = id => +$(id).value;
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dlabel = iso => { const d = new Date(iso + 'T00:00:00'); return MONTHS[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear(); };
 const days = (a, b) => Math.round((new Date(b + 'T00:00:00') - new Date(a + 'T00:00:00')) / 864e5);
-const COL = { gold: '#c9a84c', fg: '#ede9e0', blue: '#4a90e2', orange: '#e05a00', muted: '#787570', green: '#4ade80', red: '#ef4444' };
+const COL = { gold: '#d3982a', fg: '#ede9e0', blue: '#4a90e2', orange: '#e05a00', muted: '#787570', green: '#4ade80', red: '#ef4444' };
 const BANDCOL = { Healthy: COL.green, Watch: COL.gold, 'At risk': COL.red };
 const charts = {};
 function draw(id, cfg) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart($(id), cfg); }
@@ -81,7 +81,7 @@ function chartDefaults() {
   Chart.defaults.borderColor = 'rgba(255,255,255,.05)';
   Chart.defaults.plugins.legend.labels.boxWidth = 10;
   Chart.defaults.plugins.tooltip.backgroundColor = '#0f1012';
-  Chart.defaults.plugins.tooltip.borderColor = 'rgba(201,168,76,.4)';
+  Chart.defaults.plugins.tooltip.borderColor = 'rgba(211,152,42,.4)';
   Chart.defaults.plugins.tooltip.borderWidth = 1;
   Chart.defaults.maintainAspectRatio = false;
 }
@@ -277,7 +277,7 @@ function renderQBR() {
   const mlab = Array.from({ length: 6 }, (_, i) => { const d = new Date(asof); d.setMonth(d.getMonth() - (5 - i)); return MONTHS[d.getMonth()]; });
   draw('ch-quse', {
     type: 'line',
-    data: { labels: mlab, datasets: [{ label: 'Active seats %', data: a.usage_trend, borderColor: COL.gold, backgroundColor: 'rgba(201,168,76,.12)', fill: true, tension: .3, pointRadius: 3 }] },
+    data: { labels: mlab, datasets: [{ label: 'Active seats %', data: a.usage_trend, borderColor: COL.gold, backgroundColor: 'rgba(211,152,42,.12)', fill: true, tension: .3, pointRadius: 3 }] },
     options: { plugins: { legend: { display: false } }, scales: { y: { min: 0, max: 100 } } },
   });
   $('tbl-qopp').innerHTML = `<thead><tr><th>Type</th><th>Stage</th><th class="num">Amount</th><th class="num">Weighted</th><th>Close</th></tr></thead><tbody>` +

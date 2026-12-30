@@ -6,16 +6,16 @@
   <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png?v=3">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Boeing: Safety Crisis | Governance and Quality Case Study</title>
+    <title>Boeing Safety Crisis Case Study | Prapanch Kokkalemada</title>
 
     <meta name="description" content="Portfolio case study by Prapanch Kokkalemada. How governance and quality-control failures at Boeing turned into a cap on 737 MAX output.">
-    <meta property="og:title" content="Boeing: Safety Crisis | Governance and Quality Case Study">
+    <meta property="og:title" content="Boeing Safety Crisis Case Study | Prapanch Kokkalemada">
     <meta property="og:description" content="Portfolio case study by Prapanch Kokkalemada. How governance and quality-control failures at Boeing turned into a cap on 737 MAX output.">
     <meta property="og:url" content="https://punch-k.github.io/Portfolio/boeing-safety-crisis-case.html">
     <link rel="canonical" href="https://punch-k.github.io/Portfolio/boeing-safety-crisis-case.html">
 
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css?v=25">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css?v=26">
 
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -24,7 +24,7 @@
     <style>
         body { background: var(--bg); color: var(--fg); font-family: var(--sans); margin: 0; padding: 0; overflow-x: hidden; scroll-behavior: smooth; }
         #reading-progress { position: fixed; top: 0; left: 0; height: 3px; background: var(--gold); width: 0%; z-index: 1000; transition: width 0.1s ease; }
-        #back-to-top { position: fixed; bottom: 2rem; right: 2rem; background: var(--fg); color: var(--bg); border: none; padding: 1rem; border-radius: 50%; cursor: pointer; z-index: 999; opacity: 0; transform: translateY(20px); transition: all 0.3s ease; font-family: 'Bebas Neue', sans-serif; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; }
+        #back-to-top { position: fixed; bottom: 2rem; right: 2rem; background: var(--fg); color: var(--bg); border: none; padding: 1rem; border-radius: 50%; cursor: pointer; z-index: 999; opacity: 0; transform: translateY(20px); transition: all 0.3s ease; font-family: var(--sans); font-size: 1.2rem; display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; }
         #back-to-top.visible { opacity: 1; transform: translateY(0); }
         #back-to-top:hover { background: var(--gold); }
         /* .nav-logo styling now comes solely from the shared assets/css/style.css rule -- no local
@@ -32,12 +32,12 @@
         /* .nav-links a styling now comes solely from the shared assets/css/style.css rule -- no
            local override here, so this page can't silently drift from the rest of the site. */
         .hero { height: 75vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; padding: 0 2rem; border-bottom: 1px solid var(--line); }
-        .hero-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(ellipse at 50% 35%, rgba(201,168,76,0.16), transparent 60%), repeating-radial-gradient(circle at 50% 120%, rgba(237,233,224,0.035) 0 2px, transparent 2px 26px); opacity: 0; z-index: 0; }
+        .hero-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(ellipse at 50% 35%, rgba(211,152,42,0.16), transparent 60%), repeating-radial-gradient(circle at 50% 120%, rgba(237,233,224,0.035) 0 2px, transparent 2px 26px); opacity: 0; z-index: 0; }
         .hero-content { position: relative; z-index: 10; display: flex; flex-direction: column; align-items: center; }
         .breadcrumbs { display: flex; gap: 0.5rem; color: rgba(237,233,224,0.6); font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 2rem; opacity: 0; }
         .breadcrumbs a { color: var(--gold); text-decoration: none; }
-        .exec-summary { background: rgba(201,168,76,0.05); border-left: 4px solid var(--gold); padding: 2.5rem; margin: -3rem auto 4rem; position: relative; z-index: 20; max-width: 1000px; border-radius: 0 8px 8px 0; backdrop-filter: blur(10px); }
-        .exec-summary h3 { font-family: 'Bebas Neue', sans-serif; color: var(--gold); margin-top: 0; font-size: 1.5rem; letter-spacing: 0.1em; }
+        .exec-summary { background: rgba(211,152,42,0.05); border-left: 4px solid var(--gold); padding: 2.5rem; margin: -3rem auto 4rem; position: relative; z-index: 20; max-width: 1000px; border-radius: 0 8px 8px 0; backdrop-filter: blur(10px); }
+        .exec-summary h3 { font-family: var(--sans); color: var(--gold); margin-top: 0; font-size: 1.5rem; letter-spacing: 0.1em; }
         .case-layout { display: grid; grid-template-columns: 250px 1fr; gap: 5rem; max-width: 1200px; margin: 0 auto; padding: 0 2rem 6rem; align-items: start; }
         .case-sidebar { position: sticky; top: 120px; display: flex; flex-direction: column; gap: 3rem; }
         .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem; border-left: 1px solid var(--line); }
@@ -47,7 +47,7 @@
         .toc-list li a.active { color: var(--gold); font-weight: 500; }
         .toc-list li a.active::before { background: var(--gold); }
         .meta-block { font-size: 0.8rem; color: rgba(237,233,224,0.6); }
-        .meta-title { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.1em; color: var(--fg); margin-bottom: 0.5rem; display: block; font-size: 1rem; }
+        .meta-title { font-family: var(--sans); letter-spacing: 0.1em; color: var(--fg); margin-bottom: 0.5rem; display: block; font-size: 1rem; }
         .print-btn { background: none; border: 1px solid var(--line); color: var(--fg); padding: 0.5rem 1rem; cursor: pointer; font-family: var(--sans); font-size: 0.8rem; transition: all 0.3s; margin-top: 1rem; width: 100%; text-align: left; }
         .print-btn:hover { border-color: var(--gold); color: var(--gold); }
         @media (max-width: 900px) { .case-layout { grid-template-columns: 1fr; } .case-sidebar { display: none; } }
@@ -56,7 +56,7 @@
         .article-body a { color: var(--gold); }
         .gsap-reveal { opacity: 0; transform: translateY(40px); }
         .comp-tabs { display: flex; gap: 1rem; border-bottom: 1px solid var(--line); margin-bottom: 2rem; }
-        .comp-tab { background: none; border: none; color: rgba(237,233,224,0.5); font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 0.05em; padding: 1rem 2rem; cursor: pointer; transition: all 0.3s; position: relative; }
+        .comp-tab { background: none; border: none; color: rgba(237,233,224,0.5); font-family: var(--sans); font-size: 1.5rem; letter-spacing: 0.05em; padding: 1rem 2rem; cursor: pointer; transition: all 0.3s; position: relative; }
         .comp-tab::after { content: ''; position: absolute; bottom: -1px; left: 0; width: 100%; height: 2px; background: transparent; transition: background 0.3s; }
         .comp-tab.active { color: var(--gold); }
         .comp-tab.active::after { background: var(--gold); }
@@ -65,7 +65,7 @@
         @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
         .pull-quote { margin: 2.5rem 0; padding: 3rem; border: 1px solid var(--line); text-align: center; background: rgba(255,255,255,0.02); }
         .pull-quote p { font-family: var(--display); font-size: 2rem; color: var(--gold); line-height: 1.3; margin: 0 0 1rem 0; font-style: italic; }
-        .pull-quote span { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.1em; color: rgba(237,233,224,0.5); }
+        .pull-quote span { font-family: var(--sans); letter-spacing: 0.1em; color: rgba(237,233,224,0.5); }
         .stat-banner { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 2rem; background: rgba(255,255,255,0.02); border: 1px solid var(--line); padding: 3rem; border-radius: 8px; margin: 2.5rem 0; }
         .stat-num { font-family: var(--display); font-size: 4rem; color: var(--gold); line-height: 1; }
         .stat-label { font-size: 0.85rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(237,233,224,0.6); margin-top: 0.5rem; }
@@ -73,8 +73,8 @@
         .sources-block strong { color: var(--gold); }
         .sources-block ol { padding-left: 1.2rem; margin: 0.75rem 0 0; }
         /* Next case: compact button, label with the case title right below it */
-        .next-project { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; width: fit-content; max-width: calc(100% - 2.4rem); margin: 4.5rem auto 3.5rem; padding: 1rem 1.5rem 1.1rem; border: 1px solid rgba(201,168,76,.45); border-radius: 8px; background: rgba(237,233,224,.04); text-decoration: none; transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease, background .28s ease; }
-        .next-project:hover, .next-project:focus-visible { transform: translateY(-4px); border-color: var(--gold); background: rgba(201,168,76,.08); box-shadow: 0 8px 22px rgba(201,168,76,.25), 0 0 0 1px rgba(201,168,76,.45); outline: none; }
+        .next-project { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; width: fit-content; max-width: calc(100% - 2.4rem); margin: 4.5rem auto 3.5rem; padding: 1rem 1.5rem 1.1rem; border: 1px solid rgba(211,152,42,.45); border-radius: 8px; background: rgba(237,233,224,.04); text-decoration: none; transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease, background .28s ease; }
+        .next-project:hover, .next-project:focus-visible { transform: translateY(-4px); border-color: var(--gold); background: rgba(211,152,42,.08); box-shadow: 0 8px 22px rgba(211,152,42,.25), 0 0 0 1px rgba(211,152,42,.45); outline: none; }
         .next-project span { display: block; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(237,233,224,.6); margin: 0; }
         .next-project h2 { font-family: var(--display); font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.25; color: var(--gold); margin: 0; }
         @media (prefers-reduced-motion: reduce) { .next-project, .next-project:hover { transition: none; transform: none; } }
@@ -102,23 +102,23 @@
         .bluf-label { display: block; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; }
         .banner-btns { display: flex; gap: 0.8rem; flex-wrap: wrap; }
         .banner-btn-ghost { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
-        .banner-btn-ghost:hover { background: rgba(201,168,76,0.12); }
+        .banner-btn-ghost:hover { background: rgba(211,152,42,0.12); }
         .article-body sup a { text-decoration: none; font-size: 0.7em; margin-left: 1px; }
         .timeline { border-left: 1px solid var(--line); margin: 0 0 2.5rem; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 1.4rem; }
         .tl-row { position: relative; }
         .tl-row::before { content: ''; position: absolute; left: calc(-1.5rem - 5px); top: 0.45rem; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
-        .tl-date { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.1em; color: var(--gold); font-size: 1.1rem; }
+        .tl-date { font-family: var(--sans); letter-spacing: 0.1em; color: var(--gold); font-size: 1.1rem; }
         .tl-row p { margin: 0.2rem 0 0 !important; font-size: 1.02rem !important; }
         .chart-box { position: relative; height: 380px; background: rgba(255,255,255,0.02); border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem; margin: 1.5rem 0 0.8rem; box-sizing: border-box; }
         .chart-box-sm { height: 320px; margin-top: 2rem; }
         .chart-note { font-size: 0.85rem !important; color: rgba(237,233,224,0.5) !important; line-height: 1.6 !important; }
-        .sub-h { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.08em; font-size: 1.5rem; color: var(--fg); margin: 3rem 0 1rem; font-weight: 400; }
+        .sub-h { font-family: var(--sans); letter-spacing: 0.08em; font-size: 1.5rem; color: var(--fg); margin: 3rem 0 1rem; font-weight: 400; }
         .scenario-toggle { display: flex; gap: 0.6rem; flex-wrap: wrap; }
         .sc-btn { background: none; border: 1px solid var(--line); color: rgba(237,233,224,0.45); font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.08em; padding: 0.5rem 1rem; border-radius: 50px; cursor: pointer; transition: all 0.25s; }
-        .sc-btn.active { border-color: var(--gold); color: var(--gold); background: rgba(201,168,76,0.08); }
+        .sc-btn.active { border-color: var(--gold); color: var(--gold); background: rgba(211,152,42,0.08); }
         .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.5rem 0; border: 1px solid var(--line); border-radius: 8px; }
         .data-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 520px; }
-        .data-table th { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.08em; font-weight: 400; font-size: 1rem; color: var(--gold); text-align: left; padding: 0.8rem 1rem; border-bottom: 1px solid var(--line); background: rgba(201,168,76,0.04); }
+        .data-table th { font-family: var(--sans); letter-spacing: 0.08em; font-weight: 400; font-size: 1rem; color: var(--gold); text-align: left; padding: 0.8rem 1rem; border-bottom: 1px solid var(--line); background: rgba(211,152,42,0.04); }
         .data-table td { padding: 0.7rem 1rem; border-bottom: 1px solid rgba(237,233,224,0.06); color: rgba(237,233,224,0.8); }
         .data-table tr:last-child td { border-bottom: none; }
         .data-table td.hl { color: var(--gold); }
@@ -130,7 +130,7 @@
         .insight-num { font-family: var(--display); font-size: 2rem; color: var(--gold); line-height: 1; }
         .insight h4 { margin: 0 0 0.5rem; font-family: var(--display); font-size: 1.45rem; font-weight: 500; color: var(--fg); line-height: 1.25; }
         .insight p { margin: 0 !important; font-size: 1.02rem !important; }
-        .recommend-box { border: 1px solid rgba(201,168,76,0.4); background: rgba(201,168,76,0.06); border-radius: 8px; padding: 2rem; margin-bottom: 3rem; }
+        .recommend-box { border: 1px solid rgba(211,152,42,0.4); background: rgba(211,152,42,0.06); border-radius: 8px; padding: 2rem; margin-bottom: 3rem; }
         .recommend-box p { margin: 0 !important; font-size: 1.05rem !important; }
         .stat-box { text-align: center; }
         .case-layout > * { min-width: 0; }
@@ -147,19 +147,19 @@
         /* keep the contents sidebar sticky: overflow-x hidden on html/body breaks position: sticky, clip does not */
         html, body { overflow-x: clip !important; }
     </style>
-    <link rel="stylesheet" href="assets/css/case-read.css?v=1">
+    <link rel="stylesheet" href="assets/css/case-read.css?v=2">
   <!-- SEO (search and sharing) -->
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://punch-k.github.io/Portfolio/assets/img/site/professional.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Boeing: Safety Crisis | Governance and Quality Case Study">
+  <meta name="twitter:title" content="Boeing Safety Crisis Case Study | Prapanch Kokkalemada">
   <meta name="twitter:description" content="Portfolio case study by Prapanch Kokkalemada. How governance and quality-control failures at Boeing turned into a cap on 737 MAX output.">
   <meta name="twitter:image" content="https://punch-k.github.io/Portfolio/assets/img/site/professional.jpg">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Boeing: Safety Crisis | Governance and Quality Case Study",
+  "headline": "Boeing Safety Crisis Case Study",
   "description": "Portfolio case study by Prapanch Kokkalemada. How governance and quality-control failures at Boeing turned into a cap on 737 MAX output.",
   "author": {
     "@type": "Person",
@@ -194,7 +194,7 @@
     gtag('js', new Date());
     gtag('config', 'G-KE4GVETS40');
   </script>
-<link rel="stylesheet" href="assets/css/supply-trends.css?v=5">
+<link rel="stylesheet" href="assets/css/supply-trends.css?v=6">
 </head>
 <body class="case-page">
 
@@ -238,7 +238,7 @@
     <div class="hero-bg"></div>
     <div class="hero-content">
         <div class="breadcrumbs hero-anim"><a href="index.html">Portfolio</a> / <a href="index.html#section-cases">Case Studies</a> / Governance &amp; Quality Control</div>
-        <h1 class="hero-anim" style="font-family: var(--display); font-size: clamp(3.2rem, 7vw, 6.5rem); color: var(--gold); margin: 0; line-height: 1;">BOEING: SAFETY CRISIS</h1>
+        <h1 class="hero-anim" style="font-family: var(--display); font-size: clamp(2.6rem, 6.5vw, 5.2rem); color: var(--gold); margin: 0; line-height: 1;">BOEING: SAFETY CRISIS</h1>
         <p class="hero-anim" style="font-size: 1.2rem; max-width: 748px; margin-top: 2rem; line-height: 1.8; color: var(--fg); font-weight: 300;">Boeing delivered 806 commercial jets in 2018 and 157 in 2020. Seven years later it still has not returned to that volume. A quality system that leaned on the regulator to find its problems turned a safety failure into an output failure.</p>
     </div>
 </header>
@@ -261,7 +261,7 @@
             <p style="margin: 0 0 0.5rem 0;"><strong>Read Time:</strong> 6 Minutes</p>
             <p style="margin: 0 0 0.5rem 0;"><strong>Tools:</strong> Tableau, public reporting</p>
             <p style="margin: 0;"><strong>Type:</strong> Portfolio Case Study. Public data, independent analysis</p>
-            <button class="print-btn" onclick="window.print()">🖨️ Print Case Study</button>
+            <button class="print-btn" onclick="window.print()">Print Case Study</button>
         </div>
     </aside>
 
@@ -343,7 +343,7 @@
         <p class="case-disclaimer">Disclaimer: Portfolio case study for academic and demonstrative purposes. This is an independent analysis, not affiliated with or endorsed by Boeing, the FAA or any airline. Facts and figures come from the public sources below; the recommendation is the author's view. All trademarks belong to their respective owners.</p>
         <div class="sources-block">
             <strong>Sources:</strong>
-            <ol><li id="src-1"><a href="https://corpgov.law.harvard.edu/2024/06/06/boeing-737-max/" target="_blank" rel="noopener noreferrer">Harvard Law School Forum on Corporate Governance, "Boeing 737 MAX" (June 2024)</a></li><li id="src-2"><a href="https://www.transportation.gov/faa-oversight-boeings-broken-safety-culture-0" target="_blank" rel="noopener noreferrer">U.S. Department of Transportation, "FAA Oversight of Boeing's Broken Safety Culture"</a></li><li id="src-3"><a href="https://www.npr.org/2024/03/04/1235826355/faa-audit-boeing-737-max-8-9-quality-control-failures" target="_blank" rel="noopener noreferrer">NPR, "FAA audit faults Boeing for quality control 737 Max failures" (Mar 2024)</a></li><li id="src-4"><a href="https://www.faa.gov/newsroom/faa-continues-hold-boeing-accountable-implementing-safety-and-production-quality-fixes" target="_blank" rel="noopener noreferrer">FAA Newsroom, safety and production quality fixes at Boeing</a></li><li id="src-5"><a href="https://www.manufacturingdive.com/news/boeing-deliveries-q4-full-year-2025-commercial-airbus/809504/" target="_blank" rel="noopener noreferrer">Manufacturing Dive, "Boeing delivered 600 commercial aircraft in 2025"</a></li><li id="src-6"><a href="https://simpleflying.com/how-many-737s-boeing-delivered-5-years/" target="_blank" rel="noopener noreferrer">SimpleFlying, "How Many 737s Has Boeing Delivered Over The Past 5 Years?"</a></li><li id="src-7"><a href="https://www.aviationtoday.com/2022/01/12/airbus-boeing-report-2021-commercial-aircraft-deliveries/" target="_blank" rel="noopener noreferrer">Aviation Today, "Airbus, Boeing Report 2021 Commercial Aircraft Deliveries" (Jan 2022)</a></li><li id="src-8"><a href="https://www.wsls.com/business/2025/10/17/faa-allows-boeing-to-increase-737-max-production-nearly-two-years-after-door-plug-flew-off-plane/" target="_blank" rel="noopener noreferrer">Associated Press via WSLS, "FAA allows Boeing to increase 737 Max production" (Oct 2025)</a></li><li id="src-9"><a href="https://www.cnbc.com/2024/01/09/boeing-hits-2023-jet-delivery-goal-in-blockbuster-sales-year-.html" target="_blank" rel="noopener noreferrer">CNBC, "Boeing hits 2023 jet delivery goal" (Jan 2024)</a></li><li id="src-10"><a href="https://investors.boeing.com/investors/news/press-release-details/2025/Boeing-Reports-Fourth-Quarter-Results/default.aspx" target="_blank" rel="noopener noreferrer">Boeing, "Boeing Reports Fourth Quarter Results" (Jan 28, 2025)</a></li></ol>
+            <ol><li id="src-1"><a href="https://corpgov.law.harvard.edu/2024/06/06/boeing-737-max/" target="_blank" rel="noopener noreferrer">Harvard Law School Forum on Corporate Governance, "Boeing 737 MAX" (June 2024)</a></li><li id="src-2"><a href="https://www.transportation.gov/faa-oversight-boeings-broken-safety-culture-0" target="_blank" rel="noopener noreferrer">U.S. Department of Transportation, "FAA Oversight of Boeing's Broken Safety Culture"</a></li><li id="src-3"><a href="https://www.npr.org/2024/03/04/1235826355/faa-audit-boeing-737-max-8-9-quality-control-failures" target="_blank" rel="noopener noreferrer">NPR, "FAA audit faults Boeing for quality control 737 Max failures" (Mar 2024)</a></li><li id="src-4"><a href="https://www.faa.gov/newsroom/faa-continues-hold-boeing-accountable-implementing-safety-and-production-quality-fixes" target="_blank" rel="noopener noreferrer">FAA Newsroom, safety and production quality fixes at Boeing</a></li><li id="src-5"><a href="https://www.manufacturingdive.com/news/boeing-deliveries-q4-full-year-2025-commercial-airbus/809504/" target="_blank" rel="noopener noreferrer">Manufacturing Dive, "Boeing delivered 600 commercial aircraft in 2025"</a></li><li id="src-6"><a href="https://simpleflying.com/how-many-737s-boeing-delivered-5-years/" target="_blank" rel="noopener noreferrer">SimpleFlying, "How Many 737s Has Boeing Delivered Over The Past 5 Years?"</a></li><li id="src-7"><a href="https://web.archive.org/web/20240421204745/https://www.aviationtoday.com/2022/01/12/airbus-boeing-report-2021-commercial-aircraft-deliveries/" target="_blank" rel="noopener noreferrer">Aviation Today, "Airbus, Boeing Report 2021 Commercial Aircraft Deliveries" (Jan 2022)</a></li><li id="src-8"><a href="https://www.wsls.com/business/2025/10/17/faa-allows-boeing-to-increase-737-max-production-nearly-two-years-after-door-plug-flew-off-plane/" target="_blank" rel="noopener noreferrer">Associated Press via WSLS, "FAA allows Boeing to increase 737 Max production" (Oct 2025)</a></li><li id="src-9"><a href="https://www.cnbc.com/2024/01/09/boeing-hits-2023-jet-delivery-goal-in-blockbuster-sales-year-.html" target="_blank" rel="noopener noreferrer">CNBC, "Boeing hits 2023 jet delivery goal" (Jan 2024)</a></li><li id="src-10"><a href="https://investors.boeing.com/investors/news/press-release-details/2025/Boeing-Reports-Fourth-Quarter-Results/default.aspx" target="_blank" rel="noopener noreferrer">Boeing, "Boeing Reports Fourth Quarter Results" (Jan 28, 2025)</a></li></ol>
         </div>
     </main>
 </div>
@@ -506,7 +506,7 @@
         }
     });
 
-    const GOLD = '#c9a84c', FG = '#ede9e0', MUTED = '#787570', RED = '#e05a00';
+    const GOLD = '#d3982a', FG = '#ede9e0', MUTED = '#787570', RED = '#e05a00';
     const GRID = 'rgba(255,255,255,0.05)';
     Chart.defaults.color = 'rgba(237,233,224,0.7)';
     Chart.defaults.font.family = "'DM Sans', sans-serif";
@@ -537,7 +537,7 @@
         menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
     })();
 </script>
-<script defer src="assets/js/supply-trends.js?v=2"></script>
+<script defer src="assets/js/supply-trends.js?v=3"></script>
 <script src="assets/js/nav-dd.js?v=2" defer></script>
 </body>
 </html>

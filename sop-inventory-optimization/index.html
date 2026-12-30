@@ -6,33 +6,166 @@
   <link rel="apple-touch-icon" href="../assets/favicon/apple-touch-icon.png?v=2">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>S&amp;OP and Inventory Optimization | Prapanch Kokkalemada</title>
-    <meta name="author" content="Prapanch Kokkalemada">
+    <title>S&amp;OP and Inventory Case Study | Prapanch Kokkalemada</title>
+
     <meta name="description" content="Portfolio case study by Prapanch Kokkalemada. Forecast comparison, safety stock and inventory vs OTIF tradeoffs built on US Census retail sales data.">
-    <meta property="og:title" content="S&amp;OP and Inventory Optimization | Portfolio Case Study">
+    <meta property="og:title" content="S&amp;OP and Inventory Case Study | Prapanch Kokkalemada">
     <meta property="og:description" content="Naive, seasonal and ETS forecasts on real Census retail data, with safety stock, OTIF tradeoff and an S&amp;OP memo.">
     <meta property="og:url" content="https://punch-k.github.io/Portfolio/sop-inventory-optimization/">
     <link rel="canonical" href="https://punch-k.github.io/Portfolio/sop-inventory-optimization/">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/style.css?v=25">
-    <link rel="stylesheet" href="styles.css?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css?v=26">
 
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <style>
+        body { background: var(--bg); color: var(--fg); font-family: var(--sans); margin: 0; padding: 0; overflow-x: hidden; scroll-behavior: smooth; }
+        #reading-progress { position: fixed; top: 0; left: 0; height: 3px; background: var(--gold); width: 0%; z-index: 1000; transition: width 0.1s ease; }
+        #back-to-top { position: fixed; bottom: 2rem; right: 2rem; background: var(--fg); color: var(--bg); border: none; padding: 1rem; border-radius: 50%; cursor: pointer; z-index: 999; opacity: 0; transform: translateY(20px); transition: all 0.3s ease; font-family: var(--sans); font-size: 1.2rem; display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; }
+        #back-to-top.visible { opacity: 1; transform: translateY(0); }
+        #back-to-top:hover { background: var(--gold); }
+        /* .nav-logo styling now comes solely from the shared assets/css/style.css rule -- no local
+           override here, so this page can't silently drift from the rest of the site again. */
+        /* .nav-links a styling now comes solely from the shared assets/css/style.css rule -- no
+           local override here, so this page can't silently drift from the rest of the site. */
+        .hero { height: 75vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; padding: 0 2rem; border-bottom: 1px solid var(--line); }
+        .hero-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(ellipse at 50% 35%, rgba(211,152,42,0.16), transparent 60%), repeating-radial-gradient(circle at 50% 120%, rgba(237,233,224,0.035) 0 2px, transparent 2px 26px); opacity: 0; z-index: 0; }
+        .hero-content { position: relative; z-index: 10; display: flex; flex-direction: column; align-items: center; }
+        .breadcrumbs { display: flex; gap: 0.5rem; color: rgba(237,233,224,0.6); font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 2rem; opacity: 0; }
+        .breadcrumbs a { color: var(--gold); text-decoration: none; }
+        .exec-summary { background: rgba(211,152,42,0.05); border-left: 4px solid var(--gold); padding: 2.5rem; margin: -3rem auto 4rem; position: relative; z-index: 20; max-width: 1000px; border-radius: 0 8px 8px 0; backdrop-filter: blur(10px); }
+        .exec-summary h3 { font-family: var(--sans); color: var(--gold); margin-top: 0; font-size: 1.5rem; letter-spacing: 0.1em; }
+        .case-layout { display: grid; grid-template-columns: 250px 1fr; gap: 5rem; max-width: 1200px; margin: 0 auto; padding: 0 2rem 6rem; align-items: start; }
+        .case-sidebar { position: sticky; top: 120px; display: flex; flex-direction: column; gap: 3rem; }
+        .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem; border-left: 1px solid var(--line); }
+        .toc-list li a { text-decoration: none; color: rgba(237,233,224,0.5); font-size: 0.9rem; transition: all 0.3s ease; padding-left: 1.5rem; display: block; position: relative; }
+        .toc-list li a::before { content: ''; position: absolute; left: -1px; top: 0; height: 100%; width: 2px; background: transparent; transition: background 0.3s ease; }
+        .toc-list li a:hover { color: var(--fg); }
+        .toc-list li a.active { color: var(--gold); font-weight: 500; }
+        .toc-list li a.active::before { background: var(--gold); }
+        .meta-block { font-size: 0.8rem; color: rgba(237,233,224,0.6); }
+        .meta-title { font-family: var(--sans); letter-spacing: 0.1em; color: var(--fg); margin-bottom: 0.5rem; display: block; font-size: 1rem; }
+        .print-btn { background: none; border: 1px solid var(--line); color: var(--fg); padding: 0.5rem 1rem; cursor: pointer; font-family: var(--sans); font-size: 0.8rem; transition: all 0.3s; margin-top: 1rem; width: 100%; text-align: left; }
+        .print-btn:hover { border-color: var(--gold); color: var(--gold); }
+        @media (max-width: 900px) { .case-layout { grid-template-columns: 1fr; } .case-sidebar { display: none; } }
+        .article-body h2 { font-family: var(--display); font-size: clamp(1.9rem, 7vw, 2.8rem); color: var(--fg); margin-top: 0; margin-bottom: 1.5rem; line-height: 1.15; position: relative; padding-top: 2.25rem; }
+        .article-body p { font-size: 1.15rem; color: rgba(237,233,224,0.8); line-height: 1.8; margin-bottom: 2rem; font-weight: 300; }
+        .article-body a { color: var(--gold); }
+        .gsap-reveal { opacity: 0; transform: translateY(40px); }
+        .comp-tabs { display: flex; gap: 1rem; border-bottom: 1px solid var(--line); margin-bottom: 2rem; }
+        .comp-tab { background: none; border: none; color: rgba(237,233,224,0.5); font-family: var(--sans); font-size: 1.5rem; letter-spacing: 0.05em; padding: 1rem 2rem; cursor: pointer; transition: all 0.3s; position: relative; }
+        .comp-tab::after { content: ''; position: absolute; bottom: -1px; left: 0; width: 100%; height: 2px; background: transparent; transition: background 0.3s; }
+        .comp-tab.active { color: var(--gold); }
+        .comp-tab.active::after { background: var(--gold); }
+        .comp-panel { display: none; animation: fadeIn 0.5s ease; }
+        .comp-panel.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .pull-quote { margin: 2.5rem 0; padding: 3rem; border: 1px solid var(--line); text-align: center; background: rgba(255,255,255,0.02); }
+        .pull-quote p { font-family: var(--display); font-size: 2rem; color: var(--gold); line-height: 1.3; margin: 0 0 1rem 0; font-style: italic; }
+        .pull-quote span { font-family: var(--sans); letter-spacing: 0.1em; color: rgba(237,233,224,0.5); }
+        .stat-banner { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 2rem; background: rgba(255,255,255,0.02); border: 1px solid var(--line); padding: 3rem; border-radius: 8px; margin: 2.5rem 0; }
+        .stat-num { font-family: var(--display); font-size: 4rem; color: var(--gold); line-height: 1; }
+        .stat-label { font-size: 0.85rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(237,233,224,0.6); margin-top: 0.5rem; }
+        .sources-block { font-size: 0.85rem; color: rgba(237,233,224,0.55); line-height: 1.9; border-top: 1px solid var(--line); padding-top: 2rem; margin-top: 3rem; }
+        .sources-block strong { color: var(--gold); }
+        .sources-block ol { padding-left: 1.2rem; margin: 0.75rem 0 0; }
+        /* Next case: compact button, label with the case title right below it */
+        .next-project { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; width: fit-content; max-width: calc(100% - 2.4rem); margin: 4.5rem auto 3.5rem; padding: 1rem 1.5rem 1.1rem; border: 1px solid rgba(211,152,42,.45); border-radius: 8px; background: rgba(237,233,224,.04); text-decoration: none; transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease, background .28s ease; }
+        .next-project:hover, .next-project:focus-visible { transform: translateY(-4px); border-color: var(--gold); background: rgba(211,152,42,.08); box-shadow: 0 8px 22px rgba(211,152,42,.25), 0 0 0 1px rgba(211,152,42,.45); outline: none; }
+        .next-project span { display: block; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(237,233,224,.6); margin: 0; }
+        .next-project h2 { font-family: var(--display); font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.25; color: var(--gold); margin: 0; }
+        @media (prefers-reduced-motion: reduce) { .next-project, .next-project:hover { transition: none; transform: none; } }
+        @media (max-width: 600px) {
+            .case-layout { padding: 0 1.2rem 4rem; }
+            .exec-summary { padding: 1.5rem; margin: -2rem 1rem 3rem; }
+            .comp-tabs { flex-wrap: wrap; gap: .5rem; }
+            .comp-tab { font-size: 1.1rem; padding: .7rem 1.2rem; }
+            .stat-num { font-size: clamp(2.2rem, 12vw, 4rem); }
+            .pull-quote { padding: 1.8rem 1.2rem; }
+            .pull-quote p { font-size: 1.4rem; }
+            .hero { padding: 0 1.2rem; }
+        }
+        @media print {
+            body { background: white; color: black; }
+            #mainnav, #mobile-menu, #reading-progress, .case-sidebar, .next-project, #section-get-in-touch, .site-footer, #back-to-top { display: none !important; }
+            .case-layout { grid-template-columns: 1fr; margin: 0; padding: 0; }
+            .article-body h2 { color: black; padding-top: 2rem; }
+            .pull-quote p, .stat-num { color: black; }
+            .exec-summary { border-left-color: black; background: #f9f9f9; }
+        }
+    
+        .bluf-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8rem; }
+        .bluf-item p { margin: 0; font-size: 0.98rem; line-height: 1.7; color: rgba(237,233,224,0.9); }
+        .bluf-label { display: block; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; }
+        .banner-btns { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+        .banner-btn-ghost { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+        .banner-btn-ghost:hover { background: rgba(211,152,42,0.12); }
+        .article-body sup a { text-decoration: none; font-size: 0.7em; margin-left: 1px; }
+        .timeline { border-left: 1px solid var(--line); margin: 0 0 2.5rem; padding-left: 1.5rem; display: flex; flex-direction: column; gap: 1.4rem; }
+        .tl-row { position: relative; }
+        .tl-row::before { content: ''; position: absolute; left: calc(-1.5rem - 5px); top: 0.45rem; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
+        .tl-date { font-family: var(--sans); letter-spacing: 0.1em; color: var(--gold); font-size: 1.1rem; }
+        .tl-row p { margin: 0.2rem 0 0 !important; font-size: 1.02rem !important; }
+        .chart-box { position: relative; height: 380px; background: rgba(255,255,255,0.02); border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem; margin: 1.5rem 0 0.8rem; box-sizing: border-box; }
+        .chart-box-sm { height: 320px; margin-top: 2rem; }
+        .chart-note { font-size: 0.85rem !important; color: rgba(237,233,224,0.5) !important; line-height: 1.6 !important; }
+        .sub-h { font-family: var(--sans); letter-spacing: 0.08em; font-size: 1.5rem; color: var(--fg); margin: 3rem 0 1rem; font-weight: 400; }
+        .scenario-toggle { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+        .sc-btn { background: none; border: 1px solid var(--line); color: rgba(237,233,224,0.45); font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.08em; padding: 0.5rem 1rem; border-radius: 50px; cursor: pointer; transition: all 0.25s; }
+        .sc-btn.active { border-color: var(--gold); color: var(--gold); background: rgba(211,152,42,0.08); }
+        .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.5rem 0; border: 1px solid var(--line); border-radius: 8px; }
+        .data-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 520px; }
+        .data-table th { font-family: var(--sans); letter-spacing: 0.08em; font-weight: 400; font-size: 1rem; color: var(--gold); text-align: left; padding: 0.8rem 1rem; border-bottom: 1px solid var(--line); background: rgba(211,152,42,0.04); }
+        .data-table td { padding: 0.7rem 1rem; border-bottom: 1px solid rgba(237,233,224,0.06); color: rgba(237,233,224,0.8); }
+        .data-table tr:last-child td { border-bottom: none; }
+        .data-table td.hl { color: var(--gold); }
+        .tableau-frame { position: relative; width: 100%; height: 860px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; margin: 1.5rem 0 0.8rem; }
+        .tableau-frame-sm { height: 720px; }
+        .tableau-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+        .insight-list { display: flex; flex-direction: column; gap: 1.6rem; margin-bottom: 3rem; }
+        .insight { display: grid; grid-template-columns: 3.2rem 1fr; gap: 1rem; border-top: 1px solid var(--line); padding-top: 1.4rem; }
+        .insight-num { font-family: var(--display); font-size: 2rem; color: var(--gold); line-height: 1; }
+        .insight h4 { margin: 0 0 0.5rem; font-family: var(--display); font-size: 1.45rem; font-weight: 500; color: var(--fg); line-height: 1.25; }
+        .insight p { margin: 0 !important; font-size: 1.02rem !important; }
+        .recommend-box { border: 1px solid rgba(211,152,42,0.4); background: rgba(211,152,42,0.06); border-radius: 8px; padding: 2rem; margin-bottom: 3rem; }
+        .recommend-box p { margin: 0 !important; font-size: 1.05rem !important; }
+        .stat-box { text-align: center; }
+        .case-layout > * { min-width: 0; }
+        @media (max-width: 900px) { .bluf-grid { grid-template-columns: 1fr; gap: 1.3rem; } }
+        @media (max-width: 600px) {
+            .chart-box { height: 300px; padding: 0.8rem; }
+            .tableau-frame { height: 1150px; }
+            .insight { grid-template-columns: 1fr; gap: 0.4rem; }
+            .recommend-box { padding: 1.4rem; }
+            .data-table { font-size: 0.85rem; }
+        }
+        @media print { .tableau-frame, .scenario-toggle { display: none !important; } .data-table td, .data-table th { color: black; } }
+        /* keep the contents sidebar sticky: overflow-x hidden on html/body breaks position: sticky, clip does not */
+        html, body { overflow-x: clip !important; }
+        /* Sourcing page: long contents list, so let the sticky sidebar scroll on its own */
+        .case-sidebar { max-height: calc(100vh - 140px); overflow-y: auto; scrollbar-width: thin; }
+        .article-body .proj-section { padding-top: 2.25rem; }
+        .article-body .proj-stats { margin-bottom: 1rem; }
+        @media (max-width: 600px) { .tableau-frame-sm { height: 980px; } .article-body table.ssens-table { display: block; overflow-x: auto; max-width: 100%; } }
+    </style>
+    <link rel="stylesheet" href="styles.css?v=4">
+
+    <link rel="stylesheet" href="../assets/css/case-read.css?v=2">
   <!-- SEO (search and sharing) -->
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://punch-k.github.io/Portfolio/assets/img/site/professional.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="S&amp;OP and Inventory Optimization | Portfolio Case Study">
+  <meta name="twitter:title" content="S&amp;OP and Inventory Case Study | Prapanch Kokkalemada">
   <meta name="twitter:description" content="Naive, seasonal and ETS forecasts on real Census retail data, with safety stock, OTIF tradeoff and an S&amp;OP memo.">
   <meta name="twitter:image" content="https://punch-k.github.io/Portfolio/assets/img/site/professional.jpg">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "S&OP and Inventory Optimization | Portfolio Case Study",
+  "headline": "S&OP and Inventory Case Study",
   "description": "Portfolio case study by Prapanch Kokkalemada. Forecast comparison, safety stock and inventory vs OTIF tradeoffs built on US Census retail sales data.",
   "author": {
     "@type": "Person",
@@ -67,31 +200,16 @@
     gtag('js', new Date());
     gtag('config', 'G-KE4GVETS40');
   </script>
+<link rel="stylesheet" href="../assets/css/supply-trends.css?v=6">
 </head>
-<body>
+<body class="case-page">
 
-    <div id="aura" aria-hidden="true"></div>
-    <div id="sprog" aria-hidden="true"></div>
-    <div id="cdot" aria-hidden="true"></div>
-    <div id="cring" aria-hidden="true"></div>
-    <div id="ctip" aria-hidden="true"></div>
+<div id="reading-progress"></div>
+<button id="back-to-top" aria-label="Scroll to top" onclick="window.scrollTo(0,0)">↑</button>
 
-    <nav id="mobile-menu" role="navigation" aria-label="Mobile menu">
-        <a href="../index.html#scrub-section">About</a>
-        <a href="../index.html#section-cases">Case Studies</a>
-        <a href="../index.html#section-skills">Skills</a>
-        <button type="button" class="mob-dd" aria-expanded="false" aria-controls="mob-res">Resources</button>
-        <div class="mob-dd-list" id="mob-res" hidden>
-            <a href="../simulators.html">Simulators</a>
-            <a href="../scm-compendium.html">SCM Compendium</a>
-            <a href="../about.html">Gallery</a>
-        </div>
-        <a href="../index.html#section-get-in-touch" class="mob-cta">Let's Connect ↗</a>
-    </nav>
-
-    <nav id="mainnav" role="navigation" aria-label="Primary navigation">
-        <a class="nav-logo" href="../index.html" aria-label="Prapanch Kokkalemada"><span class="nav-first">P<b class="nf-long">RAPA</b><b class="nf-short" aria-hidden="true"></b>NCH</span> <span>KOKKALEMADA</span><span class="nav-tag">Supply Chain Transformation, S&amp;OP</span></a>
-        <ul class="nav-links">
+<nav id="mainnav" role="navigation" aria-label="Primary navigation">
+    <a class="nav-logo" href="../index.html" aria-label="Prapanch Kokkalemada"><span class="nav-first">P<b class="nf-long">RAPA</b><b class="nf-short" aria-hidden="true"></b>NCH</span> <span>KOKKALEMADA</span><span class="nav-tag">Supply Chain Transformation, S&amp;OP</span></a>
+    <ul class="nav-links">
         <li><a href="../index.html#section-intro">About</a></li>
         <li><a href="../index.html#section-cases" class="act">Case Studies</a></li>
         <li><a href="../index.html#section-skills">Skills</a></li>
@@ -103,29 +221,69 @@
             </ul>
         </li>
     </ul>
-        <a class="nav-cta" href="../index.html#section-get-in-touch"><span>Let's Connect ↗</span></a>
-        <button id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
-            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect class="nt-bar" x="9" y="3" width="2" height="18"/><path class="nt-tri" d="M13 7v10l5-5z"/></svg>
-        </button>
-    </nav>
+    <a class="nav-cta" href="../index.html#section-get-in-touch"><span>Let's Connect ↗</span></a>
+    <button id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect class="nt-bar" x="9" y="3" width="2" height="18"/><path class="nt-tri" d="M13 7v10l5-5z"/></svg>
+    </button>
+</nav>
+<nav id="mobile-menu" role="navigation" aria-label="Mobile menu">
+    <a href="../index.html#scrub-section">About</a>
+    <a href="../index.html#section-cases">Case Studies</a>
+    <a href="../index.html#section-skills">Skills</a>
+    <button type="button" class="mob-dd" aria-expanded="false" aria-controls="mob-res">Resources</button>
+    <div class="mob-dd-list" id="mob-res" hidden>
+        <a href="../simulators.html">Simulators</a>
+        <a href="../scm-compendium.html">SCM Compendium</a>
+        <a href="../about.html">Gallery</a>
+    </div>
+    <a href="../index.html#section-get-in-touch" class="mob-cta">Let's Connect ↗</a>
+</nav>
 
-    <header class="proj-hero">
-        <div class="proj-breadcrumbs"><a href="../index.html">Portfolio</a> / <a href="../index.html#section-cases">Case Studies</a> / S&amp;OP</div>
-        <span class="case-badge">Portfolio Case Study</span>
-        <h1>S&amp;OP and <em>Inventory Optimization.</em></h1>
-        <p>A working S&amp;OP model on real US retail sales. Pick a category. Compare three forecast methods. Set safety stock. See what each extra point of service costs in inventory. Then read the memo the model writes for you.</p>
-        <p class="proj-hero-note">Data: U.S. Census Bureau, Monthly Retail Trade Survey. Not seasonally adjusted sales, Jan 2015 to <span data-bind="lastMonth">the latest month</span>. All charts and tables below are calculated in your browser from the included data file. The same results are in the <a class="word-link" href="https://public.tableau.com/app/profile/prapanch.kokkalemada/viz/SOPandInventoryOptimization/SOPForecastSafetyStockandOTIFUSCensusRetailSales" target="_blank" rel="noopener noreferrer">Tableau dashboard</a>, built from the <a class="word-link" href="https://github.com/Punch-k/Portfolio/blob/main/sop-inventory-optimization/analysis/sop_forecast.ipynb" target="_blank" rel="noopener noreferrer">Python notebook</a> and its <a class="word-link" href="https://github.com/Punch-k/Portfolio/tree/main/sop-inventory-optimization/tableau" target="_blank" rel="noopener noreferrer">data files</a>.</p>
-    </header>
 
-    <div class="stat-strip proj-stats" aria-label="Key results for the selected category">
+<header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+        <div class="breadcrumbs hero-anim"><a href="../index.html">Portfolio</a> / <a href="../index.html#section-cases">Case Studies</a> / S&amp;OP</div>
+        <h1 class="hero-anim" style="font-family: var(--display); font-size: clamp(2.6rem, 6.5vw, 5.2rem); color: var(--gold); margin: 0; line-height: 1;">S&amp;OP AND INVENTORY OPTIMIZATION</h1>
+        <p class="hero-anim" style="font-size: 1.2rem; max-width: 680px; margin-top: 2rem; line-height: 1.8; color: var(--fg); font-weight: 300;">Every extra point of service is paid for in inventory. This model runs real US retail sales through three forecast methods, sizes safety stock from the forecast error, and shows what each point of OTIF costs in stock.</p>
+    </div>
+</header>
+
+<div class="exec-summary gsap-reveal">
+    <h3>EXECUTIVE SUMMARY (BLUF)</h3>
+    <div class="bluf-grid">
+        <div class="bluf-item"><span class="bluf-label">The problem</span><p>Demand plans miss, and the miss is covered with safety stock. When the forecast method is picked by habit and service targets have no price tag, the buffer grows and nobody can say what it buys.</p></div>
+        <div class="bluf-item"><span class="bluf-label">Why solve it</span><p>Inventory ties up cash and space, while missed orders cost revenue and trust. A planner who can show the trade-off in numbers turns the monthly S&amp;OP meeting from a debate into a decision.</p></div>
+        <div class="bluf-item"><span class="bluf-label">The answer</span><p>Backtest the forecast methods on real data and plan with the most accurate one. Size safety stock from its error, price each point of service in months of supply, check the plan against receiving capacity, and bring one page to the executive meeting.</p></div>
+    </div>
+</div>
+
+
+<div class="case-layout">
+    <aside class="case-sidebar">
+        <nav aria-label="Table of Contents">
+            <span class="meta-title">CONTENTS</span>
+            <ul class="toc-list" id="toc-list"><li><a href="#sec-forecast" class="active">01. Demand Review</a></li><li><a href="#sec-ss">02. Safety Stock</a></li><li><a href="#sec-otif">03. Inventory vs OTIF</a></li><li><a href="#sec-supply">04. Supply Review</a></li><li><a href="#sec-memo">05. S&amp;OP Memo</a></li><li><a href="#the-dashboard">06. Dashboard</a></li><li><a href="#insights">07. Insights</a></li><li><a href="#sec-sources">Sources</a></li></ul>
+        </nav>
+        <div class="meta-block">
+            <span class="meta-title">CASE DETAILS</span>
+            <p style="margin: 0 0 0.5rem 0;"><strong>Focus:</strong> S&amp;OP, Demand Planning, Inventory Policy</p>
+            <p style="margin: 0 0 0.5rem 0;"><strong>Read Time:</strong> 8 Minutes</p>
+            <p style="margin: 0 0 0.5rem 0;"><strong>Tools:</strong> JavaScript models, Python notebook, Tableau, US Census data</p>
+            <p style="margin: 0;"><strong>Type:</strong> Portfolio Case Study. Public Census data plus labeled planning assumptions</p>
+            <button class="print-btn" onclick="window.print()">Print Case Study</button>
+        </div>
+    </aside>
+
+    <main class="article-body">
+        <div class="stat-strip proj-stats" aria-label="Key results for the selected category">
         <div class="stat-strip-item"><div class="stat-strip-n" id="k-best">--</div><div class="stat-strip-l">Best method<br><em>lowest WAPE on holdout</em></div></div>
         <div class="stat-strip-item"><div class="stat-strip-n" id="k-wape">--</div><div class="stat-strip-l">Holdout WAPE<br><em>best method</em></div></div>
         <div class="stat-strip-item"><div class="stat-strip-n" id="k-ss">--</div><div class="stat-strip-l">Safety stock<br><em>at target service</em></div></div>
         <div class="stat-strip-item"><div class="stat-strip-n" id="k-mos">--</div><div class="stat-strip-l">Months of supply<br><em>model vs Census I/S</em></div></div>
     </div>
 
-
-    <main class="proj-wrap">
+        <p class="chart-note">Data: U.S. Census Bureau, Monthly Retail Trade Survey. Not seasonally adjusted sales, Jan 2015 to <span data-bind="lastMonth">the latest month</span>. Every chart and table below is calculated in your browser from the included data file. Pick a category to start.</p>
 
         <div class="proj-controls" role="group" aria-label="Model controls">
             <div class="ctl">
@@ -157,16 +315,8 @@
             </div>
         </div>
 
-        <div class="sim-tabs" role="tablist" id="steps">
-            <button class="sim-tab-btn active" role="tab" data-go="sec-forecast"><span class="stb-num">01</span> Demand Review</button>
-            <button class="sim-tab-btn" role="tab" data-go="sec-ss"><span class="stb-num">02</span> Safety Stock</button>
-            <button class="sim-tab-btn" role="tab" data-go="sec-otif"><span class="stb-num">03</span> Inventory vs OTIF</button>
-            <button class="sim-tab-btn" role="tab" data-go="sec-supply"><span class="stb-num">04</span> Supply Review</button>
-            <button class="sim-tab-btn" role="tab" data-go="sec-memo"><span class="stb-num">05</span> S&amp;OP Memo</button>
-        </div>
-
         <!-- 01 DEMAND REVIEW -->
-        <section class="proj-section" id="sec-forecast">
+        <section class="proj-section scroll-section" id="sec-forecast">
             <div class="sim-section-head">
                 <p class="sec-num">01. Demand Review</p>
                 <h3>Naive vs Seasonal vs ETS</h3>
@@ -183,7 +333,7 @@
 
             <div class="sim-chart-block">
                 <div class="schart-header">
-                    <span class="schart-title">Actual sales vs forecasts, USD millions</span>
+                    <span class="schart-title">Actual Sales vs Forecasts, USD Millions</span>
                     <span class="schart-sub" id="fc-sub">Shaded band is the 80 percent range around the forward ETS forecast, based on holdout error.</span>
                 </div>
                 <div class="chart-wrap tall"><canvas id="ch-forecast" aria-label="Forecast comparison chart" role="img"></canvas></div>
@@ -203,7 +353,7 @@
                     <div class="sim-field"><label for="ets-p">Phi (trend damping) <b id="ets-p-v"></b></label><input type="range" id="ets-p" min="0.8" max="1" step="0.01" value="0.95"></div>
                 </div>
                 <div class="sim-sensitivity">
-                    <div class="ssens-header">Same test across all 8 categories, WAPE by method</div>
+                    <div class="ssens-header">Same Test Across All 8 Categories, WAPE by Method</div>
                     <table class="ssens-table" id="tbl-all"></table>
                     <p class="table-note">Uses the holdout window, backtest mode and ETS seasonality chosen above. Lowest WAPE in each row is marked.</p>
                 </div>
@@ -211,10 +361,10 @@
         </section>
 
         <!-- 02 SAFETY STOCK -->
-        <section class="proj-section" id="sec-ss">
+        <section class="proj-section scroll-section" id="sec-ss">
             <div class="sim-section-head">
                 <p class="sec-num">02. Safety Stock</p>
-                <h3>Buffer by service level, lead time and variability</h3>
+                <h3>Buffer by Service Level, Lead Time and Variability</h3>
                 <p>Safety stock covers the demand you did not forecast. Better forecasts mean smaller errors, and smaller errors mean less buffer for the same service.</p>
             </div>
             <div class="sim-body">
@@ -241,7 +391,7 @@
                         <div class="scom-insight" id="ss-insight"></div>
                     </div>
                     <div class="sim-sensitivity">
-                        <div class="ssens-header">Safety stock needed by method, same policy</div>
+                        <div class="ssens-header">Safety Stock Needed by Method, Same Policy</div>
                         <table class="ssens-table" id="tbl-ss-methods"></table>
                     </div>
                 </div>
@@ -249,10 +399,10 @@
         </section>
 
         <!-- 03 INVENTORY VS OTIF -->
-        <section class="proj-section" id="sec-otif">
+        <section class="proj-section scroll-section" id="sec-otif">
             <div class="sim-section-head">
                 <p class="sec-num">03. Inventory vs OTIF</p>
-                <h3>What each point of service costs</h3>
+                <h3>What Each Point of Service Costs</h3>
                 <p>The curve below links inventory to OTIF. In-full comes from the expected fill rate at each service level. On-time comes from the supplier on-time rate you set. The gold line is where the industry actually sits, from the Census inventory to sales ratio.</p>
             </div>
             <div class="proj-two wide-right">
@@ -265,23 +415,23 @@
                 </div>
                 <div class="sim-chart-block">
                     <div class="schart-header">
-                        <span class="schart-title">OTIF vs months of supply</span>
+                        <span class="schart-title">OTIF vs Months of Supply</span>
                         <span class="schart-sub">Each point is one service level from 80 to 99.9 percent. Hover a point for details.</span>
                     </div>
                     <div class="chart-wrap tall"><canvas id="ch-otif" role="img" aria-label="Inventory versus OTIF tradeoff curve"></canvas></div>
                 </div>
             </div>
             <div class="sim-sensitivity">
-                <div class="ssens-header">Service ladder for the selected category</div>
+                <div class="ssens-header">Service Ladder for the Selected Category</div>
                 <table class="ssens-table" id="tbl-otif"></table>
             </div>
         </section>
 
         <!-- 04 SUPPLY REVIEW -->
-        <section class="proj-section" id="sec-supply">
+        <section class="proj-section scroll-section" id="sec-supply">
             <div class="sim-section-head">
                 <p class="sec-num">04. Supply Review</p>
-                <h3>Twelve month projection against the buffer</h3>
+                <h3>Twelve-Month Projection Against the Buffer</h3>
                 <p>Opening inventory starts from the latest Census inventory to sales ratio where Census publishes one. Receipts follow the plan but cannot exceed the receiving cap. Months that dip below safety stock are flagged.</p>
             </div>
             <div class="sim-body">
@@ -300,7 +450,7 @@
                     <div class="sim-metrics-row" id="sp-metrics"></div>
                     <div class="sim-chart-block">
                         <div class="schart-header">
-                            <span class="schart-title">Projected demand, receipts and ending inventory, USD millions</span>
+                            <span class="schart-title">Projected Demand, Receipts and Ending Inventory, USD Millions</span>
                             <span class="schart-sub">Dashed line is safety stock at your target service level.</span>
                         </div>
                         <div class="chart-wrap tall"><canvas id="ch-supply" role="img" aria-label="Twelve month supply projection"></canvas></div>
@@ -313,10 +463,10 @@
         </section>
 
         <!-- 05 MEMO -->
-        <section class="proj-section" id="sec-memo">
+        <section class="proj-section scroll-section" id="sec-memo">
             <div class="sim-section-head">
                 <p class="sec-num">05. S&amp;OP Memo</p>
-                <h3>One page for the executive meeting</h3>
+                <h3>One Page for the Executive Meeting</h3>
                 <p>The memo is written from the numbers above. Change any input and it updates.</p>
             </div>
             <article class="memo" id="memo" aria-live="polite"></article>
@@ -326,7 +476,42 @@
             </div>
         </section>
 
-        <section class="proj-section sources" id="sec-sources">
+        <section id="the-dashboard" class="scroll-section gsap-reveal">
+            <h2>06. The Dashboard</h2>
+            <p>The <a class="word-link" href="https://public.tableau.com/app/profile/prapanch.kokkalemada/viz/SOPandInventoryOptimization/SOPForecastSafetyStockandOTIFUSCensusRetailSales" target="_blank" rel="noopener noreferrer">Tableau view</a> shows the same forecast comparison, safety stock and service trade-off on one dashboard. It is built from the <a class="word-link" href="https://github.com/Punch-k/Portfolio/blob/main/sop-inventory-optimization/analysis/sop_forecast.ipynb" target="_blank" rel="noopener noreferrer">Python notebook</a> and its <a class="word-link" href="https://github.com/Punch-k/Portfolio/tree/main/sop-inventory-optimization/tableau" target="_blank" rel="noopener noreferrer">data files</a>, so the numbers match the model above.</p>
+            <div class="tableau-frame tableau-fit" id="tab-fit">
+                <iframe src="https://public.tableau.com/views/SOPandInventoryOptimization/SOPForecastSafetyStockandOTIFUSCensusRetailSales?:showVizHome=no&amp;:embed=true&amp;:toolbar=bottom&amp;:tabs=no" title="S&amp;OP forecast, safety stock and OTIF, Tableau Public" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <style>
+                /* This dashboard is a fixed 1000 x 800 canvas (plus the toolbar): scale it to the column so nothing is cut off */
+                .tableau-frame.tableau-fit { height: auto; aspect-ratio: 1000 / 827; }
+                .tableau-frame.tableau-fit iframe { width: 1000px; height: 827px; transform-origin: 0 0; }
+            </style>
+            <script>
+            (function () {
+                var box = document.getElementById('tab-fit'), fr = box.querySelector('iframe');
+                function fit() { var s = Math.min(1, box.clientWidth / 1000); fr.style.transform = 'scale(' + s + ')'; box.style.height = Math.round(827 * s) + 'px'; }
+                fit(); window.addEventListener('resize', fit, { passive: true });
+            })();
+            </script>
+            <p class="chart-note"><a href="https://public.tableau.com/app/profile/prapanch.kokkalemada/viz/SOPandInventoryOptimization/SOPForecastSafetyStockandOTIFUSCensusRetailSales" target="_blank" rel="noopener noreferrer">Open in Tableau Public ↗</a> · <a href="https://github.com/Punch-k/Portfolio/blob/main/sop-inventory-optimization/analysis/sop_forecast.ipynb" target="_blank" rel="noopener noreferrer">Notebook on GitHub ↗</a> · <a href="https://github.com/Punch-k/Portfolio/tree/main/sop-inventory-optimization/tableau" target="_blank" rel="noopener noreferrer">Data files ↗</a></p>
+        </section>
+
+        <section id="insights" class="scroll-section gsap-reveal">
+            <h2 style="color: var(--gold);">07. Insights</h2>
+            <div class="insight-list">
+                <div class="insight"><span class="insight-num">01</span><div><h4>The best forecast method depends on the category.</h4><p>A naive forecast misses every seasonal peak, while steady categories barely notice the difference. Backtesting each category on a holdout window picks the method on evidence, not habit.</p></div></div>
+                <div class="insight"><span class="insight-num">02</span><div><h4>Forecast error sets the size of the buffer.</h4><p>Safety stock is sized from the forecast error, so a more accurate method buys the same service with less stock. Better forecasting can free cash that extra inventory would tie up.</p></div></div>
+                <div class="insight"><span class="insight-num">03</span><div><h4>The last points of service cost the most.</h4><p>The safety factor rises steeply near the top: about 1.28 at 90% service, 1.64 at 95% and 2.33 at 99%. Going from 95% to 99% adds almost twice the buffer that 90% to 95% did.</p></div></div>
+                <div class="insight"><span class="insight-num">04</span><div><h4>A plan is only as good as receiving capacity.</h4><p>Consensus overrides can push receipts past what the docks can take. The supply review caps receipts and flags the months that fall below safety stock, before the gap reaches customers.</p></div></div>
+            </div>
+            <div class="recommend-box">
+                <span class="bluf-label">Recommendation</span>
+                <p><strong>Plan</strong> each category with the method that wins its backtest, and re-run the test every quarter. <strong>Size</strong> safety stock from that method's forecast error, not from raw demand swings. <strong>Set</strong> service targets by category, with the months of supply cost in front of the decision makers. <strong>Check</strong> every consensus override against receiving capacity before it enters the plan.</p>
+            </div>
+        </section>
+
+        <section class="proj-section sources scroll-section" id="sec-sources">
             <div class="sim-section-head">
                 <p class="sec-num">Data and Method</p>
                 <h3>Sources</h3>
@@ -340,7 +525,26 @@
 
         <p class="case-disclaimer">This is a portfolio case study, not work done for an employer. Policy inputs such as lead time, service level and supplier on-time rate are planning assumptions you can change. Census figures are national totals for a whole retail category, not for one company or SKU.</p>
         </section>
-            <!-- FAQ (same accordion styling as the homepage) -->
+
+    </main>
+</div>
+
+<a href="../boeing-safety-crisis-case.html" class="next-project">
+    <span>Next Case</span>
+    <h2>Boeing: Safety Crisis →</h2>
+</a>
+
+<section id="section-get-in-touch" class="contact-section-shell" aria-labelledby="contact-heading">
+    <div class="connect-grid">
+        <div class="ct-content gsap-reveal">
+            <div class="sec-eyebrow-row">
+                <span class="sec-eyebrow-label">Let's Connect</span>
+                <div class="sec-eyebrow-line"></div>
+            </div>
+            <h2 class="contact-display-heading" id="contact-heading">
+                Initiate<br><em class="contact-display-em">Dialogue.</em>
+            </h2>
+        <!-- FAQ (same accordion styling as the homepage) -->
         <section class="case-faq" id="faq" aria-label="Frequently asked questions">
           <style>.case-faq{margin:2rem 0 0}.case-faq .faq-answer{line-height:1.65}@media (max-width:600px){.case-faq .faq-question{font-size:.98rem;padding-right:.8rem}}</style>
           <div class="faq-wrapper">
@@ -402,18 +606,92 @@
           })();
           </script>
         </section>
-    </main>
+        </div>
+        <div class="ct-visual gsap-reveal">
+            <div class="photo-portrait-frame">
+                <img src="../assets/img/site/sparty.jpg" alt="Punch Kokkalemada with Sparty at Michigan State University" class="contact-portrait-img" loading="lazy">
+                <div class="portrait-location-badge">
+                    <span class="portrait-location-eyebrow">Current Base</span>
+                    <span class="portrait-location-city">Atlanta, GA</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
-    <footer class="site-footer" role="contentinfo">
-  <nav class="footer-links" aria-label="Footer links">
-    <a href="mailto:p.kokkalemada@gmail.com" class="ft-link">E-MAIL</a>
-    <a href="https://linkedin.com/in/prapanchkokkalemada/" class="ft-link" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
-    <a href="https://broad.campusgroups.com/gscma/events/" class="ft-link" target="_blank" rel="noopener noreferrer">🏅&nbsp;GSCMA</a>
-    <button class="ft-top-btn" id="footer-top-btn" aria-label="Scroll to top of page" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Top</button>
-  </nav>
+<footer class="site-footer has-trends" role="contentinfo">
+  <!-- Supply Trends marquee (same as the homepage footer) -->
+  <div class="pulse-wire" id="pulse-wire" aria-label="Supply trends: latest supply chain headlines">
+    <span class="pulse-wire-tag"><span class="pulse-wire-name">Supply Chain Trends</span><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg></span>
+    <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
+  </div>
+  <div class="ft-legal"><small class="ft-copy">&copy; 2024&ndash;<span id="ft-year">2026</span>. All rights reserved. Third-party logos belong to their owners.</small></div>
 </footer>
 
-    <script src="app.js?v=1"></script>
+<script>
+    window.addEventListener('scroll', () => {
+        const scrollTop = document.documentElement.scrollTop;
+        const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const progress = (scrollTop / scrollHeight) * 100;
+        document.getElementById('reading-progress').style.width = progress + '%';
+        const backToTop = document.getElementById('back-to-top');
+        if (progress > 50) { backToTop.classList.add('visible'); }
+        else { backToTop.classList.remove('visible'); }
+    });
+
+    const sections = document.querySelectorAll('.scroll-section');
+    const navLinks = document.querySelectorAll('.toc-list li a');
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+            if (window.pageYOffset >= (section.offsetTop - 200)) { current = section.getAttribute('id'); }
+        });
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (current && link.getAttribute('href') === '#' + current) { link.classList.add('active'); }
+        });
+    });
+
+    function openTab(evt, tabName) {
+        document.querySelectorAll('.comp-panel').forEach(p => { p.style.display = 'none'; });
+        document.querySelectorAll('.comp-tab').forEach(t => t.classList.remove('active'));
+        document.getElementById(tabName).style.display = 'block';
+        evt.currentTarget.classList.add('active');
+    }
+
+    gsap.registerPlugin(ScrollTrigger);
+    const heroTl = gsap.timeline();
+    heroTl.to(".hero-bg", { opacity: 1, duration: 2, ease: "power2.out" })
+          .to(".hero-anim", { y: 0, opacity: 1, duration: 1, stagger: 0.2, ease: "power3.out" }, "-=1.5");
+
+    gsap.utils.toArray('.gsap-reveal').forEach(section => {
+        gsap.to(section, {
+            scrollTrigger: { trigger: section, start: "top 85%" },
+            y: 0, opacity: 1, duration: 1, ease: "power3.out"
+        });
+    });
+
+    ScrollTrigger.create({
+        trigger: ".stat-banner", start: "top 80%", once: true,
+        onEnter: () => {
+            document.querySelectorAll('.counter').forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                let current = 0;
+                const update = () => {
+                    current += Math.max(target, 1) / 60;
+                    if (current < target) { counter.innerText = Math.ceil(current); requestAnimationFrame(update); }
+                    else { counter.innerText = target; }
+                };
+                update();
+            });
+        }
+    });
+
+
+    /* Header (darkens on scroll, hamburger menu on mobile) is run by app.js on this page */
+</script>
+<script src="app.js?v=2"></script>
+<script defer src="../assets/js/supply-trends.js?v=3"></script>
 <script src="../assets/js/nav-dd.js?v=2" defer></script>
 </body>
 </html>

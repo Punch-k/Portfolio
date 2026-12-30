@@ -9,7 +9,7 @@
     <title>Interactive Simulators | Prapanch Kokkalemada</title>
 
     <meta name="description" content="Interactive operations models by Prapanch Kokkalemada — EOQ inventory optimization, queue &amp; staffing dynamics, and DCF valuation labs.">
-    <meta property="og:title" content="Interactive Simulators — Prapanch Kokkalemada">
+    <meta property="og:title" content="Interactive Simulators | Prapanch Kokkalemada">
     <meta property="og:description" content="Run real operations models: inventory optimization (EOQ), queue &amp; staffing dynamics, and DCF valuation.">
     <meta property="og:image" content="https://punch-k.github.io/Portfolio/assets/img/gallery/about-1.jpeg">
     <meta property="og:url" content="https://punch-k.github.io/Portfolio/simulators.html">
@@ -17,8 +17,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css?v=25">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css?v=26">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-KE4GVETS40"></script>
     <script>
@@ -41,10 +41,10 @@
 .sim-hero-content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; max-width: 1100px; }
 .sim-hero-crumbs { display: flex; gap: .5rem; color: rgba(237,233,224,0.6); font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; margin-bottom: 2rem; }
 .sim-hero-crumbs a { color: var(--gold); text-decoration: none; }
-.sim-hero h1 { font-family: var(--display); font-size: clamp(2.2rem, 6.4vw, 5.6rem); white-space: nowrap; color: var(--gold); margin: 0; line-height: 1; }
+.sim-hero h1 { font-family: var(--display); font-size: clamp(2.2rem, 6.4vw, 5.2rem); white-space: nowrap; color: var(--gold); margin: 0; line-height: 1; }
 .sim-hero p { font-size: 1.2rem; max-width: 748px; margin: 2rem 0 0; line-height: 1.8; color: var(--fg); font-weight: 300; }
 .sim-hero-res { margin-top: 2.2rem; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(237,233,224,.65); text-decoration: none; }
-.sim-hero-res span { color: var(--gold); border-bottom: 1px solid rgba(201,168,76,.45); padding-bottom: 2px; transition: border-color .25s; }
+.sim-hero-res span { color: var(--gold); border-bottom: 1px solid rgba(211,152,42,.45); padding-bottom: 2px; transition: border-color .25s; }
 .sim-hero-res b { display: inline-block; color: var(--gold); font-weight: 400; transition: transform .25s; }
 .sim-hero-res:hover span { border-color: var(--gold); } .sim-hero-res:hover b { transform: translateX(5px); }
 .sim-anim { opacity: 0; transform: translateY(24px); animation: simUp 1s cubic-bezier(.2,.7,.2,1) forwards; }
@@ -58,7 +58,7 @@
   <!-- SEO (search and sharing) -->
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Interactive Simulators — Prapanch Kokkalemada">
+  <meta name="twitter:title" content="Interactive Simulators | Prapanch Kokkalemada">
   <meta name="twitter:description" content="Run real operations models: inventory optimization (EOQ), queue &amp; staffing dynamics, and DCF valuation.">
   <meta name="twitter:image" content="https://punch-k.github.io/Portfolio/assets/img/gallery/about-1.jpeg">
   <script type="application/ld+json">
@@ -80,10 +80,10 @@
 .sim-deck { margin: 0 0 3.5rem; }
 .deck-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.4rem; }
 .deck-card { position: relative; display: flex; flex-direction: column; gap: .55rem; padding: 1.4rem 1.4rem 1.3rem; border: 1px solid var(--line); border-radius: 14px;
-  background: radial-gradient(120% 90% at 0% 0%, rgba(201,168,76,.10), transparent 60%), rgba(255,255,255,.02); color: var(--fg); text-decoration: none;
+  background: radial-gradient(120% 90% at 0% 0%, rgba(211,152,42,.10), transparent 60%), rgba(255,255,255,.02); color: var(--fg); text-decoration: none;
   transition: transform .35s var(--ease), border-color .35s, box-shadow .35s; overflow: hidden; }
-.deck-card:hover, .deck-card:focus-visible { transform: translateY(-4px); border-color: rgba(201,168,76,.55); box-shadow: 0 18px 40px rgba(0,0,0,.35); }
-.deck-flag { grid-column: 1 / -1; background: radial-gradient(80% 120% at 100% 0%, rgba(201,168,76,.16), transparent 60%), rgba(255,255,255,.025); }
+.deck-card:hover, .deck-card:focus-visible { transform: translateY(-4px); border-color: rgba(211,152,42,.55); box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+.deck-flag { grid-column: 1 / -1; background: radial-gradient(80% 120% at 100% 0%, rgba(211,152,42,.16), transparent 60%), rgba(255,255,255,.025); }
 .deck-art { width: 100%; height: auto; margin-bottom: .4rem; overflow: visible; }
 .deck-tag { font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
 .deck-card h3 { font-family: 'EB Garamond', serif; font-weight: 500; font-size: clamp(1.2rem, 1.6vw, 1.45rem); line-height: 1.25; margin: 0; }
@@ -100,16 +100,16 @@
 .da-flow circle { fill: var(--gold); animation: daFlow 4s linear infinite; opacity: 0; }
 .da-flow circle:nth-child(2) { animation-delay: .8s; } .da-flow circle:nth-child(3) { animation-delay: 1.6s; }
 .da-flow circle:nth-child(4) { animation-delay: 2.4s; } .da-flow circle:nth-child(5) { animation-delay: 3.2s; }
-.da-srv { fill: rgba(201,168,76,.12); stroke: rgba(201,168,76,.6); animation: daBusy 2.4s ease-in-out infinite; }
+.da-srv { fill: rgba(211,152,42,.12); stroke: rgba(211,152,42,.6); animation: daBusy 2.4s ease-in-out infinite; }
 .da-srv.s2 { animation-delay: .8s; } .da-srv.s3 { animation-delay: 1.6s; }
-.da-bar { fill: rgba(201,168,76,.35); transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: daGrow 1.4s var(--ease) forwards; }
-.da-bar.b2 { fill: var(--gold); animation-delay: .25s; } .da-bar.b3 { fill: rgba(201,168,76,.55); animation-delay: .5s; }
+.da-bar { fill: rgba(211,152,42,.35); transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: daGrow 1.4s var(--ease) forwards; }
+.da-bar.b2 { fill: var(--gold); animation-delay: .25s; } .da-bar.b3 { fill: rgba(211,152,42,.55); animation-delay: .5s; }
 .da-price { stroke: #ede9e0; stroke-width: 1.4; stroke-dasharray: 3 3; }
 .da-link { stroke: rgba(237,233,224,.18); stroke-width: 1.5; fill: none; }
 .da-ship { stroke: var(--gold); stroke-width: 2.5; fill: none; stroke-dasharray: 10 260; animation: daShip 3.6s linear infinite; }
 .da-ship.sh2 { animation-delay: 1.4s; animation-duration: 3s; }
 .da-node { fill: #111214; stroke: var(--gold); stroke-width: 1.6; }
-.da-node.hub { fill: rgba(201,168,76,.25); animation: daBusy 2.4s ease-in-out infinite; }
+.da-node.hub { fill: rgba(211,152,42,.25); animation: daBusy 2.4s ease-in-out infinite; }
 @keyframes daDraw { to { stroke-dashoffset: 0; } }
 @keyframes daFade { to { opacity: 1; } }
 @keyframes daRing { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(3.2); } }
@@ -120,7 +120,7 @@
 @media (prefers-reduced-motion: reduce) { .deck-art * { animation: none !important; stroke-dashoffset: 0 !important; transform: none !important; opacity: 1 !important; } }
 @media (max-width: 900px) { .deck-grid { grid-template-columns: 1fr; } .deck-flag { grid-column: auto; } }
 /* The answer strip: the case-page "bottom line" for each lab, written from the live result */
-.sim-answer { border-left: 3px solid var(--gold); background: rgba(201,168,76,.06); border-radius: 0 10px 10px 0; padding: 1.1rem 1.4rem; margin: 0 0 1.6rem; }
+.sim-answer { border-left: 3px solid var(--gold); background: rgba(211,152,42,.06); border-radius: 0 10px 10px 0; padding: 1.1rem 1.4rem; margin: 0 0 1.6rem; }
 .sa-k { font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
 .sa-v { font-family: 'EB Garamond', serif; font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.4; margin: .35rem 0 .6rem; color: var(--fg); }
 .sa-v b { color: var(--gold); font-weight: 600; }
@@ -129,6 +129,7 @@
 .sim-answer.live .sa-v { animation: saPulse .6s var(--ease); }
 @keyframes saPulse { 0% { opacity: .35; } 100% { opacity: 1; } }
 </style>
+<link rel="stylesheet" href="assets/css/supply-trends.css?v=6">
 </head>
 <body>
 
@@ -205,7 +206,7 @@
             <text x="96" y="112" class="da-lbl">best order size</text>
           </svg>
           <span class="deck-tag">Scenario · Ward Tires, Calgary DC</span>
-          <h3>How much do we order, and how much buffer do we keep?</h3>
+          <h3>How Much Do We Order, and How Much Buffer Do We Keep?</h3>
           <span class="deck-meta">EOQ · safety stock · cost curve</span>
           <span class="deck-go">Open the Inventory Lab ↓</span>
         </a>
@@ -217,7 +218,7 @@
             <text x="10" y="92" class="da-lbl">guests arrive</text><text x="178" y="114" class="da-lbl">3 operators</text>
           </svg>
           <span class="deck-tag">Scenario · Six Flags Great Lakes, peak Saturday</span>
-          <h3>Add a fourth operator, or let the line grow?</h3>
+          <h3>Add a Fourth Operator, or Let the Line Grow?</h3>
           <span class="deck-meta">Queueing · utilisation · staffing cost</span>
           <span class="deck-go">Open the Queue Lab ↓</span>
         </a>
@@ -230,7 +231,7 @@
             <path class="da-price" d="M160 10 V110"/><text x="164" y="114" class="da-lbl">asking price</text>
           </svg>
           <span class="deck-tag">Scenario · TechSmith acquisition, consulting engagement</span>
-          <h3>Does the growth story support the price?</h3>
+          <h3>Does the Growth Story Support the Price?</h3>
           <span class="deck-meta">DCF · NPV · IRR · valuation range</span>
           <span class="deck-go">Open the Valuation Lab ↓</span>
         </a>
@@ -243,7 +244,7 @@
             <circle class="da-node" cx="390" cy="34" r="7"/><circle class="da-node" cx="450" cy="86" r="7"/><circle class="da-node" cx="170" cy="96" r="6"/><circle class="da-node" cx="330" cy="100" r="6"/>
           </svg>
           <span class="deck-tag">Flagship · 12-week network game</span>
-          <h3>Run a whole supply chain for 12 weeks. Every decision has a cost.</h3>
+          <h3>Run a Whole Supply Chain for 12 Weeks. Every Decision Has a Cost.</h3>
           <span class="deck-meta">Network · inventory · capacity · service level · best on a laptop</span>
           <span class="deck-go">Launch SCOPSim ↗</span>
         </a>
@@ -404,9 +405,9 @@
           <div class="sim-placeholder" id="sim-placeholder">
             <div class="sim-ph-icon" aria-hidden="true">
               <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                <rect x="1" y="1" width="46" height="46" rx="3" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
-                <path d="M12 36 L12 20 M20 36 L20 14 M28 36 L28 24 M36 36 L36 10" stroke="rgba(201,168,76,0.35)" stroke-width="2" stroke-linecap="round"/>
-                <path d="M8 10 Q24 28 40 8" stroke="rgba(201,168,76,0.2)" stroke-width="1.5" fill="none" stroke-dasharray="3,3"/>
+                <rect x="1" y="1" width="46" height="46" rx="3" stroke="rgba(211,152,42,0.2)" stroke-width="1"/>
+                <path d="M12 36 L12 20 M20 36 L20 14 M28 36 L28 24 M36 36 L36 10" stroke="rgba(211,152,42,0.35)" stroke-width="2" stroke-linecap="round"/>
+                <path d="M8 10 Q24 28 40 8" stroke="rgba(211,152,42,0.2)" stroke-width="1.5" fill="none" stroke-dasharray="3,3"/>
               </svg>
             </div>
             <p class="sim-ph-title">Model not yet run</p>
@@ -424,7 +425,7 @@
               <div class="scb-header">
                 <span class="scb-title">Annual Cost Breakdown</span>
                 <div class="scb-legend">
-                  <span class="scb-leg-dot" style="background:#c9a84c"></span><span>Holding</span>
+                  <span class="scb-leg-dot" style="background:#d3982a"></span><span>Holding</span>
                   <span class="scb-leg-dot" style="background:#4a90e2"></span><span>Ordering</span>
                   <span class="scb-leg-dot" style="background:#e05a00"></span><span>Stockout Risk</span>
                 </div>
@@ -548,11 +549,11 @@
           <div class="sim-placeholder" id="q-placeholder">
             <div class="sim-ph-icon" aria-hidden="true">
               <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                <rect x="1" y="1" width="46" height="46" rx="3" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
-                <circle cx="12" cy="24" r="3" stroke="rgba(201,168,76,0.35)" stroke-width="1.5"/>
-                <circle cx="24" cy="24" r="3" stroke="rgba(201,168,76,0.35)" stroke-width="1.5"/>
-                <circle cx="36" cy="24" r="3" stroke="rgba(201,168,76,0.35)" stroke-width="1.5"/>
-                <path d="M6 36 Q12 28 18 36 Q24 28 30 36 Q36 28 42 36" stroke="rgba(201,168,76,0.2)" stroke-width="1.5" fill="none"/>
+                <rect x="1" y="1" width="46" height="46" rx="3" stroke="rgba(211,152,42,0.2)" stroke-width="1"/>
+                <circle cx="12" cy="24" r="3" stroke="rgba(211,152,42,0.35)" stroke-width="1.5"/>
+                <circle cx="24" cy="24" r="3" stroke="rgba(211,152,42,0.35)" stroke-width="1.5"/>
+                <circle cx="36" cy="24" r="3" stroke="rgba(211,152,42,0.35)" stroke-width="1.5"/>
+                <path d="M6 36 Q12 28 18 36 Q24 28 30 36 Q36 28 42 36" stroke="rgba(211,152,42,0.2)" stroke-width="1.5" fill="none"/>
               </svg>
             </div>
             <p class="sim-ph-title">Simulation not yet run</p>
@@ -652,9 +653,9 @@
           <div class="sim-placeholder" id="d-placeholder">
             <div class="sim-ph-icon" aria-hidden="true">
               <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                <rect x="1" y="1" width="46" height="46" rx="3" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
-                <path d="M8 36 L8 28 M16 36 L16 20 M24 36 L24 14 M32 36 L32 22 M40 36 L40 10" stroke="rgba(201,168,76,0.35)" stroke-width="2" stroke-linecap="round"/>
-                <path d="M6 32 Q16 18 26 22 Q34 10 42 8" stroke="rgba(201,168,76,0.2)" stroke-width="1.5" fill="none" stroke-dasharray="3,3"/>
+                <rect x="1" y="1" width="46" height="46" rx="3" stroke="rgba(211,152,42,0.2)" stroke-width="1"/>
+                <path d="M8 36 L8 28 M16 36 L16 20 M24 36 L24 14 M32 36 L32 22 M40 36 L40 10" stroke="rgba(211,152,42,0.35)" stroke-width="2" stroke-linecap="round"/>
+                <path d="M6 32 Q16 18 26 22 Q34 10 42 8" stroke="rgba(211,152,42,0.2)" stroke-width="1.5" fill="none" stroke-dasharray="3,3"/>
               </svg>
             </div>
             <p class="sim-ph-title">Model not yet run</p>
@@ -705,20 +706,20 @@
 </section><!-- /gtm-simulators -->
 
 <!-- ── FOOTER ─────────────────────────────────────────── -->
-<footer class="site-footer" role="contentinfo">
-  <nav class="footer-links" aria-label="Footer links">
-    <a href="mailto:p.kokkalemada@gmail.com" class="ft-link">E-MAIL</a>
-    <a href="https://linkedin.com/in/prapanchkokkalemada/" class="ft-link" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
-    <a href="https://broad.campusgroups.com/gscma/events/" class="ft-link" target="_blank" rel="noopener noreferrer">🏅&nbsp;GSCMA</a>
-    <button class="ft-top-btn" id="footer-top-btn" aria-label="Scroll to top of page" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Top</button>
-  </nav>
+<footer class="site-footer has-trends" role="contentinfo">
+  <!-- Supply Trends marquee (same as the homepage footer) -->
+  <div class="pulse-wire" id="pulse-wire" aria-label="Supply trends: latest supply chain headlines">
+    <span class="pulse-wire-tag"><span class="pulse-wire-name">Supply Chain Trends</span><svg class="pulse-wire-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M14.5 5.2 21.3 12l-6.8 6.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 4.9a1 1 0 0 1 1.4 0l6.4 6.4a1 1 0 0 1 0 1.4l-6.4 6.4a1 1 0 0 1-1.4 0l-6.4-6.4a1 1 0 0 1 0-1.4z" fill="currentColor"/></svg></span>
+    <div class="pulse-wire-view"><div class="pulse-track" id="pulse-track"></div></div>
+  </div>
+  <div class="ft-legal"><small class="ft-copy">&copy; 2024&ndash;<span id="ft-year">2026</span>. All rights reserved. Third-party logos belong to their owners.</small></div>
 </footer>
 
 <!-- ── SCRIPTS ────────────────────────────────────────── -->
 <script src="assets/js/pixel-bg.js?v=1" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="assets/js/script.js?v=5"></script>
+<script src="assets/js/script.js?v=6"></script>
 <script>
 /* Labs run themselves with their scenario defaults, write a plain-English answer, and re-run as inputs change. */
 (function () {
@@ -763,6 +764,7 @@
   });
 })();
 </script>
+<script defer src="assets/js/supply-trends.js?v=3"></script>
 <script src="assets/js/nav-dd.js?v=2" defer></script>
 </body>
 </html>

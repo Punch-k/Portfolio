@@ -301,15 +301,15 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
         document.head.appendChild(s);
     })();
 
-    const GOLD = '#c9a84c', BLUE = '#4a90e2', ORG = '#e05a00';
-    const GOLD_DIM = 'rgba(201,168,76,0.15)', FG_DIM = 'rgba(237,233,224,0.07)', FG = 'rgba(237,233,224,0.35)';
+    const GOLD = '#d3982a', BLUE = '#4a90e2', ORG = '#e05a00';
+    const GOLD_DIM = 'rgba(211,152,42,0.15)', FG_DIM = 'rgba(237,233,224,0.07)', FG = 'rgba(237,233,224,0.35)';
     const chartDefs = {
         responsive: true, maintainAspectRatio: false,
         animation: { duration: 500, easing: 'easeInOutQuart' },
         plugins: {
             legend: { display: false },
             tooltip: {
-                backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(201,168,76,.3)', borderWidth: 1,
+                backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(211,152,42,.3)', borderWidth: 1,
                 titleColor: 'rgba(237,233,224,.55)', bodyColor: GOLD, padding: 10,
                 titleFont: { size: 10, family: 'DM Sans' }, bodyFont: { size: 11, family: 'DM Sans', weight: '600' }
             }
@@ -515,8 +515,8 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
                 datasets: [{
                     label: 'Annual Safety Stock Cost',
                     data: ssCosts,
-                    backgroundColor: ssCosts.map((_, i) => i === currentIdx ? GOLD : 'rgba(201,168,76,0.18)'),
-                    borderColor: ssCosts.map((_, i) => i === currentIdx ? GOLD : 'rgba(201,168,76,0.35)'),
+                    backgroundColor: ssCosts.map((_, i) => i === currentIdx ? GOLD : 'rgba(211,152,42,0.18)'),
+                    borderColor: ssCosts.map((_, i) => i === currentIdx ? GOLD : 'rgba(211,152,42,0.35)'),
                     borderWidth: 1,
                 }]
             },
@@ -631,7 +631,7 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
         const poll = setInterval(() => { if (window.Chart) { clearInterval(poll); cb(); } }, 100);
     }
 
-    const GOLD = '#c9a84c', BLUE = '#4a90e2', ORG = '#e05a00';
+    const GOLD = '#d3982a', BLUE = '#4a90e2', ORG = '#e05a00';
     const FG_DIM = 'rgba(237,233,224,0.07)', FG = 'rgba(237,233,224,0.35)';
     let qCharts = {};
 
@@ -739,7 +739,7 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
             data: {
                 labels,
                 datasets: [
-                    { label: 'Queue Length', data, borderColor: GOLD, borderWidth: 1.5, pointRadius: 0, fill: true, backgroundColor: 'rgba(201,168,76,0.06)', tension: 0.3 },
+                    { label: 'Queue Length', data, borderColor: GOLD, borderWidth: 1.5, pointRadius: 0, fill: true, backgroundColor: 'rgba(211,152,42,0.06)', tension: 0.3 },
                     { label: 'Avg Queue', data: labels.map(() => parseFloat(avgQ.toFixed(2))), borderColor: ORG, borderWidth: 1, borderDash: [4, 4], pointRadius: 0, fill: false }
                 ]
             },
@@ -748,7 +748,7 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
                 animation: { duration: 600 },
                 plugins: {
                     legend: { display: true, position: 'top', labels: { color: FG, font: { size: 9, family: 'DM Sans' }, boxWidth: 12, padding: 10 } },
-                    tooltip: { backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(201,168,76,.3)', borderWidth: 1, titleColor: 'rgba(237,233,224,.55)', bodyColor: GOLD, padding: 9, titleFont: { size: 10, family: 'DM Sans' }, bodyFont: { size: 11, family: 'DM Sans' } }
+                    tooltip: { backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(211,152,42,.3)', borderWidth: 1, titleColor: 'rgba(237,233,224,.55)', bodyColor: GOLD, padding: 9, titleFont: { size: 10, family: 'DM Sans' }, bodyFont: { size: 11, family: 'DM Sans' } }
                 },
                 scales: {
                     x: { ticks: { color: FG, font: { size: 9, family: 'DM Sans' }, maxTicksLimit: 10 }, grid: { color: FG_DIM }, border: { color: FG_DIM } },
@@ -761,8 +761,8 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
     function drawSensitivityChart(sweep, currentServers) {
         const labels = sweep.map(s => s.servers + (s.servers === 1 ? ' server' : ' servers'));
         const waits = sweep.map(s => parseFloat(s.avgWait.toFixed(2)));
-        const colors = sweep.map(s => s.servers === currentServers ? GOLD : 'rgba(201,168,76,0.25)');
-        const borderColors = sweep.map(s => s.servers === currentServers ? GOLD : 'rgba(201,168,76,0.45)');
+        const colors = sweep.map(s => s.servers === currentServers ? GOLD : 'rgba(211,152,42,0.25)');
+        const borderColors = sweep.map(s => s.servers === currentServers ? GOLD : 'rgba(211,152,42,0.45)');
 
         if (qCharts.sensitivity) { qCharts.sensitivity.destroy(); }
         qCharts.sensitivity = new Chart(document.getElementById('q-chart-sensitivity'), {
@@ -777,7 +777,7 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
                 plugins: {
                     legend: { display: false },
                     tooltip: {
-                        backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(201,168,76,.3)', borderWidth: 1, titleColor: 'rgba(237,233,224,.55)', bodyColor: GOLD, padding: 9,
+                        backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(211,152,42,.3)', borderWidth: 1, titleColor: 'rgba(237,233,224,.55)', bodyColor: GOLD, padding: 9,
                         callbacks: { title: ctx => ctx[0].label, label: ctx => ' Avg Wait: ' + ctx.parsed.y.toFixed(2) + ' min' }
                     }
                 },
@@ -876,7 +876,7 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
 (function () {
     'use strict';
 
-    const Au = '#c9a84c', Bu = '#4a90e2', Gu = '#66cc66', Ou = '#e05a00';
+    const Au = '#d3982a', Bu = '#4a90e2', Gu = '#66cc66', Ou = '#e05a00';
     const FD = 'rgba(237,233,224,0.07)', FC = 'rgba(237,233,224,0.35)';
     let dcfCharts = {};
 
@@ -965,7 +965,7 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
             data: {
                 labels,
                 datasets: [
-                    { type: 'bar', label: 'FCF ($K)', data: fcfs, backgroundColor: 'rgba(201,168,76,0.25)', borderColor: Au, borderWidth: 1.5, yAxisID: 'y' },
+                    { type: 'bar', label: 'FCF ($K)', data: fcfs, backgroundColor: 'rgba(211,152,42,0.25)', borderColor: Au, borderWidth: 1.5, yAxisID: 'y' },
                     { type: 'line', label: 'Revenue ($K)', data: revs, borderColor: 'rgba(237,233,224,0.5)', borderWidth: 1.5, pointRadius: 3, fill: false, tension: .3, yAxisID: 'y' },
                     { type: 'line', label: 'EBITDA ($K)', data: ebs, borderColor: Bu, borderWidth: 1.5, pointRadius: 3, fill: false, tension: .3, yAxisID: 'y' },
                 ]
@@ -976,7 +976,7 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
                 plugins: {
                     legend: { display: true, position: 'top', labels: { color: FC, font: { size: 9, family: 'DM Sans' }, boxWidth: 12, padding: 10 } },
                     tooltip: {
-                        backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(201,168,76,.3)', borderWidth: 1, titleColor: 'rgba(237,233,224,.55)', bodyColor: Au, padding: 9,
+                        backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(211,152,42,.3)', borderWidth: 1, titleColor: 'rgba(237,233,224,.55)', bodyColor: Au, padding: 9,
                         callbacks: { label: ctx => ' ' + ctx.dataset.label + ': ' + fmtK(ctx.parsed.y) }
                     }
                 },
@@ -1016,7 +1016,7 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
                 plugins: {
                     legend: { display: true, position: 'top', labels: { color: FC, font: { size: 9, family: 'DM Sans' }, boxWidth: 12, padding: 10 } },
                     tooltip: {
-                        backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(201,168,76,.3)', borderWidth: 1, titleColor: 'rgba(237,233,224,.55)', bodyColor: Au, padding: 9,
+                        backgroundColor: 'rgba(8,9,14,.95)', borderColor: 'rgba(211,152,42,.3)', borderWidth: 1, titleColor: 'rgba(237,233,224,.55)', bodyColor: Au, padding: 9,
                         callbacks: { title: ctx => 'WACC: ' + ctx[0].label, label: ctx => ' ' + ctx.dataset.label + ' EV: ' + fmtK(ctx.parsed.y) }
                     }
                 },
@@ -1149,14 +1149,14 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
     var canvas = document.getElementById('skills-canvas');
     if (!canvas) return;
     var ctx = canvas.getContext('2d');
-    var GOLD = '#c9a84c', W = 0, H = 0, SCALE = 1, balls = [], mouseX = -9999, mouseY = -9999;
+    var GOLD = '#d3982a', W = 0, H = 0, SCALE = 1, balls = [], mouseX = -9999, mouseY = -9999;
     var raf = null, started = false, tooltip = { text: '', x: 0, y: 0, alpha: 0, timer: null };
 
     // Category ring colors: 'strategy' reuses the page's own gold accent (most core
     // skills are strategy work, so this is also the "default" look); the other three
     // get their own hue so the pit actually encodes skill type, not just core/other.
     var CATS = {
-        strategy:   { label: 'Strategy & GTM',          color: '#c9a84c' },
+        strategy:   { label: 'Strategy & GTM',          color: '#d3982a' },
         analytics:  { label: 'Analytics & Tools',       color: '#4a90e2' },
         operations: { label: 'Operations & Process',    color: '#3fb8af' },
         methods:    { label: 'Methods & Certifications', color: '#9b7fd4' }
@@ -1263,7 +1263,7 @@ document.querySelectorAll('.tile-flip').forEach(tile => {
             tw = ctx.measureText(tooltip.text).width;
             var tx = Math.min(Math.max(tooltip.x, tw / 2 + 10), W - tw / 2 - 10);
             var ty = Math.max(tooltip.y - 10, 22);
-            ctx.fillStyle = 'rgba(201,168,76,0.95)';
+            ctx.fillStyle = 'rgba(211,152,42,0.95)';
             var pad = 8, rx = tx - tw / 2 - pad, ry = ty - 16, rw = tw + pad * 2, rh = 22, cr = 4;
             ctx.beginPath();
             ctx.moveTo(rx + cr, ry);
@@ -1423,7 +1423,7 @@ window.carryInvToQueue = function () {
         var inputs = ['q-arrival', 'q-service', 'q-servers', 'q-staffcost', 'q-simtime'];
         inputs.forEach(function (id) {
             var el = document.getElementById(id);
-            if (el) { el.style.borderColor = 'rgba(201,168,76,.7)'; setTimeout(function () { el.style.borderColor = ''; }, 1800); }
+            if (el) { el.style.borderColor = 'rgba(211,152,42,.7)'; setTimeout(function () { el.style.borderColor = ''; }, 1800); }
         });
     }, 200);
 };
@@ -1463,7 +1463,7 @@ window.carryQueueToDCF = function () {
         var inputs = ['d-revenue', 'd-growth1', 'd-growth2', 'd-ebitda', 'd-wacc', 'd-capex'];
         inputs.forEach(function (id) {
             var el = document.getElementById(id);
-            if (el) { el.style.borderColor = 'rgba(201,168,76,.7)'; setTimeout(function () { el.style.borderColor = ''; }, 1800); }
+            if (el) { el.style.borderColor = 'rgba(211,152,42,.7)'; setTimeout(function () { el.style.borderColor = ''; }, 1800); }
         });
     }, 200);
 };

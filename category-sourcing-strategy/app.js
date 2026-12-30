@@ -81,7 +81,7 @@ function invPhi(p) {
   const q = p - 0.5, r = q * q;
   return (((((a[0] * r + a[1]) * r + a[2]) * r + a[3]) * r + a[4]) * r + a[5]) * q / (((((b[0] * r + b[1]) * r + b[2]) * r + b[3]) * r + b[4]) * r + 1);
 }
-const COL = { gold: '#c9a84c', fg: '#ede9e0', blue: '#4a90e2', orange: '#e05a00', muted: '#787570', green: '#4ade80', red: '#ef4444' };
+const COL = { gold: '#d3982a', fg: '#ede9e0', blue: '#4a90e2', orange: '#e05a00', muted: '#787570', green: '#4ade80', red: '#ef4444' };
 const SUPCOL = { A: COL.gold, B: COL.blue, C: COL.fg, D: COL.orange };
 const charts = {};
 function draw(id, cfg) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart($(id), cfg); }
@@ -92,7 +92,7 @@ function chartDefaults() {
   Chart.defaults.borderColor = 'rgba(255,255,255,.05)';
   Chart.defaults.plugins.legend.labels.boxWidth = 10;
   Chart.defaults.plugins.tooltip.backgroundColor = '#0f1012';
-  Chart.defaults.plugins.tooltip.borderColor = 'rgba(201,168,76,.4)';
+  Chart.defaults.plugins.tooltip.borderColor = 'rgba(211,152,42,.4)';
   Chart.defaults.plugins.tooltip.borderWidth = 1;
   Chart.defaults.maintainAspectRatio = false;
 }
@@ -196,7 +196,7 @@ function renderShouldCost() {
     ['Best price paid today', usd(bestP, 3), pct(bestP / shouldCost(b, lastM(), o).total - 1) + ' over should-cost'],
   ].map(([l, v, sub, h]) => `<div class="sim-metric ${h ? 'highlight' : ''}"><span class="sm-label">${l}</span><span class="sm-value">${v}</span><span class="sm-sub">${sub}</span></div>`).join('');
   $('sc-sub').textContent = `${b.name}. Board cost uses the paperboard mills PPI. Labor uses BLS manufacturing wages with a ${MD.cost.labor_burden}x burden. Freight moves with EIA diesel.`;
-  const parts = [['Board', s.board, COL.gold], ['Ink and adhesive', s.ink, 'rgba(201,168,76,.45)'], ['Labor', s.labor, COL.blue], ['Energy', s.energy, COL.muted], ['Overhead', s.overhead, 'rgba(237,233,224,.35)'], ['Margin', s.margin, COL.fg], ['Freight', s.freight, COL.orange]];
+  const parts = [['Board', s.board, COL.gold], ['Ink and adhesive', s.ink, 'rgba(211,152,42,.45)'], ['Labor', s.labor, COL.blue], ['Energy', s.energy, COL.muted], ['Overhead', s.overhead, 'rgba(237,233,224,.35)'], ['Margin', s.margin, COL.fg], ['Freight', s.freight, COL.orange]];
   draw('ch-sc', {
     type: 'bar', data: { labels: ['Per box'], datasets: parts.map(([l, v, c]) => ({ label: l, data: [v], backgroundColor: c })) },
     options: { indexAxis: 'y', plugins: { tooltip: { callbacks: { label: c => `${c.dataset.label}: ${usd(c.parsed.x, 3)} (${pct(c.parsed.x / s.total, 0)})` } } }, scales: { x: { stacked: true, ticks: { callback: v => '$' + v.toFixed(2) } }, y: { stacked: true, display: false } } },
@@ -227,7 +227,7 @@ function renderCube() {
   };
   const show = x => x == null ? '<span style="opacity:.25">--</span>' : meas === 'spend' ? usdK(x.spend) : meas === 'units' ? fmt(x.units) : usd(x.price, 3);
   const maxSpend = Math.max(...rk.flatMap(a => ck.map(b => (cell(a, b) || { spend: 0 }).spend)));
-  const shade = x => x && meas === 'spend' ? `style="background: rgba(201,168,76,${(0.04 + 0.22 * x.spend / maxSpend).toFixed(3)})"` : '';
+  const shade = x => x && meas === 'spend' ? `style="background: rgba(211,152,42,${(0.04 + 0.22 * x.spend / maxSpend).toFixed(3)})"` : '';
   $('cube').innerHTML = `<thead><tr><th>${DIM[r].label} \\ ${DIM[c].label}</th>${ck.map(k => `<th>${DIM[c].name(k).split(' · ')[0]}</th>`).join('')}<th>Total</th><th>Opportunity</th></tr></thead><tbody>` +
     rk.map(a => `<tr><td>${DIM[r].name(a)}</td>${ck.map(b => { const x = cell(a, b); return `<td ${shade(x)}>${show(x)}</td>`; }).join('')}<td>${show(cell(a, null))}</td><td>${usdK(cell(a, null).opp)}</td></tr>`).join('') +
     `<tr class="tot"><td>Total</td>${ck.map(b => `<td>${show(cell(null, b))}</td>`).join('')}<td>${show(cell(null, null))}</td><td>${usdK(cell(null, null).opp)}</td></tr></tbody>`;
@@ -383,7 +383,7 @@ function renderNego() {
   const settle = (ask + Math.min(bid, walk)) / 2;
   draw('ch-nego', {
     type: 'bar',
-    data: { labels: ['Should-cost floor', 'Opening ask', 'Target settle', 'Walk-away (best alternative)', 'Their bid'], datasets: [{ data: [floor, ask, settle, walk, bid], backgroundColor: [COL.muted, COL.gold, 'rgba(201,168,76,.55)', COL.blue, COL.orange] }] },
+    data: { labels: ['Should-cost floor', 'Opening ask', 'Target settle', 'Walk-away (best alternative)', 'Their bid'], datasets: [{ data: [floor, ask, settle, walk, bid], backgroundColor: [COL.muted, COL.gold, 'rgba(211,152,42,.55)', COL.blue, COL.orange] }] },
     options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => usd(c.parsed.x, 4) } } }, scales: { x: { min: floor * 0.9, ticks: { callback: v => '$' + v.toFixed(2) } } } },
   });
   // index volatility from real paperboard PPI
