@@ -172,7 +172,8 @@
     .pk-foot a { color: #9C7C22; }
     @media (max-width: 600px) { .pk-logo small { letter-spacing: .12em; } .pk-logo { font-size: .9rem; } }
     @media (max-width: 480px) { .pk-logo small { letter-spacing: .06em; } .pk-back { font-size: .62rem; letter-spacing: .08em; padding: .4rem .6rem; } }   /* small phones: compact Let's Connect so the tagline fits beside it */
-    @media (max-width: 359px) { .pk-bar { gap: .6rem; padding-left: 12px; padding-right: 12px; } .pk-logo .tag-br { display: inline; } }   /* small phones: tagline breaks after the comma so Let's Connect stays on screen */
+    @media (max-width: 359px) { .pk-bar { gap: .6rem; padding-left: 12px; padding-right: 12px; } }
+    @media (max-width: 1000px) { .pk-logo .tag-br { display: inline; } }   /* narrower screens: tagline wraps after the comma, like the other pages */   /* small phones: tagline breaks after the comma so Let's Connect stays on screen */
     /* Phones: long inline formulas scroll within their own line instead of widening the page */
     @media (max-width: 760px) { .katex { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; } html, body { overflow-x: clip; } }
     :root {
@@ -283,7 +284,7 @@
 </head>
 <body class="bg-paper text-navy-900 dark:bg-navy-950 dark:text-slate-100 antialiased transition-colors duration-200">
 <header class="pk-bar">
-  <a class="pk-logo" href="index.html">Prapanch <span>Kokkalemada</span><small>Supply Chain Transformation,<br class="tag-br"> S&amp;OP</small></a>
+  <a class="pk-logo" href="index.html">Prapanch <span>Kokkalemada</span><small>Supply Chain Transformation,<br class="tag-br"> S&amp;OP Program Manager</small></a>
   <ul class="pk-nav">
     <li><a href="index.html#section-intro">About</a></li>
     <li><a href="index.html#section-cases">Case Studies</a></li>

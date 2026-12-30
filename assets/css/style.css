@@ -143,8 +143,9 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 .sdot:hover::after { opacity: 1; }
 
 /* ─── MAIN NAV ────────────────────────────────────────────── */
-#mainnav { position: fixed; top: 0; left: 0; right: 0; z-index: 500; padding: 1.65rem 3rem; display: flex; justify-content: space-between; align-items: center; transition: background .45s, backdrop-filter .45s, padding .4s; }
-#mainnav.stk { background: rgba(10,11,13,.88); backdrop-filter: blur(20px); padding: 1rem 3rem; border-bottom: 1px solid var(--line); }
+/* Header bar on the SCM Compendium template: one compact bar with a hairline under it, the same before and after scrolling,
+   so the name and tagline never move */
+#mainnav { position: fixed; top: 0; left: 0; right: 0; z-index: 500; padding: .7rem clamp(1rem, 4vw, 2.5rem); display: flex; justify-content: space-between; align-items: center; gap: 1rem; background: rgba(10,11,13,.88); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); border-bottom: 1px solid var(--line); }
 .nav-logo {
   font-family: 'EB Garamond', Georgia, serif !important; /* same logo as the SCM Compendium */
   font-weight: 700 !important;
@@ -159,37 +160,21 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 .nav-logo { display: inline-block; line-height: 1.1; }
 .nav-logo .nav-tag { display: block; margin-top: var(--tag-gap); font-family: var(--sans, 'DM Sans', sans-serif); font-size: var(--tag-fs); font-weight: 500; letter-spacing: .16em !important; line-height: 1.5; color: var(--gold); white-space: nowrap; text-align: left; }   /* same size as Scroll to Explore */
 @media (max-width: 600px) { .nav-logo .nav-tag { letter-spacing: .12em !important; } }
-/* First name morphs PRAPANCH -> PUNCH -> PRAPANCH in place: RAPA folds away as U opens, and KOKKALEMADA follows (8s loop, CSS only) */
-.nav-logo .nav-first { color: inherit; white-space: nowrap; }
-.nav-logo .nav-first b { display: inline-block; vertical-align: top; overflow: hidden; font-weight: inherit; }
-.nav-logo .nf-long { max-width: 3.6em; animation: nfLong 8s infinite; }
-.nav-logo .nf-short { max-width: 0; opacity: 0; animation: nfShort 8s infinite; }
-.nav-logo .nf-short::before { content: 'U'; content: 'U' / ''; }   /* drawn by CSS, so page text and screen readers keep PRAPANCH */
-@keyframes nfLong { 0%, 44% { max-width: 3.6em; opacity: 1; } 50%, 94% { max-width: 0; opacity: 0; } 100% { max-width: 3.6em; opacity: 1; } }
-@keyframes nfShort { 0%, 44% { max-width: 0; opacity: 0; } 50%, 94% { max-width: 1.2em; opacity: 1; } 100% { max-width: 0; opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .nav-logo .nf-long, .nav-logo .nf-short { animation: none; } }
-/* Brand mark: stays in one spot before the name and spins one turn each time the name changes (same 8s loop as PRAPANCH <-> PUNCH) */
-/* It sits left of the name and is as tall as the name plus the tagline, so name and tagline start on the same line:
-   --mark = name line (1.1em) + tagline gap + tagline line (1.5 x its size). Tagline size .58rem = Scroll to Explore. */
-.nav-logo { --tag-fs: .58rem; --tag-gap: .3rem; --mark: calc(1.1em + var(--tag-gap) + 1.5 * var(--tag-fs)); position: relative; isolation: isolate; padding-left: calc(var(--mark) + .45em); }
-.nav-logo::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; margin: auto 0; width: var(--mark); height: var(--mark); background: url(../img/site/brand-mark.png) center / contain no-repeat; animation: nfMark 8s infinite; }
-@keyframes nfMark {
-  0%, 44% { transform: rotate(0deg); animation-timing-function: cubic-bezier(.65, 0, .35, 1); }
-  50%, 94% { transform: rotate(360deg); animation-timing-function: cubic-bezier(.65, 0, .35, 1); }
-  100% { transform: rotate(720deg); }
-}
-@media (prefers-reduced-motion: reduce) { .nav-logo::before { animation: none; } }
+/* Name and tagline only, like the SCM Compendium header: no mark, no animation. Tagline size .58rem = Scroll to Explore */
+.nav-logo { --tag-fs: .58rem; --tag-gap: .3rem; }
+.nav-logo .tag-br { display: none; }
+@media (max-width: 1000px) { .nav-logo .tag-br { display: inline; } }   /* narrower screens: tagline wraps after the comma */
 .nav-logo:hover { opacity: .65; }
-.nav-links { display: flex; gap: 2.5rem; list-style: none; margin-left: auto; margin-right: 2.5rem; } /* links sit just left of Let's Connect */
+.nav-links { display: flex; gap: 2rem; list-style: none; margin-left: auto; margin-right: 2rem; } /* links sit just left of Let's Connect */
 .nav-links a { font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(237,233,224,.35); text-decoration: none; transition: color .2s; position: relative; }
 .nav-links a::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 1px; background: var(--gold); transition: width .32s var(--ease); }
 .nav-links a:hover, .nav-links a.act { color: var(--fg); }
 .nav-links a.act::after, .nav-links a:hover::after { width: 100%; }
 /* Links stay on one line; small laptops (901-1100px) get tighter spacing so the name and the links never touch */
 .nav-links a { white-space: nowrap; }
-@media (max-width: 1100px) { .nav-links { gap: 1.4rem; margin-right: 1.4rem; } }
+@media (max-width: 1100px) { .nav-links { gap: 1.5rem; margin-right: 1.5rem; } }
 @media (max-width: 980px) { .nav-links { gap: .9rem; margin-right: .9rem; } }
-.nav-cta { font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: var(--fg); text-decoration: none; border: 1px solid rgba(237,233,224,.2); padding: .5rem 1.2rem; position: relative; overflow: hidden; transition: color .3s, border-color .3s; }
+.nav-cta { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--fg); text-decoration: none; border: 1px solid rgba(237,233,224,.2); padding: .45rem .9rem; white-space: nowrap; position: relative; overflow: hidden; transition: color .3s, border-color .3s; }
 .nav-cta::before { content: ''; position: absolute; inset: 0; background: var(--gold); transform: translateX(-101%); transition: transform .32s var(--ease); }
 .nav-cta:hover::before { transform: translateX(0); }
 .nav-cta:hover { color: var(--bg); border-color: var(--gold); }
@@ -757,8 +742,6 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
   .sim-grid { grid-template-columns: repeat(2,1fr); } 
 }
 @media (max-width: 900px) {
-  #mainnav { padding: 1.1rem 1.4rem; }
-  #mainnav.stk { padding: .8rem 1.4rem; }
   .nav-links, .nav-cta { display: none; }
   #nav-toggle { display: flex; }
   #sdots { display: none; }
@@ -814,7 +797,6 @@ body::after { content: ''; position: fixed; inset: -100%; width: 300%; height: 3
 }
 
 @media (max-width: 600px) {
-  #mainnav { padding: .95rem 1.1rem; }
   .hero-eyebrow { margin-bottom: 1.2rem; }
   .hero-sub { max-width: 100%; }
   .sim-grid { grid-template-columns: 1fr; }
@@ -864,8 +846,7 @@ a.word-link:hover, a.word-link:focus-visible { color: var(--fg); text-decoration
 
 /* Phones: keep the name on one line so the header stays slim (was two lines, 95px tall) */
 @media (max-width: 480px) { #mainnav .nav-logo { font-size: .95rem; white-space: nowrap; letter-spacing: .04em; } }
-@media (max-width: 374px) { #mainnav .nav-logo { font-size: calc((100vw - 126px) / 16.42); } }
-@media (max-width: 359px) { #mainnav .nav-logo { font-size: calc((100vw - 112px) / 17.39); --tag-fs: .648em; } }   /* small phones: name and tagline scale down together to stay clear of the menu button */
+@media (max-width: 359px) { #mainnav .nav-logo { font-size: .88rem; } }   /* small phones: a little smaller so the name stays clear of the menu button */
 
 /* ─── MOBILE CONSISTENCY PASS (2026-11-20) ───────────────────────
    One spacing rhythm on phones for every page that loads this file. */

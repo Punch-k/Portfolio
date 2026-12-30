@@ -120,7 +120,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Buenard:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
    <!-- ── Stylesheet ────────────────────────────────────── -->
-  <link rel="stylesheet" href="assets/css/style.css?v=26">
+  <link rel="stylesheet" href="assets/css/style.css?v=27">
   <style>
     /* Homepage gold matches the logo (#d3982a); hover uses the logo's lighter highlight. */
     :root { --gold: #d3982a; --gold-hover: #e3a42d; }
@@ -318,8 +318,6 @@
     @media (max-width: 600px) { #scrub-section .about-head-row { margin-bottom: 0; } #scrub-section .scrub-layout { row-gap: 1.5rem; } }   /* no paragraph on phones, so no paragraph gap: 24px from "What I Do Best" to the buttons */
     /* Hero copy + buttons share the About section's left edge (set by script below) */
     #section-intro { padding-left: var(--about-x, clamp(1.5rem, 5vw, 3rem)); }
-    /* The name in the header shares that same left edge (homepage; other pages keep the shared header padding) */
-    #mainnav, #mainnav.stk { padding-left: var(--about-x, 3rem); }
     #pulse-wire .pulse-wire-tag { padding: .8rem .9rem .8rem 0; }
     footer.site-footer { flex-wrap: nowrap; justify-content: flex-start; gap: .9rem; padding-left: var(--ft-x, 2rem); padding-right: var(--ft-x, 2rem); }
     footer.site-footer .footer-left { flex: none; }
@@ -765,7 +763,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 
 <!-- ── MAIN NAV ──────────────────────────────────────── -->
 <nav id="mainnav" role="navigation" aria-label="Primary navigation">
-    <a class="nav-logo" href="#" aria-label="Prapanch Kokkalemada"><span class="nav-first">P<b class="nf-long">RAPA</b><b class="nf-short" aria-hidden="true"></b>NCH</span> <span>KOKKALEMADA</span><span class="nav-tag">Supply Chain Transformation, S&amp;OP</span></a>
+    <a class="nav-logo" href="#" aria-label="Prapanch Kokkalemada">Prapanch <span>Kokkalemada</span><span class="nav-tag">Supply Chain Transformation,<br class="tag-br"> S&amp;OP Program Manager</span></a>
     <ul class="nav-links">
         <li><a href="#section-intro">About</a></li>
         <li><a href="#section-cases">Case Studies</a></li>
