@@ -120,7 +120,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Buenard:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
    <!-- ── Stylesheet ────────────────────────────────────── -->
-  <link rel="stylesheet" href="assets/css/style.css?v=23">
+  <link rel="stylesheet" href="assets/css/style.css?v=24">
   <style>
     /* Homepage gold matches the logo (#d3982a); hover uses the logo's lighter highlight. */
     :root { --gold: #d3982a; --gold-hover: #e3a42d; }
@@ -382,9 +382,8 @@
     .cc-tab { display: block; width: 100%; text-align: left; font-family: var(--sans); font-size: .95rem; letter-spacing: .02em; padding: .8rem 1.1rem; border: 1px solid rgba(211,152,42,.3); border-radius: 6px; background: rgba(237,233,224,.07); color: rgba(237,233,224,.85); cursor: pointer; transition: background .2s, color .2s; }
     .cc-tab { position: relative; padding-right: 2.6rem; }
     .cc-tab::after { content: ""; position: absolute; right: 1.1rem; top: 50%; width: 8px; height: 8px; border-right: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: translateY(-70%) rotate(45deg); transition: transform .25s; }
-    .cc-tab.is-active::after { transform: translateY(-30%) rotate(-135deg); border-color: var(--bg); }
-    .cc-tab:hover { color: var(--fg); }
-    .cc-tab.is-active { background: var(--fg); color: var(--bg); border-color: var(--fg); box-shadow: inset 0 0 0 1px rgba(211,152,42,.55), inset 0 0 20px rgba(211,152,42,.42); }
+    .cc-tab.is-active::after { transform: translateY(-30%) rotate(-135deg); }
+    @media (hover: hover) { .cc-tab:hover { color: var(--fg); } }   /* mouse only: on touch screens a tapped row would stay brighter than the others */
     .cc-panel { list-style: disc; margin: 0; padding: .6rem 0 .8rem 2.2rem; color: rgba(237,233,224,.8); font-size: .95rem; line-height: 1.9; }
     .cc-panel li::marker { color: var(--gold); }
     @media (max-width: 600px) { .cc-tab { font-size: .9rem; } .cc-panel { font-size: .9rem; } }
@@ -392,8 +391,7 @@
     .cc-quick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; width: 100%; margin: 0; }
     /* Focus cards act as tabs: the selected one is gold and lifted */
     .cc-q { opacity: .8; }
-    .cc-q.is-on { opacity: 1; transform: translateY(-4px); background: var(--fg); border-color: var(--fg); box-shadow: inset 0 0 0 1px rgba(211,152,42,.55), inset 0 0 20px rgba(211,152,42,.42), 0 10px 26px rgba(0,0,0,.35); color: #14130F; }
-    .cc-q.is-on .cc-q-num, .cc-q.is-on .cc-q-ico, .cc-q.is-on:hover .cc-q-ico, .cc-q.is-on:focus-visible .cc-q-ico { color: #2B2A27; }
+    .cc-q.is-on .cc-q-num, .cc-q.is-on .cc-q-ico, .cc-q.is-on:hover .cc-q-ico, .cc-q.is-on:focus-visible .cc-q-ico { color: var(--gold); }
     .cc-q:hover { opacity: 1; }
     .cc-acc { animation: ccIn .35s ease; }
     @keyframes ccIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -442,9 +440,9 @@
     @media (prefers-reduced-motion: reduce) { .tw-swipe-arrow { animation: none; } }
     @media (max-width: 420px) { .cc-q { font-size: .72rem; letter-spacing: 0; padding-left: .5rem; padding-right: .5rem; } .cc-q-label { hyphens: auto; overflow-wrap: break-word; } }
     @media (prefers-reduced-motion: reduce) { .cc-q, .cc-q:hover, .cc-q:focus-visible { transition: none; transform: none; } }
-    /* Selected focus card and open dropdown row: the cream of the View My Work button with a soft brand-gold glow inside */
-    .cc-q.is-on { background: var(--fg); border-color: var(--fg); color: #14130F; transform: translateY(-4px); box-shadow: inset 0 0 0 1px rgba(211,152,42,.55), inset 0 0 20px rgba(211,152,42,.42), 0 10px 26px rgba(0,0,0,.35); opacity: 1; }
-    /* Focus cards look like the hero's project boxes (SCOPSim, FinSTR render as rgb(21,21,21) over the photo); the selected card turns cream and lifts */
+    /* Selected focus card: the same dark box as the others (colour from .cc-q below), lifted, with a soft brand-gold ring and glow inside */
+    .cc-q.is-on { transform: translateY(-4px); box-shadow: inset 0 0 0 1px rgba(211,152,42,.55), inset 0 0 20px rgba(211,152,42,.42), 0 10px 26px rgba(0,0,0,.35); opacity: 1; }
+    /* Focus cards look like the hero's project boxes (SCOPSim, FinSTR render as rgb(21,21,21) over the photo); the selected card keeps this colour, lifts and glows gold */
     .cc-q { opacity: 1; background: rgba(21,21,22,.92); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); border: 0; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.25); color: var(--fg, #EDE9E0); transition: transform .28s ease, box-shadow .28s ease, background .3s; }
     .cc-q-num, .cc-q-ico { color: var(--gold); }
     .cc-q:not(.is-on):hover, .cc-q:not(.is-on):focus-visible { background: rgba(14,14,15,.96); }
@@ -767,7 +765,7 @@ html.wk-lock, html.wk-lock body { overflow: hidden !important; }
 
 <!-- ── MAIN NAV ──────────────────────────────────────── -->
 <nav id="mainnav" role="navigation" aria-label="Primary navigation">
-    <a class="nav-logo" href="#" aria-label="Prapanch Kokkalemada"><span class="nav-first">P<b class="nf-long">RAPA</b><b class="nf-short" aria-hidden="true"></b>NCH</span> <span>KOKKALEMADA</span><span class="nav-tag">Supply Chain Transformation,<br class="tag-br"> S&amp;OP Operational Excellence</span></a>
+    <a class="nav-logo" href="#" aria-label="Prapanch Kokkalemada"><span class="nav-first">P<b class="nf-long">RAPA</b><b class="nf-short" aria-hidden="true"></b>NCH</span> <span>KOKKALEMADA</span><span class="nav-tag">Supply Chain Transformation, S&amp;OP</span></a>
     <ul class="nav-links">
         <li><a href="#section-intro">About</a></li>
         <li><a href="#section-cases">Case Studies</a></li>
@@ -848,9 +846,10 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
 </script>
 <script>
 /* Hero layout (desktop): the whole block (headline to Scroll to Explore) moves up so the headline's capitals start level
-   with the top of my head in the stadium photo. The certifications + projects stack follows it: badge top on the headline's
-   capitals, badge sized so "Projects" sits where the paragraph would naturally start; then the paragraph, buttons and
-   Scroll to Explore move down (headline fixed) so the paragraph's first line starts level with the top of the SCOPSim box. */
+   with the top of my head in the stadium photo. The badge, starburst included, is as wide as the SCOPSim and FinSTR boxes
+   and its bottom is level with the bottom of "Value Creation"; if that would put the badge under the header, the headline
+   block moves down instead. Then the paragraph, buttons and Scroll to Explore move down (headline fixed) so the paragraph's
+   first line starts level with the top of the SCOPSim box. */
 (function () {
   var sec = document.getElementById('section-intro'), ps = document.getElementById('pulse'), hl = document.getElementById('h-hl');
   var bg = document.getElementById('hero-bg'), content = hl && hl.parentNode;
@@ -865,7 +864,11 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
     return (isNaN(lh) ? 0 : (lh - fa - fd) / 2) + fa - m.actualBoundingBoxAscent + (parseFloat(cs.paddingTop) || 0);
   }
   var stage = ps.querySelector('.cert-stage'), first = hl.querySelector('.line-mask') || hl,
-      sub = document.getElementById('h-sub'), label = ps.querySelector('.proj-head'), tile = ps.querySelector('.proj-tile');
+      sub = document.getElementById('h-sub'), label = ps.querySelector('.proj-head'), tile = ps.querySelector('.proj-tile'),
+      creds = document.getElementById('h-creds'), fin = ps.querySelectorAll('.proj-tile')[1],
+      nav = document.getElementById('mainnav'), vcLine = hl.querySelector('em .line-mask') || hl, vcEnd = document.createElement('span');
+  vcEnd.setAttribute('aria-hidden', 'true'); vcEnd.style.cssText = 'display:inline-block;width:0;height:0';   /* zero-size marker: its top is the baseline of "Value Creation" */
+  vcLine.appendChild(vcEnd);
   function headTop() {   /* top of the head in section coordinates, before any scroll parallax */
     var W = bg.offsetWidth, H = bg.offsetHeight, k = Math.max(W, H) / IMG, y = (H - IMG * k) / 2 + HEAD_Y * k;
     return bg.offsetTop + H / 2 + ZOOM * (y - H / 2);
@@ -874,19 +877,23 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
     if (content) content.style.marginBottom = '';
     if (sub) sub.style.marginTop = '';
     if (label) label.style.paddingTop = '';
+    if (creds) creds.style.marginTop = '';
     if (window.innerWidth <= 900) { ps.style.top = ''; ps.style.bottom = ''; if (stage) stage.style.width = stage.style.height = ''; document.documentElement.style.removeProperty('--proj-tile-h'); return; }
     if (bg && content) {
       var lift = top(first, sec) + cap(first) - Math.max(96, headTop());
       if (lift > 0) content.style.marginBottom = Math.round(lift) + 'px';
     }
-    var capTop = top(first, sec) + cap(first);
-    if (stage && sub && label) {   /* layout is linear in the badge size, so one correction lands it */
-      stage.style.width = stage.style.height = '';
-      var want = top(sub, sec) + cap(sub), now = capTop - top(stage, ps) + top(label, ps) + cap(label);
-      var size = Math.max(110, Math.min(240, Math.round(stage.offsetHeight + want - now)));
+    if (stage && tile) {   /* the badge is drawn at 121% of the stage and its starburst adds 10.5px each side: that total matches the box width */
+      var size = Math.max(110, Math.round((tile.offsetWidth - 21) / 1.21));
       stage.style.width = stage.style.height = size + 'px';
     }
-    ps.style.bottom = 'auto'; ps.style.top = Math.max(96, Math.round(capTop - (stage ? top(stage, ps) : 0))) + 'px';
+    var s = stage ? stage.offsetHeight : 0, burst = 1.21 * s + 21, above = .11 * s + 10.5,   /* starburst height, and how far it reaches above the stage */
+        floor = Math.max(110, (nav ? nav.offsetHeight : 90) + 20), base = top(vcEnd, sec);
+    for (var i = 0; i < 2 && content && base - burst < floor - .5; i++) {   /* badge would run under the header: move the headline block down (twice catches margin collapse) */
+      content.style.marginBottom = ((parseFloat(content.style.marginBottom) || 0) - (floor - (base - burst))) + 'px';
+      base = top(vcEnd, sec);
+    }
+    ps.style.bottom = 'auto'; ps.style.top = Math.round(base - burst + above - (stage ? top(stage, ps) : 0)) + 'px';
     if (tile) document.documentElement.style.setProperty('--proj-tile-h', tile.offsetHeight + 'px');   /* focus cards in About match this height */
     if (sub && tile && content) {   /* push the lower block down by adding space above the paragraph and the same amount less below the block */
       var extra = Math.round(top(tile, sec) - (top(sub, sec) + cap(sub)));
@@ -903,6 +910,17 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
     if (sub && label) {   /* then the project list moves down so "Projects" is level with the paragraph's first line ("Driving ...") */
       var down = Math.round(top(sub, sec) + cap(sub) - (top(label, sec) + cap(label)));
       if (down > 0) label.style.paddingTop = down + 'px';   /* padding, not margin: a margin would collapse into the badge's bottom margin */
+    }
+    if (creds && fin && content) {   /* the MBA line (with View My Work and Scroll to Explore below it) starts level with the top of the FinSTR box;
+                                        space added above it comes off the space below the block, so the headline and paragraph stay put */
+      var lower = Math.round(top(fin, sec) - (top(creds, sec) + cap(creds)));
+      if (lower && sub) {
+        var h0 = top(first, sec), gap0 = top(creds, sec) - (top(sub, sec) + sub.offsetHeight);   /* this margin collapses with the paragraph's, so start from the gap shown */
+        creds.style.marginTop = Math.max(0, gap0 + lower) + 'px';
+        content.style.marginBottom = ((parseFloat(content.style.marginBottom) || 0) - lower) + 'px';
+        var drift = top(first, sec) - h0;   /* the headline must not move */
+        if (drift) content.style.marginBottom = (parseFloat(content.style.marginBottom) + drift) + 'px';
+      }
     }
   }
   align(); window.addEventListener('resize', align); window.addEventListener('load', align);
@@ -1796,7 +1814,7 @@ requestAnimationFrame(function () { requestAnimationFrame(function () {
   var TEXT = {
     supply: 'Leverage historical data and forward-looking projections to anticipate demand accurately, identify vulnerabilities early, and prevent disruption before it reaches your operations.',
     vendor: 'Develop resilient sourcing strategies, evaluate and vet the right suppliers, and forge long-term partnerships engineered to withstand volatility in even the most unpredictable global markets.',
-    product: 'Build stronger collaboration between project and product professionals to enhance delivery effectiveness and alignment.'
+    product: 'Build collaborative project ecosystems to drive data-backed decisioning. I facilitate the product and engineering leaders with hybrid delivery systems that pair executive governance with AI-native agile execution.'
   };
   var swapped = false, timer = null;
   function wordsOf() { return el.querySelectorAll('.scrub-word'); }
