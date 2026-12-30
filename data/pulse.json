@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:22+00:00",
+ "updated": "2026-12-30T19:31+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,28 +156,40 @@
  ],
  "news": [
   {
-   "title": "DACHSER moves to acquire French food logistics specialist Chabas",
-   "link": "https://container-news.com/dachser-moves-to-acquire-french-food-logistics-specialist-chabas/",
-   "source": "Container News",
-   "date": "2026-12-30T06:00:49+00:00"
-  },
-  {
-   "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
-   "link": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
-   "source": "gCaptain",
-   "date": "2026-12-29T23:55:41+00:00"
-  },
-  {
-   "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
-   "link": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard",
-   "source": "FreightWaves",
-   "date": "2026-12-29T21:55:42+00:00"
-  },
-  {
-   "title": "Trump Issues Call to Curb Corporate Offshoring",
-   "link": "https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16614429/trump-issues-call-to-curb-corporate-offshoring",
+   "title": "FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports",
+   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614498/fmc-opens-probe-into-truck-fees-at-los-angeles-long-beach-ports",
    "source": "SupplyChainBrain",
-   "date": "2026-12-29T18:44:46+00:00"
+   "date": "2026-12-30T19:26:00+00:00"
+  },
+  {
+   "title": "Weekly rail traffic climbs 6.1%, led by intermodal and metals",
+   "link": "https://www.freightwaves.com/news/weekly-rail-traffic-climbs-6-1-led-by-intermodal-and-metals",
+   "source": "FreightWaves",
+   "date": "2026-12-30T19:13:26+00:00"
+  },
+  {
+   "title": "Maersk announces new UK import and export port charges",
+   "link": "https://container-news.com/maersk-announces-new-uk-import-and-export-port-charges/",
+   "source": "Container News",
+   "date": "2026-12-30T19:00:09+00:00"
+  },
+  {
+   "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+   "link": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
+   "source": "gCaptain",
+   "date": "2026-12-30T17:47:13+00:00"
+  },
+  {
+   "title": "Evergreen promotes company veteran to president",
+   "link": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
+   "source": "Splash247",
+   "date": "2026-12-30T11:00:00+00:00"
+  },
+  {
+   "title": "New US importer rules heap more liability on customs brokers",
+   "link": "https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/",
+   "source": "The Loadstar",
+   "date": "2026-12-30T09:00:36+00:00"
   },
   {
    "title": "UniUni winding down business, owes Gofo over $34M",
@@ -186,58 +198,46 @@
    "date": "2026-12-29T18:06:00+00:00"
   },
   {
-   "title": "PIL adds to Hudong-Zhonghua newbuild series",
-   "link": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
-   "source": "Splash247",
-   "date": "2026-12-29T16:40:28+00:00"
-  },
-  {
-   "title": "Rising costs drive opposing trends in the US parcel market",
-   "link": "https://theloadstar.com/rising-costs-drive-opposing-trends-in-the-us-parcel-market/",
-   "source": "The Loadstar",
-   "date": "2026-12-29T10:00:31+00:00"
-  },
-  {
    "title": "Two ships hit off Basra within two hours",
    "link": "https://www.seatrade-maritime.com/security/two-ships-hit-off-basra-within-two-hours",
    "source": "Seatrade Maritime",
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "Explainer: How ports and geopolitics collide",
-   "link": "https://container-news.com/explainer-how-ports-and-geopolitics-collide/",
-   "source": "Container News",
-   "date": "2026-12-30T03:32:48+00:00"
-  },
-  {
-   "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
-   "link": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/",
-   "source": "gCaptain",
-   "date": "2026-12-29T20:36:10+00:00"
-  },
-  {
-   "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
-   "link": "https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing",
+   "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
+   "link": "https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms",
    "source": "FreightWaves",
-   "date": "2026-12-29T20:04:04+00:00"
+   "date": "2026-12-30T19:01:11+00:00"
   },
   {
-   "title": "Samudera extends newbuild push with Japanese boxship deal",
-   "link": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
-   "source": "Splash247",
-   "date": "2026-12-29T16:35:35+00:00"
-  },
-  {
-   "title": "Trump's Remarks Raise Concerns in Taiwan Over U.S. Policy Shift",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16614415/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift",
+   "title": "Kia, Hyundai Reach $80M Settlement Over Engine Fire Defect",
+   "link": "https://www.supplychainbrain.com/industries/automotive/article/16614494/kia-hyundai-reach-80m-settlement-over-engine-fire-defect",
    "source": "SupplyChainBrain",
-   "date": "2026-12-29T14:47:06+00:00"
+   "date": "2026-12-30T17:52:20+00:00"
   },
   {
-   "title": "How shipping lines turned global disruption into pricing power",
-   "link": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/",
+   "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+   "link": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
+   "source": "gCaptain",
+   "date": "2026-12-30T17:24:00+00:00"
+  },
+  {
+   "title": "Yang Ming partners with WaveBL and CargoX to launch eBL services",
+   "link": "https://container-news.com/yang-ming-partners-with-wavebl-and-cargox-to-launch-ebl-services/",
+   "source": "Container News",
+   "date": "2026-12-30T16:25:05+00:00"
+  },
+  {
+   "title": "CDB Leasing puts GasLog LNG carrier up for auction",
+   "link": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
+   "source": "Splash247",
+   "date": "2026-12-30T10:30:00+00:00"
+  },
+  {
+   "title": "The Gemini paradox: the premium network that became a price disruptor",
+   "link": "https://theloadstar.com/the-gemini-paradox-the-premium-network-that-became-a-price-disruptor/",
    "source": "The Loadstar",
-   "date": "2026-12-29T09:00:38+00:00"
+   "date": "2026-12-30T09:00:01+00:00"
   },
   {
    "title": "US, China extend trade truce by six months as talks continue",
@@ -252,34 +252,34 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
-   "title": "Valenciaport records increased container handling in November",
-   "link": "https://container-news.com/valenciaport-records-increased-container-handling-in-november/",
-   "source": "Container News",
-   "date": "2026-12-29T21:56:40+00:00"
-  },
-  {
-   "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
-   "link": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/",
-   "source": "gCaptain",
-   "date": "2026-12-29T20:28:29+00:00"
-  },
-  {
-   "title": "Battery boom drives overhaul of US hazmat transport rules",
-   "link": "https://www.freightwaves.com/news/battery-boom-drives-overhaul-of-us-hazmat-transport-rules",
+   "title": "Small brands, individuals fear shipping losses as UniUni liquidation proceeds",
+   "link": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds",
    "source": "FreightWaves",
-   "date": "2026-12-29T20:02:10+00:00"
+   "date": "2026-12-30T18:13:37+00:00"
   },
   {
-   "title": "Aker Solutions scores Equinor platform revamp work",
-   "link": "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/",
-   "source": "Splash247",
-   "date": "2026-12-29T16:32:44+00:00"
+   "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
+   "link": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
+   "source": "gCaptain",
+   "date": "2026-12-30T15:41:39+00:00"
   },
   {
-   "title": "UniUni Shuts up Shop",
-   "link": "https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16614402/uniuni-shuts-up-shop",
+   "title": "China Blames Taiwan for Betraying its Own Interests over U.S. Chip Bill",
+   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16614476/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
    "source": "SupplyChainBrain",
-   "date": "2026-12-29T08:31:00+00:00"
+   "date": "2026-12-30T14:11:09+00:00"
+  },
+  {
+   "title": "MABUX: Bunker prices expected to decline in 2027",
+   "link": "https://container-news.com/mabux-bunker-prices-expected-to-decline-in-2027/",
+   "source": "Container News",
+   "date": "2026-12-30T14:00:59+00:00"
+  },
+  {
+   "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
+   "link": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+   "source": "Splash247",
+   "date": "2026-12-30T10:08:00+00:00"
   }
  ]
 }
