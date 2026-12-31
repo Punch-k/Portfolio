@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:31+00:00",
+ "updated": "2026-12-31T06:19+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,6 +156,18 @@
  ],
  "news": [
   {
+   "title": "YILPORT advances electrification and automation across Nordic terminals",
+   "link": "https://container-news.com/yilport-advances-electrification-and-automation-across-nordic-terminals/",
+   "source": "Container News",
+   "date": "2026-12-31T05:34:02+00:00"
+  },
+  {
+   "title": "10 Things We’re Watching in Maritime Heading Into 2027",
+   "link": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/",
+   "source": "gCaptain",
+   "date": "2026-12-30T20:16:30+00:00"
+  },
+  {
    "title": "FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports",
    "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614498/fmc-opens-probe-into-truck-fees-at-los-angeles-long-beach-ports",
    "source": "SupplyChainBrain",
@@ -166,18 +178,6 @@
    "link": "https://www.freightwaves.com/news/weekly-rail-traffic-climbs-6-1-led-by-intermodal-and-metals",
    "source": "FreightWaves",
    "date": "2026-12-30T19:13:26+00:00"
-  },
-  {
-   "title": "Maersk announces new UK import and export port charges",
-   "link": "https://container-news.com/maersk-announces-new-uk-import-and-export-port-charges/",
-   "source": "Container News",
-   "date": "2026-12-30T19:00:09+00:00"
-  },
-  {
-   "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
-   "link": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
-   "source": "gCaptain",
-   "date": "2026-12-30T17:47:13+00:00"
   },
   {
    "title": "Evergreen promotes company veteran to president",
@@ -204,6 +204,18 @@
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
+   "title": "Maersk announces post-Lunar New Year blank sailings on Asia shuttle services",
+   "link": "https://container-news.com/maersk-announces-post-lunar-new-year-blank-sailings-on-asia-shuttle-services/",
+   "source": "Container News",
+   "date": "2026-12-31T01:54:59+00:00"
+  },
+  {
+   "title": "China Deploys World’s First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
+   "link": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/",
+   "source": "gCaptain",
+   "date": "2026-12-30T19:52:36+00:00"
+  },
+  {
    "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
    "link": "https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms",
    "source": "FreightWaves",
@@ -214,18 +226,6 @@
    "link": "https://www.supplychainbrain.com/industries/automotive/article/16614494/kia-hyundai-reach-80m-settlement-over-engine-fire-defect",
    "source": "SupplyChainBrain",
    "date": "2026-12-30T17:52:20+00:00"
-  },
-  {
-   "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
-   "link": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
-   "source": "gCaptain",
-   "date": "2026-12-30T17:24:00+00:00"
-  },
-  {
-   "title": "Yang Ming partners with WaveBL and CargoX to launch eBL services",
-   "link": "https://container-news.com/yang-ming-partners-with-wavebl-and-cargox-to-launch-ebl-services/",
-   "source": "Container News",
-   "date": "2026-12-30T16:25:05+00:00"
   },
   {
    "title": "CDB Leasing puts GasLog LNG carrier up for auction",
@@ -252,28 +252,28 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
+   "title": "CLdN and HD Hyundai launch battery-hybrid RoRo development project",
+   "link": "https://container-news.com/cldn-and-hd-hyundai-launch-battery-hybrid-roro-development-project/",
+   "source": "Container News",
+   "date": "2026-12-30T22:12:56+00:00"
+  },
+  {
+   "title": "Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power",
+   "link": "https://gcaptain.com/cadeler-lands-major-offshore-wind-contract-as-scotlands-inch-cape-delivers-first-power/",
+   "source": "gCaptain",
+   "date": "2026-12-30T19:46:38+00:00"
+  },
+  {
    "title": "Small brands, individuals fear shipping losses as UniUni liquidation proceeds",
    "link": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds",
    "source": "FreightWaves",
    "date": "2026-12-30T18:13:37+00:00"
   },
   {
-   "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
-   "link": "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/",
-   "source": "gCaptain",
-   "date": "2026-12-30T15:41:39+00:00"
-  },
-  {
    "title": "China Blames Taiwan for Betraying its Own Interests over U.S. Chip Bill",
    "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16614476/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
    "source": "SupplyChainBrain",
    "date": "2026-12-30T14:11:09+00:00"
-  },
-  {
-   "title": "MABUX: Bunker prices expected to decline in 2027",
-   "link": "https://container-news.com/mabux-bunker-prices-expected-to-decline-in-2027/",
-   "source": "Container News",
-   "date": "2026-12-30T14:00:59+00:00"
   },
   {
    "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
