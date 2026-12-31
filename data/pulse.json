@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:19+00:00",
+ "updated": "2026-12-31T19:50+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,16 +156,28 @@
  ],
  "news": [
   {
-   "title": "YILPORT advances electrification and automation across Nordic terminals",
-   "link": "https://container-news.com/yilport-advances-electrification-and-automation-across-nordic-terminals/",
+   "title": "Freightos Weekly Update: US-CN truce extended to July, but frontloading still a factor",
+   "link": "https://container-news.com/freightos-weekly-update-us-cn-truce-extended-to-july-but-frontloading-still-a-factor/",
    "source": "Container News",
-   "date": "2026-12-31T05:34:02+00:00"
+   "date": "2026-12-31T17:00:38+00:00"
   },
   {
-   "title": "10 Things We’re Watching in Maritime Heading Into 2027",
-   "link": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/",
+   "title": "CH Robinson provides update on 2027 insurance renewal",
+   "link": "https://theloadstar.com/ch-robinson-provides-update-on-2027-insurance-renewal/",
+   "source": "The Loadstar",
+   "date": "2026-12-31T16:18:46+00:00"
+  },
+  {
+   "title": "FMCSA loses key figure in fight against trucking fraud",
+   "link": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud",
+   "source": "FreightWaves",
+   "date": "2026-12-31T15:23:40+00:00"
+  },
+  {
+   "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
+   "link": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
    "source": "gCaptain",
-   "date": "2026-12-30T20:16:30+00:00"
+   "date": "2026-12-31T13:09:26+00:00"
   },
   {
    "title": "FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports",
@@ -174,22 +186,10 @@
    "date": "2026-12-30T19:26:00+00:00"
   },
   {
-   "title": "Weekly rail traffic climbs 6.1%, led by intermodal and metals",
-   "link": "https://www.freightwaves.com/news/weekly-rail-traffic-climbs-6-1-led-by-intermodal-and-metals",
-   "source": "FreightWaves",
-   "date": "2026-12-30T19:13:26+00:00"
-  },
-  {
    "title": "Evergreen promotes company veteran to president",
    "link": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
    "source": "Splash247",
    "date": "2026-12-30T11:00:00+00:00"
-  },
-  {
-   "title": "New US importer rules heap more liability on customs brokers",
-   "link": "https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/",
-   "source": "The Loadstar",
-   "date": "2026-12-30T09:00:36+00:00"
   },
   {
    "title": "UniUni winding down business, owes Gofo over $34M",
@@ -204,22 +204,28 @@
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "Maersk announces post-Lunar New Year blank sailings on Asia shuttle services",
-   "link": "https://container-news.com/maersk-announces-post-lunar-new-year-blank-sailings-on-asia-shuttle-services/",
-   "source": "Container News",
-   "date": "2026-12-31T01:54:59+00:00"
-  },
-  {
-   "title": "China Deploys World’s First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
-   "link": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/",
-   "source": "gCaptain",
-   "date": "2026-12-30T19:52:36+00:00"
-  },
-  {
-   "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
-   "link": "https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms",
+   "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
+   "link": "https://www.freightwaves.com/news/tql-backed-by-appellate-court-in-transparency-fight-with-pink-cheetah",
    "source": "FreightWaves",
-   "date": "2026-12-30T19:01:11+00:00"
+   "date": "2026-12-31T14:56:37+00:00"
+  },
+  {
+   "title": "Maersk and Hapag-Lloyd: The hidden cost of Rhine container transport",
+   "link": "https://container-news.com/maersk-and-hapag-lloyd-the-hidden-cost-of-rhine-container-transport/",
+   "source": "Container News",
+   "date": "2026-12-31T14:00:45+00:00"
+  },
+  {
+   "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+   "link": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+   "source": "gCaptain",
+   "date": "2026-12-31T12:50:41+00:00"
+  },
+  {
+   "title": "Forwarders warned over customs liability as US enforcement bites",
+   "link": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/",
+   "source": "The Loadstar",
+   "date": "2026-12-31T09:00:37+00:00"
   },
   {
    "title": "Kia, Hyundai Reach $80M Settlement Over Engine Fire Defect",
@@ -234,12 +240,6 @@
    "date": "2026-12-30T10:30:00+00:00"
   },
   {
-   "title": "The Gemini paradox: the premium network that became a price disruptor",
-   "link": "https://theloadstar.com/the-gemini-paradox-the-premium-network-that-became-a-price-disruptor/",
-   "source": "The Loadstar",
-   "date": "2026-12-30T09:00:01+00:00"
-  },
-  {
    "title": "US, China extend trade truce by six months as talks continue",
    "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
    "source": "Supply Chain Dive",
@@ -252,22 +252,22 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
-   "title": "CLdN and HD Hyundai launch battery-hybrid RoRo development project",
-   "link": "https://container-news.com/cldn-and-hd-hyundai-launch-battery-hybrid-roro-development-project/",
-   "source": "Container News",
-   "date": "2026-12-30T22:12:56+00:00"
-  },
-  {
-   "title": "Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power",
-   "link": "https://gcaptain.com/cadeler-lands-major-offshore-wind-contract-as-scotlands-inch-cape-delivers-first-power/",
-   "source": "gCaptain",
-   "date": "2026-12-30T19:46:38+00:00"
-  },
-  {
-   "title": "Small brands, individuals fear shipping losses as UniUni liquidation proceeds",
-   "link": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds",
+   "title": "Nasdaq grants Hub Group conditional extension on overdue filings",
+   "link": "https://www.freightwaves.com/news/nasdaq-grants-hub-group-conditional-extension-on-overdue-filings",
    "source": "FreightWaves",
-   "date": "2026-12-30T18:13:37+00:00"
+   "date": "2026-12-31T13:27:13+00:00"
+  },
+  {
+   "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+   "link": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/",
+   "source": "gCaptain",
+   "date": "2026-12-31T12:48:12+00:00"
+  },
+  {
+   "title": "Suez Canal Authority raises transit surcharges from March 2027",
+   "link": "https://container-news.com/suez-canal-authority-raises-transit-surcharges-from-march-2027/",
+   "source": "Container News",
+   "date": "2026-12-31T11:00:42+00:00"
   },
   {
    "title": "China Blames Taiwan for Betraying its Own Interests over U.S. Chip Bill",
