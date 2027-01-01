@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:53+00:00",
+ "updated": "2027-01-01T19:51+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,6 +156,18 @@
  ],
  "news": [
   {
+   "title": "Tropical Shipping maintains sailing schedule amid Cuba developments",
+   "link": "https://container-news.com/tropical-shipping-maintains-sailing-schedule-amid-cuba-developments/",
+   "source": "Container News",
+   "date": "2027-01-01T18:00:09+00:00"
+  },
+  {
+   "title": "IMO to Weigh Proposal to Cut Arctic Black Carbon Emissions",
+   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614503/imo-to-weigh-proposal-to-cut-arctic-black-carbon-emissions",
+   "source": "SupplyChainBrain",
+   "date": "2027-01-01T10:52:00+00:00"
+  },
+  {
    "title": "US to install 15% tariff on refined copper starting Jan. 1",
    "link": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
    "source": "Supply Chain Dive",
@@ -166,12 +178,6 @@
    "link": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks",
    "source": "FreightWaves",
    "date": "2026-12-31T21:21:23+00:00"
-  },
-  {
-   "title": "Kazakhstan expects container traffic growth across Caspian Sea ports",
-   "link": "https://container-news.com/kazakhstan-expects-container-traffic-growth-across-caspian-sea-ports/",
-   "source": "Container News",
-   "date": "2026-12-31T20:00:54+00:00"
   },
   {
    "title": "CH Robinson provides update on 2027 insurance renewal",
@@ -186,22 +192,22 @@
    "date": "2026-12-31T13:09:26+00:00"
   },
   {
-   "title": "FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports",
-   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614498/fmc-opens-probe-into-truck-fees-at-los-angeles-long-beach-ports",
-   "source": "SupplyChainBrain",
-   "date": "2026-12-30T19:26:00+00:00"
-  },
-  {
-   "title": "Evergreen promotes company veteran to president",
-   "link": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
+   "title": "COSCO rounds off year with $1bn boxship order",
+   "link": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
    "source": "Splash247",
-   "date": "2026-12-30T11:00:00+00:00"
+   "date": "2026-12-31T10:07:46+00:00"
   },
   {
    "title": "Two ships hit off Basra within two hours",
    "link": "https://www.seatrade-maritime.com/security/two-ships-hit-off-basra-within-two-hours",
    "source": "Seatrade Maritime",
    "date": "2026-12-23T14:13:48+00:00"
+  },
+  {
+   "title": "Samudera orders two new containerships from Naikai Zosen",
+   "link": "https://container-news.com/samudera-orders-two-new-containerships-from-naikai-zosen/",
+   "source": "Container News",
+   "date": "2027-01-01T15:00:06+00:00"
   },
   {
    "title": "Trump hikes tariffs on cars, auto parts from Canada",
@@ -216,16 +222,16 @@
    "date": "2026-12-31T20:01:59+00:00"
   },
   {
-   "title": "Freightos Weekly Update: US-CN truce extended to July, but frontloading still a factor",
-   "link": "https://container-news.com/freightos-weekly-update-us-cn-truce-extended-to-july-but-frontloading-still-a-factor/",
-   "source": "Container News",
-   "date": "2026-12-31T17:00:38+00:00"
-  },
-  {
    "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
    "link": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
    "source": "gCaptain",
    "date": "2026-12-31T12:50:41+00:00"
+  },
+  {
+   "title": "Saipem lands $3bn offshore deal in Africa",
+   "link": "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/",
+   "source": "Splash247",
+   "date": "2026-12-31T10:00:00+00:00"
   },
   {
    "title": "Forwarders warned over customs liability as US enforcement bites",
@@ -234,16 +240,10 @@
    "date": "2026-12-31T09:00:37+00:00"
   },
   {
-   "title": "Kia, Hyundai Reach $80M Settlement Over Engine Fire Defect",
-   "link": "https://www.supplychainbrain.com/industries/automotive/article/16614494/kia-hyundai-reach-80m-settlement-over-engine-fire-defect",
+   "title": "FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports",
+   "link": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614498/fmc-opens-probe-into-truck-fees-at-los-angeles-long-beach-ports",
    "source": "SupplyChainBrain",
-   "date": "2026-12-30T17:52:20+00:00"
-  },
-  {
-   "title": "CDB Leasing puts GasLog LNG carrier up for auction",
-   "link": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/",
-   "source": "Splash247",
-   "date": "2026-12-30T10:30:00+00:00"
+   "date": "2026-12-30T19:26:00+00:00"
   },
   {
    "title": "Season's Greetings from the Seatrade Maritime News Team",
@@ -252,16 +252,16 @@
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
+   "title": "Maersk revises Container Protect Essential rates in South America",
+   "link": "https://container-news.com/maersk-revises-container-protect-essential-rates-in-south-america/",
+   "source": "Container News",
+   "date": "2027-01-01T12:41:02+00:00"
+  },
+  {
    "title": "FMCSA loses key figure in fight against trucking fraud",
    "link": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud",
    "source": "FreightWaves",
    "date": "2026-12-31T15:23:40+00:00"
-  },
-  {
-   "title": "Maersk and Hapag-Lloyd: The hidden cost of Rhine container transport",
-   "link": "https://container-news.com/maersk-and-hapag-lloyd-the-hidden-cost-of-rhine-container-transport/",
-   "source": "Container News",
-   "date": "2026-12-31T14:00:45+00:00"
   },
   {
    "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
@@ -270,16 +270,16 @@
    "date": "2026-12-31T12:48:12+00:00"
   },
   {
-   "title": "China Blames Taiwan for Betraying its Own Interests over U.S. Chip Bill",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16614476/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
+   "title": "Kia, Hyundai Reach $80M Settlement Over Engine Fire Defect",
+   "link": "https://www.supplychainbrain.com/industries/automotive/article/16614494/kia-hyundai-reach-80m-settlement-over-engine-fire-defect",
    "source": "SupplyChainBrain",
-   "date": "2026-12-30T14:11:09+00:00"
+   "date": "2026-12-30T17:52:20+00:00"
   },
   {
-   "title": "Seatrium breaks into FLNG newbuild market with $2.3bn Mexican deal",
-   "link": "https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+   "title": "Evergreen promotes company veteran to president",
+   "link": "https://splash247.com/evergreen-promotes-company-veteran-to-president/",
    "source": "Splash247",
-   "date": "2026-12-30T10:08:00+00:00"
+   "date": "2026-12-30T11:00:00+00:00"
   }
  ]
 }
