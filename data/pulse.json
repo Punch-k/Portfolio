@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:50+00:00",
+ "updated": "2027-01-01T06:53+00:00",
  "indicators": [
   {
    "id": "suez",
@@ -156,22 +156,28 @@
  ],
  "news": [
   {
-   "title": "Freightos Weekly Update: US-CN truce extended to July, but frontloading still a factor",
-   "link": "https://container-news.com/freightos-weekly-update-us-cn-truce-extended-to-july-but-frontloading-still-a-factor/",
+   "title": "US to install 15% tariff on refined copper starting Jan. 1",
+   "link": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+   "source": "Supply Chain Dive",
+   "date": "2027-01-01T00:43:00+00:00"
+  },
+  {
+   "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
+   "link": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks",
+   "source": "FreightWaves",
+   "date": "2026-12-31T21:21:23+00:00"
+  },
+  {
+   "title": "Kazakhstan expects container traffic growth across Caspian Sea ports",
+   "link": "https://container-news.com/kazakhstan-expects-container-traffic-growth-across-caspian-sea-ports/",
    "source": "Container News",
-   "date": "2026-12-31T17:00:38+00:00"
+   "date": "2026-12-31T20:00:54+00:00"
   },
   {
    "title": "CH Robinson provides update on 2027 insurance renewal",
    "link": "https://theloadstar.com/ch-robinson-provides-update-on-2027-insurance-renewal/",
    "source": "The Loadstar",
    "date": "2026-12-31T16:18:46+00:00"
-  },
-  {
-   "title": "FMCSA loses key figure in fight against trucking fraud",
-   "link": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud",
-   "source": "FreightWaves",
-   "date": "2026-12-31T15:23:40+00:00"
   },
   {
    "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
@@ -192,28 +198,28 @@
    "date": "2026-12-30T11:00:00+00:00"
   },
   {
-   "title": "UniUni winding down business, owes Gofo over $34M",
-   "link": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-29T18:06:00+00:00"
-  },
-  {
    "title": "Two ships hit off Basra within two hours",
    "link": "https://www.seatrade-maritime.com/security/two-ships-hit-off-basra-within-two-hours",
    "source": "Seatrade Maritime",
    "date": "2026-12-23T14:13:48+00:00"
   },
   {
-   "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
-   "link": "https://www.freightwaves.com/news/tql-backed-by-appellate-court-in-transparency-fight-with-pink-cheetah",
-   "source": "FreightWaves",
-   "date": "2026-12-31T14:56:37+00:00"
+   "title": "Trump hikes tariffs on cars, auto parts from Canada",
+   "link": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+   "source": "Supply Chain Dive",
+   "date": "2026-12-31T23:24:49+00:00"
   },
   {
-   "title": "Maersk and Hapag-Lloyd: The hidden cost of Rhine container transport",
-   "link": "https://container-news.com/maersk-and-hapag-lloyd-the-hidden-cost-of-rhine-container-transport/",
+   "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+   "link": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers",
+   "source": "FreightWaves",
+   "date": "2026-12-31T20:01:59+00:00"
+  },
+  {
+   "title": "Freightos Weekly Update: US-CN truce extended to July, but frontloading still a factor",
+   "link": "https://container-news.com/freightos-weekly-update-us-cn-truce-extended-to-july-but-frontloading-still-a-factor/",
    "source": "Container News",
-   "date": "2026-12-31T14:00:45+00:00"
+   "date": "2026-12-31T17:00:38+00:00"
   },
   {
    "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
@@ -240,34 +246,28 @@
    "date": "2026-12-30T10:30:00+00:00"
   },
   {
-   "title": "US, China extend trade truce by six months as talks continue",
-   "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
-   "source": "Supply Chain Dive",
-   "date": "2026-12-23T21:19:00+00:00"
-  },
-  {
    "title": "Season's Greetings from the Seatrade Maritime News Team",
    "link": "https://www.seatrade-maritime.com/event-news/season-s-greetings-from-the-seatrade-maritime-news-team",
    "source": "Seatrade Maritime",
    "date": "2026-12-23T13:17:13+00:00"
   },
   {
-   "title": "Nasdaq grants Hub Group conditional extension on overdue filings",
-   "link": "https://www.freightwaves.com/news/nasdaq-grants-hub-group-conditional-extension-on-overdue-filings",
+   "title": "FMCSA loses key figure in fight against trucking fraud",
+   "link": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud",
    "source": "FreightWaves",
-   "date": "2026-12-31T13:27:13+00:00"
+   "date": "2026-12-31T15:23:40+00:00"
+  },
+  {
+   "title": "Maersk and Hapag-Lloyd: The hidden cost of Rhine container transport",
+   "link": "https://container-news.com/maersk-and-hapag-lloyd-the-hidden-cost-of-rhine-container-transport/",
+   "source": "Container News",
+   "date": "2026-12-31T14:00:45+00:00"
   },
   {
    "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
    "link": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/",
    "source": "gCaptain",
    "date": "2026-12-31T12:48:12+00:00"
-  },
-  {
-   "title": "Suez Canal Authority raises transit surcharges from March 2027",
-   "link": "https://container-news.com/suez-canal-authority-raises-transit-surcharges-from-march-2027/",
-   "source": "Container News",
-   "date": "2026-12-31T11:00:42+00:00"
   },
   {
    "title": "China Blames Taiwan for Betraying its Own Interests over U.S. Chip Bill",
